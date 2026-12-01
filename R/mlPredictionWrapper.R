@@ -35,6 +35,8 @@
 #' @param savePath, The file path for the saved model.
 #' @param softMembershipsColumn, Prefix for the soft membership columns. One column is created per cluster.
 #' @param tsneCoordinatesColumn, Prefix for the t-SNE coordinate columns (suffixes _1 and _2 are added).
+#' @param ... options that are not an argument of this function: the options of an older version of the
+#'   analysis, to be used together with `version`. They are upgraded to the options of this version.
 mlPrediction <- function(
           data = NULL,
           version = "1",
@@ -55,9 +57,15 @@ mlPrediction <- function(
           tableShap = FALSE,
           toIndex = 20,
           trainedModelFilePath = "",
-          tsneCoordinatesColumn = "") {
+          tsneCoordinatesColumn = "",
+          ...) {
 
-   options <- mget(names(formals(sys.function())), envir = environment(), inherits = FALSE)
+   options <- mget(setdiff(names(formals(sys.function())), "..."), envir = environment(), inherits = FALSE)
+   options <- c(options, list(...))
+   if (!all(nzchar(names(options))) || anyDuplicated(names(options)))
+      stop("The extra options given to mlPrediction must be named, each name once.")
+   if (...length() > 0L && missing(version))
+      stop("mlPrediction has no option ", paste(names(list(...)), collapse = ", "), ". Options of an older version need the `version` they were written for.")
    options[["data"]] <- NULL
    options[["version"]] <- NULL
 

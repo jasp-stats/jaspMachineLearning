@@ -24,7 +24,8 @@ mlPrediction(
   tableShap = FALSE,
   toIndex = 20,
   trainedModelFilePath = "",
-  tsneCoordinatesColumn = ""
+  tsneCoordinatesColumn = "",
+  ...
 )
 }
 \arguments{
@@ -50,6 +51,9 @@ Defaults to \code{FALSE}.}
 \item{softMembershipsColumn, }{Prefix for the soft membership columns. One column is created per cluster.}
 
 \item{tsneCoordinatesColumn, }{Prefix for the t-SNE coordinate columns (suffixes _1 and _2 are added).}
+
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 The prediction analysis enables you to load a trained machine learning model and apply it to new data. It is important that the features in the new dataset have the same names as in the original dataset used for training.

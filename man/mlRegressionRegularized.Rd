@@ -53,7 +53,8 @@ mlRegressionRegularized(
   validationMeasures = FALSE,
   variableTrace = FALSE,
   variableTraceLegend = TRUE,
-  weights = list(types = list(), value = "")
+  weights = list(types = list(), value = ""),
+  ...
 )
 }
 \arguments{
@@ -154,6 +155,9 @@ Defaults to \code{FALSE}.}
 Defaults to \code{FALSE}.}
 
 \item{weights, }{In this box, an optional variable containing case weights can be entered.}
+
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 Regularized linear regression is an adaptation of linear regression in which the coefficients are shrunken towards 0. This is done by applying a penalty (e.g., ridge, lasso, or elastic net). The parameter λ controls the degree to which parameters are shrunken.

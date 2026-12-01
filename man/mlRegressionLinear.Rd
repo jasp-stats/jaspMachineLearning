@@ -45,7 +45,8 @@ mlRegressionLinear(
   tsneCoordinatesColumn = "",
   validationDataManual = 0.2,
   validationMeasures = FALSE,
-  weights = list(types = list(), value = "")
+  weights = list(types = list(), value = ""),
+  ...
 )
 }
 \arguments{
@@ -146,6 +147,9 @@ Defaults to \code{FALSE}.}
 Defaults to \code{FALSE}.}
 
 \item{weights, }{In this box, an optional variable containing case weights can be entered.}
+
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 Linear regression allows the user to model a linear relationship between one or more features (predictors) and a continuous dependent (target) variable.

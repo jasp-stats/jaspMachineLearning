@@ -49,7 +49,8 @@ mlClassificationNaiveBayes(
   toIndex = 5,
   tsneCoordinatesColumn = "",
   validationDataManual = 0.2,
-  validationMeasures = FALSE
+  validationMeasures = FALSE,
+  ...
 )
 }
 \arguments{
@@ -163,6 +164,9 @@ Defaults to \code{FALSE}.}
 
 \item{validationMeasures, }{Displays available model performance metrics. For regression, these metrics include mean squared error (MSE), root mean squared error (RMSE), R<sup>2</sup> and more. For classification, these metrics include precision, recall, the F1-score, support, AUC (area under the ROC curve) and more. For clustering, these metrics include entropy, Dunn index and more.
 Defaults to \code{FALSE}.}
+
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 Naive Bayes computes the conditional posterior probabilities of a categorical class variable given independent predictor variables using the Bayes rule.

@@ -47,7 +47,8 @@ mlRegressionRandomForest(
   treesVsModelErrorPlot = FALSE,
   tsneCoordinatesColumn = "",
   validationDataManual = 0.2,
-  validationMeasures = FALSE
+  validationMeasures = FALSE,
+  ...
 )
 }
 \arguments{
@@ -157,6 +158,9 @@ Defaults to \code{FALSE}.}
 
 \item{validationMeasures, }{Displays available model performance metrics. For regression, these metrics include mean squared error (MSE), root mean squared error (RMSE), R<sup>2</sup> and more. For classification, these metrics include precision, recall, the F1-score, support, AUC (area under the ROC curve) and more. For clustering, these metrics include entropy, Dunn index and more.
 Defaults to \code{FALSE}.}
+
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 Random Forest is a method of regression that creates a set of decision trees that consists of a large number of individual trees which operate as an ensemble.

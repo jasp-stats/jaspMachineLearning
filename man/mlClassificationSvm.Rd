@@ -57,7 +57,8 @@ mlClassificationSvm(
   tsneCoordinatesColumn = "",
   validationDataManual = 0.2,
   validationMeasures = FALSE,
-  weights = "linear"
+  weights = "linear",
+  ...
 )
 }
 \arguments{
@@ -194,6 +195,9 @@ Defaults to \code{FALSE}.}
 Defaults to \code{FALSE}.}
 
 \item{weights, }{The kernel used in training and predicting. Possible kernels are 'linear', 'radial', 'polynomial', and 'sigmoid'.}
+
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 Support Vector Machines is a supervised learning algorithm that maps training examples to points in space so as to maximise the width of the gap between the two categories. New examples are then mapped into that same space and predicted to belong to a category based on which side of the gap they fall.

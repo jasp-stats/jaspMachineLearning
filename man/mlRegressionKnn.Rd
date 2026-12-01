@@ -45,7 +45,8 @@ mlRegressionKnn(
   validationDataManual = 0.2,
   validationMeasures = FALSE,
   weights = "rectangular",
-  weightsPlot = FALSE
+  weightsPlot = FALSE,
+  ...
 )
 }
 \arguments{
@@ -150,6 +151,9 @@ Defaults to \code{FALSE}.}
 
 \item{weightsPlot, }{Shows how the weights are assigned as a function of the distance.
 Defaults to \code{FALSE}.}
+
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 K-nearest neighbors is a method of regression that looks at the *k* number of feature observations that are most similar to new observations to make a prediction for their values. The number of nearest neighbors is intrinsincly linked to model complexity, as small numbers increase the flexibility of the model.

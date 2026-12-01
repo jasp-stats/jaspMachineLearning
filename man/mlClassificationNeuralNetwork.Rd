@@ -70,7 +70,8 @@ mlClassificationNeuralNetwork(
   toIndex = 5,
   tsneCoordinatesColumn = "",
   validationDataManual = 0.2,
-  validationMeasures = FALSE
+  validationMeasures = FALSE,
+  ...
 )
 }
 \arguments{
@@ -246,6 +247,9 @@ Defaults to \code{FALSE}.}
 
 \item{validationMeasures, }{Displays available model performance metrics. For regression, these metrics include mean squared error (MSE), root mean squared error (RMSE), R<sup>2</sup> and more. For classification, these metrics include precision, recall, the F1-score, support, AUC (area under the ROC curve) and more. For clustering, these metrics include entropy, Dunn index and more.
 Defaults to \code{FALSE}.}
+
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 Feedforward neural networks are predictive algorithms inspired by the biological neural networks that constitute brains. A neuron (node) that receives a signal then processes it and can send signals to neurons connected to it. The signal at a node is a real number, and the output of each node is computed by sending the signal trough the activation function. The number of layers and nodes in the network is intrinsincly linked to model complexity, as high numbers increase the flexibility of the model.

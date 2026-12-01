@@ -109,6 +109,8 @@
 #' @param validationMeasures, Displays available model performance metrics. For regression, these metrics include mean squared error (MSE), root mean squared error (RMSE), R<sup>2</sup> and more. For classification, these metrics include precision, recall, the F1-score, support, AUC (area under the ROC curve) and more. For clustering, these metrics include entropy, Dunn index and more.
 #'    Defaults to \code{FALSE}.
 #' @param weights, The kernel used in training and predicting. Possible kernels are 'linear', 'radial', 'polynomial', and 'sigmoid'.
+#' @param ... options that are not an argument of this function: the options of an older version of the
+#'   analysis, to be used together with `version`. They are upgraded to the options of this version.
 mlClassificationSvm <- function(
           data = NULL,
           version = "1",
@@ -162,9 +164,15 @@ mlClassificationSvm <- function(
           tsneCoordinatesColumn = "",
           validationDataManual = 0.2,
           validationMeasures = FALSE,
-          weights = "linear") {
+          weights = "linear",
+          ...) {
 
-   options <- mget(names(formals(sys.function())), envir = environment(), inherits = FALSE)
+   options <- mget(setdiff(names(formals(sys.function())), "..."), envir = environment(), inherits = FALSE)
+   options <- c(options, list(...))
+   if (!all(nzchar(names(options))) || anyDuplicated(names(options)))
+      stop("The extra options given to mlClassificationSvm must be named, each name once.")
+   if (...length() > 0L && missing(version))
+      stop("mlClassificationSvm has no option ", paste(names(list(...)), collapse = ", "), ". Options of an older version need the `version` they were written for.")
    options[["data"]] <- NULL
    options[["version"]] <- NULL
 

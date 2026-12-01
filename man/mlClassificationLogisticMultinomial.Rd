@@ -53,7 +53,8 @@ mlClassificationLogisticMultinomial(
   toIndex = 5,
   tsneCoordinatesColumn = "",
   validationDataManual = 0.2,
-  validationMeasures = FALSE
+  validationMeasures = FALSE,
+  ...
 )
 }
 \arguments{
@@ -176,6 +177,9 @@ Defaults to \code{FALSE}.}
 
 \item{validationMeasures, }{Displays available model performance metrics. For regression, these metrics include mean squared error (MSE), root mean squared error (RMSE), R<sup>2</sup> and more. For classification, these metrics include precision, recall, the F1-score, support, AUC (area under the ROC curve) and more. For clustering, these metrics include entropy, Dunn index and more.
 Defaults to \code{FALSE}.}
+
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 Logistic regression is a statistical method used to model the relationship between a binary target variable (with two possible outcomes) and one or more feature variables. It predicts the probability of a specific outcome by using a logistic function, which ensures that the predicted probabilities are between 0 and 1. Multinomial regression extends logistic regression to handle target variables with more than two categories. Instead of predicting binary outcomes, multinomial regression is used for scenarios where the target variable has three or more unordered categories.

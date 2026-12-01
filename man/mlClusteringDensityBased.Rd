@@ -44,7 +44,8 @@ mlClusteringDensityBased(
   tsneClusterPlotLabels = FALSE,
   tsneClusterPlotLegend = TRUE,
   tsneCoordinatesColumn = "",
-  validationMeasures = FALSE
+  validationMeasures = FALSE,
+  ...
 )
 }
 \arguments{
@@ -131,6 +132,9 @@ Defaults to \code{TRUE}.}
 
 \item{validationMeasures, }{Displays available model performance metrics. For regression, these metrics include mean squared error (MSE), root mean squared error (RMSE), R<sup>2</sup> and more. For classification, these metrics include precision, recall, the F1-score, support, AUC (area under the ROC curve) and more. For clustering, these metrics include entropy, Dunn index and more.
 Defaults to \code{FALSE}.}
+
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 Density-based clustering is a soft clustering method where clusters are constructed as maximal sets of points that are connected to points whose density exceeds some threshold. The density is produced by the concept that for each point within a cluster, the neighborhood within a given radius has to contain at least a minimum amount of points, that results in the density of that neighborhood to exceed a certain threshold. A density-based cluster is recognized by points having a higher density than points outside of the cluster. The set of all high-density points is called the density level. The points that do not exceed a density level are identified as outliers. The density level influences the amount of generated clusters.

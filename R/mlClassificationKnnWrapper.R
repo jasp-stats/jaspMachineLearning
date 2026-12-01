@@ -105,6 +105,8 @@
 #' @param weights, Sets the weighting scheme for the nearest neighbors. The default rectangular option results in standard knn, while the other options expand the algorithm by weighing the nearest neighbors. See also the kknn package.
 #' @param weightsPlot, Shows how the weights are assigned as a function of the distance.
 #'    Defaults to \code{FALSE}.
+#' @param ... options that are not an argument of this function: the options of an older version of the
+#'   analysis, to be used together with `version`. They are upgraded to the options of this version.
 mlClassificationKnn <- function(
           data = NULL,
           version = "1",
@@ -154,9 +156,15 @@ mlClassificationKnn <- function(
           validationDataManual = 0.2,
           validationMeasures = FALSE,
           weights = "rectangular",
-          weightsPlot = FALSE) {
+          weightsPlot = FALSE,
+          ...) {
 
-   options <- mget(names(formals(sys.function())), envir = environment(), inherits = FALSE)
+   options <- mget(setdiff(names(formals(sys.function())), "..."), envir = environment(), inherits = FALSE)
+   options <- c(options, list(...))
+   if (!all(nzchar(names(options))) || anyDuplicated(names(options)))
+      stop("The extra options given to mlClassificationKnn must be named, each name once.")
+   if (...length() > 0L && missing(version))
+      stop("mlClassificationKnn has no option ", paste(names(list(...)), collapse = ", "), ". Options of an older version need the `version` they were written for.")
    options[["data"]] <- NULL
    options[["version"]] <- NULL
 
