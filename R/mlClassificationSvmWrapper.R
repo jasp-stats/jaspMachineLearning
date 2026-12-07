@@ -111,6 +111,7 @@
 #' @param weights, The kernel used in training and predicting. Possible kernels are 'linear', 'radial', 'polynomial', and 'sigmoid'.
 #' @param ... options that are not an argument of this function: the options of an older version of the
 #'   analysis, to be used together with `version`. They are upgraded to the options of this version.
+#' @export
 mlClassificationSvm <- function(
           data = NULL,
           version = "1",

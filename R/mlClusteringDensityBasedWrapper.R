@@ -80,6 +80,7 @@
 #'    Defaults to \code{FALSE}.
 #' @param ... options that are not an argument of this function: the options of an older version of the
 #'   analysis, to be used together with `version`. They are upgraded to the options of this version.
+#' @export
 mlClusteringDensityBased <- function(
           data = NULL,
           version = "1",
