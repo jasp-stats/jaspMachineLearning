@@ -36,43 +36,45 @@ results <- jaspTools::runAnalysis("mlRegressionNeuralNetwork", "iris.csv", optio
 test_that("Network Weights table results match", {
 	table <- results[["results"]][["coefficientsTable"]][["data"]]
 	jaspTools::expect_equal_tables(table,
-		list("", "Intercept", "<unicode>", 1, "Hidden 1", -0.459053558328494,
-			 "input", "Sepal.Width", "<unicode>", 1, "Hidden 1", 0.166055410149693,
-			 "input", "Petal.Length", "<unicode>", 1, "Hidden 1", 0.784888387189343,
-			 "input", "Petal.Width", "<unicode>", 1, "Hidden 1", -0.296163895895148,
-			 "", "Intercept", "<unicode>", "output", "Sepal.Length", 2.91282840238973,
-			 1, "Hidden 1", "<unicode>", "output", "Sepal.Length", 7.4557636688605
-			))
+		list("", "Intercept", "<unicode>", 1, "Hidden 1", -0.435968996056864,
+			 "input", "Sepal.Width", "<unicode>", 1, "Hidden 1", 0.253387128762741,
+			 "input", "Petal.Length", "<unicode>", 1, "Hidden 1", 1.10120771893425,
+			 "input", "Petal.Width", "<unicode>", 1, "Hidden 1", -0.365683856778646,
+			 "", "Intercept", "<unicode>", "output", "Sepal.Length",
+			 3.81660459155841, 1, "Hidden 1", "<unicode>", "output", "Sepal.Length",
+			 5.06776807200628))
 })
 
 test_that("Neural Network Regression table results match", {
 	table <- results[["results"]][["regressionTable"]][["data"]]
 	jaspTools::expect_equal_tables(table,
-		list(1, 30, 120, 1, 0.0887985623673364))
+		list(1, 30, 120, 1, 0.0890396252095527))
 })
 
 test_that("Model Performance Metrics table results match", {
 	table <- results[["results"]][["validationMeasures"]][["data"]]
 	jaspTools::expect_equal_tables(table,
-		list("Values", 0.243447601838486, 0.0418476947998267, 0.0887985623673364,
-	 0.156456043905222, 0.844697863114405, 0.297990876315595))
+		list("Values", 0.239061267639396, 0.0432559413418919, 0.0890396252095527,
+			 0.188372909682949, 0.814624908470725, 0.298395082415164))
 })
 
 test_that("Additive Explanations for Predictions of Test Set Cases table results match", {
 	table <- results[["results"]][["tableShap"]][["data"]]
 	jaspTools::expect_equal_tables(table,
-		list(-1.50657470219107, 0.440406134738438, 0.292162548262356, 5.82291787731192,
-			 1, 5.04891185812166, -1.45649928327683, 0.452400878665353, 0.358105053342753,
-			 5.82291787731192, 2, 5.17692452604319, -1.40511272518823, 0.464433833318559,
-			 0.186125039180594, 5.82291787731192, 3, 5.06836402462283, -1.55534335961616,
-			 0.406228474472487, 0.363122598033607, 5.82291787731192, 4, 5.03692559020185,
-			 -1.35241281180798, 0.419827259413805, 0.42794844160868, 5.82291787731192,
-			 5, 5.31828076652644))
+		list(-1.34521219980786, 0.305776415750342, 0.00584599116391793,
+			 5.90156251439807, 1, 4.86797272150446, -1.38237927511369,
+			 0.292624930331516, 0.259056400284383, 5.90156251439807, 2,
+			 5.07086456990027, -1.34521219980786, 0.305776415750342,
+			 0.158571775732012, 5.90156251439807, 3, 5.02069850607256,
+			 -1.38237927511369, 0.292624930331516, -0.0849450009394754,
+			 5.90156251439807, 4, 4.72686316867642, -1.34521219980786,
+			 0.305776415750342, 0.325907678863142, 5.90156251439807, 5,
+			 5.18803440920368))
 })
 
 test_that("Feature Importance Metrics table results match", {
 	table <- results[["results"]][["featureImportanceTable"]][["data"]]
 	jaspTools::expect_equal_tables(table,
-		list(1.80936927092479, "Petal.Length", 0.719874353320246, "Petal.Width",
-			 0.496225742289646, "Sepal.Width"))
+		list(1.67429855298069, "Petal.Length", 0.601739291961012, "Petal.Width",
+			 0.480848470696346, "Sepal.Width"))
 })

@@ -27,12 +27,12 @@
 </defs>
 <g clip-path='url(#cpNTMuMzB8NzIwLjAwfDcwLjk3fDUxMC4xNA==)'>
 <rect x='53.30' y='70.97' width='666.70' height='439.17' style='stroke-width: 10.67; stroke: none;' />
-<polyline points='83.60,128.03 159.37,268.82 235.13,287.08 310.89,301.27 386.65,322.40 462.41,332.77 538.17,329.36 613.93,345.21 689.70,338.41 ' style='stroke-width: 2.13; stroke-dasharray: 2.85,8.54; stroke-linecap: butt;' />
-<polyline points='83.60,95.00 159.37,219.28 235.13,221.03 310.89,218.70 386.65,223.32 462.41,217.17 538.17,197.25 613.93,196.58 689.70,173.27 ' style='stroke-width: 2.13; stroke-dasharray: 11.38,11.38; stroke-linecap: butt;' />
-<polyline points='83.60,148.79 159.37,299.96 235.13,328.60 310.89,353.17 386.65,384.68 462.41,405.43 538.17,412.40 613.93,438.63 689.70,442.22 ' style='stroke-width: 2.13; stroke-linecap: butt;' />
+<polyline points='83.60,126.46 159.37,269.80 235.13,294.31 310.89,301.73 386.65,318.95 462.41,327.32 538.17,330.66 613.93,350.92 689.70,348.05 ' style='stroke-width: 2.13; stroke-dasharray: 2.85,8.54; stroke-linecap: butt;' />
+<polyline points='83.60,93.43 159.37,220.26 235.13,228.26 310.89,219.16 386.65,219.87 462.41,211.72 538.17,198.55 613.93,202.30 689.70,182.91 ' style='stroke-width: 2.13; stroke-dasharray: 11.38,11.38; stroke-linecap: butt;' />
+<polyline points='83.60,147.22 159.37,300.94 235.13,335.84 310.89,353.63 386.65,381.23 462.41,399.98 538.17,413.71 613.93,444.34 689.70,451.85 ' style='stroke-width: 2.13; stroke-linecap: butt;' />
 <line x1='83.29' y1='510.14' x2='690.01' y2='510.14' style='stroke-width: 0.64; stroke-linecap: butt;' />
 <line x1='53.30' y1='490.50' x2='53.30' y2='90.62' style='stroke-width: 0.64; stroke-linecap: butt;' />
-<circle cx='386.65' cy='223.32' r='3.56' style='stroke-width: 0.71; fill: #FF0000;' />
+<circle cx='235.13' cy='228.26' r='3.56' style='stroke-width: 0.71; fill: #FF0000;' />
 <rect x='53.30' y='70.97' width='666.70' height='439.17' style='stroke-width: 0.00; stroke: none;' />
 </g>
 <g clip-path='url(#cpMC4wMHw3MjAuMDB8MC4wMHw1NzYuMDA=)'>

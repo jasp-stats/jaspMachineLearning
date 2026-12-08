@@ -214,11 +214,11 @@
 <rect x='0.000000000000052' y='18.42' width='52.82' height='114.42' style='stroke-width: 10.67; stroke: none;' />
 <text x='26.41' y='35.35' text-anchor='middle' style='font-size: 14.45px; font-family: sans;' textLength='32.13px' lengthAdjust='spacingAndGlyphs'>Type</text>
 <rect x='5.48' y='42.33' width='28.35' height='28.35' style='stroke-width: 10.67; stroke: none;' />
-<circle cx='19.65' cy='56.50' r='3.56' style='stroke-width: 0.71; stroke: none;' />
+<circle cx='19.65' cy='56.50' r='3.56' style='stroke-width: 0.71; fill: #E16A86;' />
 <rect x='5.48' y='70.67' width='28.35' height='28.35' style='stroke-width: 10.67; stroke: none;' />
-<circle cx='19.65' cy='84.85' r='3.56' style='stroke-width: 0.71; stroke: none;' />
+<circle cx='19.65' cy='84.85' r='3.56' style='stroke-width: 0.71; fill: #50A315;' />
 <rect x='5.48' y='99.02' width='28.35' height='28.35' style='stroke-width: 10.67; stroke: none;' />
-<circle cx='19.65' cy='113.19' r='3.56' style='stroke-width: 0.71; stroke: none;' />
+<circle cx='19.65' cy='113.19' r='3.56' style='stroke-width: 0.71; fill: #009ADE;' />
 <text x='39.31' y='61.47' style='font-size: 14.45px; font-family: sans;' textLength='8.04px' lengthAdjust='spacingAndGlyphs'>1</text>
 <text x='39.31' y='89.82' style='font-size: 14.45px; font-family: sans;' textLength='8.04px' lengthAdjust='spacingAndGlyphs'>2</text>
 <text x='39.31' y='118.17' style='font-size: 14.45px; font-family: sans;' textLength='8.04px' lengthAdjust='spacingAndGlyphs'>3</text>

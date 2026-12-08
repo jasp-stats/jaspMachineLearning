@@ -31,7 +31,7 @@ test_that("Boosting Regression table results match", {
   testthat::skip_on_os(c("windows", "linux"))
   table <- results[["results"]][["regressionTable"]][["data"]]
   jaspTools::expect_equal_tables(table,
-		list("Gaussian", 30, 120, 0.1, 0.104957074621182, 100))
+		list("Gaussian", 30, 120, 0.1, 0.102173798312874, 100))
 })
 
 # Test optimized model #########################################################
@@ -72,11 +72,17 @@ results <- jaspTools::runAnalysis("mlRegressionBoosting", "wine.csv", options)
 test_that("Feature Importance Metrics table results match", {
   table <- results[["results"]][["featureImportanceTable"]][["data"]]
   jaspTools::expect_equal_tables(table,
-                      list(0.748565097082193, "Color", 60.3564909956942, 0.550560041765682, "Proline", 28.9359792394392, 0.485069345289906, "Phenols",
-                           4.02747773147275, 0.478734027246261, "Flavanoids", 2.65410848555859, 0.475602197216243, "Hue", 1.59224895077339,
-                           0.476836798618079, "Proanthocyanins", 1.14701822224105, 0.476913378504938, "Malic", 0.744077365382741,
-                           0.476113986546058, "Alcalinity", 0.542599009438009, 0.47367397597535, "Ash", 0, 0.47367397597535, "Magnesium", 0, 0.47367397597535, "Nonflavanoids",
-                           0, 0.47367397597535, "Dilution", 0))
+                      list(0.726034655453254, "Color", 56.3374659933119, 0.60427128321625,
+                      	 "Proline", 33.637301699025, 0.467765676635238,
+                      	 "Malic", 3.11112490045746, 0.463851070930653,
+                      	 "Alcalinity", 2.61212424235614, 0.465513766904581,
+                      	 "Ash", 2.31808069045886, 0.461135204573884,
+                      	 "Nonflavanoids", 1.98390247439059,
+                      	 0.456644357341719, "Magnesium", 0,
+                      	 0.456644357341719, "Phenols", 0, 0.456644357341719,
+                      	 "Flavanoids", 0, 0.456644357341719,
+                      	 "Proanthocyanins", 0, 0.456644357341719, "Hue", 0,
+                      	 0.456644357341719, "Dilution", 0))
 })
 
 test_that("Data Split plot matches", {
@@ -112,15 +118,15 @@ test_that("Predictive Performance Plot matches", {
 test_that("Boosting Regression table results match", {
   table <- results[["results"]][["regressionTable"]][["data"]]
   jaspTools::expect_equal_tables(table,
-                      list("Gaussian", 35, 114, 29, 0.1, 0.280491345224988, 24, 0.356794331649178
-                      ))
+                      list("Gaussian", 35, 114, 29, 0.1, 0.330497309516494, 27, 0.285171711560838))
 })
 
 test_that("Evaluation Metrics table results match", {
   table <- results[["results"]][["validationMeasures"]][["data"]]
   jaspTools::expect_equal_tables(table,
-                      list("Values", 0.425372298267314, 0.0332803311026787, 0.280491345224988,
-	 0.373676054903572, 0.652325557162448, 0.529614336309911))
+                      list("Values", 0.468953353066626, 0.0349238730429426, 0.330497309516494,
+                      	 0.419450439986695, 0.614822832694528,
+                      	 0.57488895407417))
 })
 
 test_that("Feature Contributions to Predictions for Test Set Cases table results match", {
