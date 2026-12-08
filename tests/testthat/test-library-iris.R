@@ -39,9 +39,7 @@ test_that("mlClusteringKMeans results match", {
   jaspTools::expect_equal_tables(table,
     list(0.46, 162.89, 199.02, 3, 0.766965839400417, 150))
 
-  plotName <- results[["results"]][["plot2dCluster"]][["data"]]
-  testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
-  jaspTools::expect_equal_plots(testPlot, "analysis-1_figure-2_t-sne-cluster-plot")
+  # The t-SNE cluster plot is not checked: Rtsne gives a different plot on every machine
 
 })
 

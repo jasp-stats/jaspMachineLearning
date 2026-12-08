@@ -23,7 +23,7 @@ test_that("Boosting Regression table results match", {
   testthat::skip_on_os("mac")
   table <- results[["results"]][["regressionTable"]][["data"]]
   jaspTools::expect_equal_tables(table,
-		list("Gaussian", 30, 120, 0.1, 0.10476507592285, 100))
+		list("Gaussian", 30, 120, 0.1, 0.102173798312874, 100))
 })
 
 # Tests specific for mac

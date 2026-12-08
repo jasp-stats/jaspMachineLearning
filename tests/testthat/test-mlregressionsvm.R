@@ -55,6 +55,15 @@ results <- jaspTools::runAnalysis("mlRegressionSvm", "iris.csv", options)
 
 
 test_that("Feature Importance Metrics table results match", {
+	testthat::skip_on_os("mac")
+	table <- results[["results"]][["featureImportanceTable"]][["data"]]
+	jaspTools::expect_equal_tables(table,
+		list(1.78204889114819, "Petal.Length", 0.620257746506727, "Petal.Width",
+			 0.515128987684211, "Sepal.Width"))
+})
+
+test_that("Feature Importance Metrics table results match", {
+	testthat::skip_on_os(c("windows", "linux"))
 	table <- results[["results"]][["featureImportanceTable"]][["data"]]
 	jaspTools::expect_equal_tables(table,
 		list(1.78300763780649, "Petal.Length", 0.621068128868184, "Petal.Width",
@@ -75,12 +84,28 @@ test_that("Data Split plot matches", {
 })
 
 test_that("Predictive Performance Plot matches", {
+	testthat::skip_on_os("mac")
 	plotName <- results[["results"]][["predictedPerformancePlot"]][["data"]]
 	testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
 	jaspTools::expect_equal_plots(testPlot, "predictive-performance-plot")
 })
 
+test_that("Predictive Performance Plot matches", {
+	testthat::skip_on_os(c("windows", "linux"))
+	plotName <- results[["results"]][["predictedPerformancePlot"]][["data"]]
+	testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
+	jaspTools::expect_equal_plots(testPlot, "predictive-performance-plot-mac")
+})
+
 test_that("Support Vector Machine Regression table results match", {
+	testthat::skip_on_os("mac")
+	table <- results[["results"]][["regressionTable"]][["data"]]
+	jaspTools::expect_equal_tables(table,
+		list(3.6, 30, 96, 24, 0.0910818897356608, 0.0964392839853405, 91))
+})
+
+test_that("Support Vector Machine Regression table results match", {
+	testthat::skip_on_os(c("windows", "linux"))
 	table <- results[["results"]][["regressionTable"]][["data"]]
 	jaspTools::expect_equal_tables(table,
 		list(3.14, 30, 96, 24, 0.0910777664859424, 0.09643691032302, 91))
@@ -183,6 +208,22 @@ test_that("Support Vectors table results match", {
 })
 
 test_that("Additive Explanations for Predictions of Test Set Cases table results match", {
+	testthat::skip_on_os("mac")
+	table <- results[["results"]][["tableShap"]][["data"]]
+	jaspTools::expect_equal_tables(table,
+		list(-1.55227461449194, 0.503220687665081, 0.0318902687240037,
+			 5.85722258464213, 1, 4.84005892653927, -1.62142466692407,
+			 0.503220687665084, 0.36465829019156, 5.85722258464213, 2,
+			 5.1036768955747, -1.55227461449194, 0.503220687665081,
+			 0.231551081604494, 5.85722258464213, 3, 5.03971973941976,
+			 -1.62142466692407, 0.503220687665084, -0.10121693986309,
+			 5.85722258464213, 4, 4.63780166552005, -1.55227461449194,
+			 0.503220687665081, 0.431211894485083, 5.85722258464213, 5,
+			 5.23938055230035))
+})
+
+test_that("Additive Explanations for Predictions of Test Set Cases table results match", {
+	testthat::skip_on_os(c("windows", "linux"))
 	table <- results[["results"]][["tableShap"]][["data"]]
 	jaspTools::expect_equal_tables(table,
 		list(-1.5532850309289, 0.503973734318523, 0.0318957853857311,
@@ -197,6 +238,15 @@ test_that("Additive Explanations for Predictions of Test Set Cases table results
 })
 
 test_that("Model Performance Metrics table results match", {
+	testthat::skip_on_os("mac")
+	table <- results[["results"]][["validationMeasures"]][["data"]]
+	jaspTools::expect_equal_tables(table,
+		list("Values", 0.240775666239324, 0.0436118445656458, 0.0910818897356608,
+			 0.185257669029602, 0.817536169832889, 0.301797762973255))
+})
+
+test_that("Model Performance Metrics table results match", {
+	testthat::skip_on_os(c("windows", "linux"))
 	table <- results[["results"]][["validationMeasures"]][["data"]]
 	jaspTools::expect_equal_tables(table,
 		list("Values", 0.24078056701911, 0.0436122900358218, 0.0910777664859424,

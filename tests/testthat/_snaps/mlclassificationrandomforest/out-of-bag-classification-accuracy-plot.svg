@@ -27,8 +27,8 @@
 </defs>
 <g clip-path='url(#cpOTcuMTB8NzIwLjAwfDcwLjk3fDUxMC4xNA==)'>
 <rect x='97.10' y='70.97' width='622.90' height='439.17' style='stroke-width: 10.67; stroke: none;' />
-<polyline points='139.57,438.10 153.73,343.09 167.88,258.24 182.04,277.97 196.20,246.39 210.35,259.04 224.51,217.01 238.67,160.98 252.82,174.99 266.98,160.98 281.14,132.96 295.29,104.94 309.45,90.93 323.61,90.93 337.77,90.93 351.92,118.95 366.08,104.94 380.24,118.95 394.39,104.94 408.55,118.95 422.71,104.94 436.86,104.94 451.02,104.94 465.18,104.94 479.33,104.94 493.49,104.94 507.65,104.94 521.80,104.94 535.96,104.94 550.12,104.94 564.27,104.94 578.43,104.94 592.59,104.94 606.75,104.94 620.90,104.94 635.06,104.94 649.22,104.94 663.37,104.94 ' style='stroke-width: 2.13; stroke-dasharray: 11.38,11.38; stroke-linecap: butt;' />
-<polyline points='139.57,135.92 153.73,284.51 167.88,340.00 182.04,306.74 196.20,260.52 210.35,217.01 224.51,160.98 238.67,174.99 252.82,132.96 266.98,146.97 281.14,160.98 295.29,132.96 309.45,104.94 323.61,104.94 337.77,118.95 351.92,118.95 366.08,118.95 380.24,104.94 394.39,118.95 408.55,104.94 422.71,104.94 436.86,104.94 451.02,118.95 465.18,104.94 479.33,118.95 493.49,118.95 507.65,118.95 521.80,118.95 535.96,104.94 550.12,104.94 564.27,104.94 578.43,104.94 592.59,104.94 606.75,104.94 620.90,104.94 635.06,104.94 649.22,104.94 663.37,90.93 ' style='stroke-width: 2.13; stroke-linecap: butt;' />
+<polyline points='144.29,278.81 163.16,469.60 182.04,431.03 200.92,413.13 219.79,315.07 238.67,287.05 257.54,287.05 276.42,259.04 295.29,217.01 314.17,203.00 333.05,174.99 351.92,203.00 370.80,174.99 389.67,188.99 408.55,188.99 427.43,174.99 446.30,174.99 465.18,188.99 484.05,188.99 502.93,174.99 521.80,174.99 540.68,160.98 559.56,174.99 578.43,174.99 597.31,146.97 616.18,132.96 635.06,146.97 653.93,146.97 ' style='stroke-width: 2.13; stroke-dasharray: 11.38,11.38; stroke-linecap: butt;' />
+<polyline points='144.29,400.79 163.16,270.19 182.04,395.81 200.92,347.59 219.79,288.79 238.67,203.00 257.54,146.97 276.42,203.00 295.29,146.97 314.17,174.99 333.05,188.99 351.92,188.99 370.80,160.98 389.67,160.98 408.55,160.98 427.43,174.99 446.30,160.98 465.18,146.97 484.05,160.98 502.93,146.97 521.80,160.98 540.68,160.98 559.56,160.98 578.43,160.98 597.31,146.97 616.18,146.97 635.06,146.97 653.93,132.96 ' style='stroke-width: 2.13; stroke-linecap: butt;' />
 <line x1='125.09' y1='510.14' x2='692.01' y2='510.14' style='stroke-width: 0.64; stroke-linecap: butt;' />
 <line x1='97.10' y1='490.50' x2='97.10' y2='90.62' style='stroke-width: 0.64; stroke-linecap: butt;' />
 <rect x='97.10' y='70.97' width='622.90' height='439.17' style='stroke-width: 0.00; stroke: none;' />
@@ -49,15 +49,19 @@
 <polyline points='88.60,90.93 97.10,90.93 ' style='stroke-width: 0.64; stroke-linecap: butt;' />
 <polyline points='97.10,510.14 720.00,510.14 ' style='stroke-width: 0.00; stroke: none; stroke-linecap: butt;' />
 <polyline points='125.41,518.64 125.41,510.14 ' style='stroke-width: 0.64; stroke-linecap: butt;' />
-<polyline points='266.98,518.64 266.98,510.14 ' style='stroke-width: 0.64; stroke-linecap: butt;' />
+<polyline points='219.79,518.64 219.79,510.14 ' style='stroke-width: 0.64; stroke-linecap: butt;' />
+<polyline points='314.17,518.64 314.17,510.14 ' style='stroke-width: 0.64; stroke-linecap: butt;' />
 <polyline points='408.55,518.64 408.55,510.14 ' style='stroke-width: 0.64; stroke-linecap: butt;' />
-<polyline points='550.12,518.64 550.12,510.14 ' style='stroke-width: 0.64; stroke-linecap: butt;' />
+<polyline points='502.93,518.64 502.93,510.14 ' style='stroke-width: 0.64; stroke-linecap: butt;' />
+<polyline points='597.31,518.64 597.31,510.14 ' style='stroke-width: 0.64; stroke-linecap: butt;' />
 <polyline points='691.69,518.64 691.69,510.14 ' style='stroke-width: 0.64; stroke-linecap: butt;' />
 <text x='125.41' y='537.32' text-anchor='middle' style='font-size: 17.00px; font-family: sans;' textLength='9.46px' lengthAdjust='spacingAndGlyphs'>0</text>
-<text x='266.98' y='537.32' text-anchor='middle' style='font-size: 17.00px; font-family: sans;' textLength='18.91px' lengthAdjust='spacingAndGlyphs'>10</text>
-<text x='408.55' y='537.32' text-anchor='middle' style='font-size: 17.00px; font-family: sans;' textLength='18.91px' lengthAdjust='spacingAndGlyphs'>20</text>
-<text x='550.12' y='537.32' text-anchor='middle' style='font-size: 17.00px; font-family: sans;' textLength='18.91px' lengthAdjust='spacingAndGlyphs'>30</text>
-<text x='691.69' y='537.32' text-anchor='middle' style='font-size: 17.00px; font-family: sans;' textLength='18.91px' lengthAdjust='spacingAndGlyphs'>40</text>
+<text x='219.79' y='537.32' text-anchor='middle' style='font-size: 17.00px; font-family: sans;' textLength='9.46px' lengthAdjust='spacingAndGlyphs'>5</text>
+<text x='314.17' y='537.32' text-anchor='middle' style='font-size: 17.00px; font-family: sans;' textLength='18.91px' lengthAdjust='spacingAndGlyphs'>10</text>
+<text x='408.55' y='537.32' text-anchor='middle' style='font-size: 17.00px; font-family: sans;' textLength='18.91px' lengthAdjust='spacingAndGlyphs'>15</text>
+<text x='502.93' y='537.32' text-anchor='middle' style='font-size: 17.00px; font-family: sans;' textLength='18.91px' lengthAdjust='spacingAndGlyphs'>20</text>
+<text x='597.31' y='537.32' text-anchor='middle' style='font-size: 17.00px; font-family: sans;' textLength='18.91px' lengthAdjust='spacingAndGlyphs'>25</text>
+<text x='691.69' y='537.32' text-anchor='middle' style='font-size: 17.00px; font-family: sans;' textLength='18.91px' lengthAdjust='spacingAndGlyphs'>30</text>
 <text x='408.55' y='567.49' text-anchor='middle' style='font-size: 17.00px; font-family: sans;' textLength='127.56px' lengthAdjust='spacingAndGlyphs'>Number of Trees</text>
 <text transform='translate(16.68,290.56) rotate(-90)' text-anchor='middle' style='font-size: 17.00px; font-family: sans;' textLength='86.00px' lengthAdjust='spacingAndGlyphs'>Out-of-bag </text>
 <text transform='translate(35.04,290.56) rotate(-90)' text-anchor='middle' style='font-size: 17.00px; font-family: sans;' textLength='174.83px' lengthAdjust='spacingAndGlyphs'>Classification Accuracy</text>

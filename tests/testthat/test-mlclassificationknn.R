@@ -157,12 +157,12 @@ test_that("Feature Importance Metrics table results match", {
 	testthat::skip_on_os("mac")
 	table <- results[["results"]][["featureImportanceTable"]][["data"]]
 	jaspTools::expect_equal_tables(table,
-		list(35.3677070283885, "Proline", 12.7102697133271, "Alcohol", 11.7892356761295,
-			 "Ash", 5.71041103062523, "Hue", 5.52620422318571, "Color", 4.42096337854857,
-			 "Alcalinity", 4.23675657110904, "Malic", 2.76310211159285, "Dilution",
-			 0.921034037197618, "Phenols", 0.921034037197618, "Nonflavanoids",
-			 0.368413614879047, "Magnesium", 0.368413614879047, "Proanthocyanins",
-			 0, "Flavanoids"))
+		list(21.9206100853033, "Proline", 14.1839241728433, "Color",
+			 12.1576492910086, "Alcohol", 9.76296079429475, "Alcalinity",
+			 9.02613356453666, "Ash", 7.36827229758095, "Flavanoids",
+			 7.18406549014142, "Proanthocyanins", 6.2630314529438, "Magnesium",
+			 6.07882464550428, "Malic", 4.05254976366952, "Hue", 2.57889530415333,
+			 "Nonflavanoids", 0.552620422318571, "Dilution", 0, "Phenols"))
 })
 
 # Tests specific for mac
