@@ -27,9 +27,9 @@
 </defs>
 <g clip-path='url(#cpNTMuMzB8NzIwLjAwfDcwLjk3fDUxMC4xNA==)'>
 <rect x='53.30' y='70.97' width='666.70' height='439.17' style='stroke-width: 10.67; stroke: none;' />
-<polyline points='83.60,130.28 159.37,271.09 235.13,301.49 310.89,320.44 386.65,334.95 462.41,346.54 538.17,359.06 613.93,366.17 689.70,372.37 ' style='stroke-width: 2.13; stroke-dasharray: 2.85,8.54; stroke-linecap: butt;' />
-<polyline points='83.60,97.26 159.37,221.55 235.13,235.43 310.89,237.87 386.65,235.87 462.41,230.95 538.17,226.95 613.93,217.55 689.70,207.23 ' style='stroke-width: 2.13; stroke-dasharray: 11.38,11.38; stroke-linecap: butt;' />
-<polyline points='83.60,151.04 159.37,302.23 235.13,343.01 310.89,372.34 386.65,397.24 462.41,419.21 538.17,442.11 613.93,459.60 689.70,476.17 ' style='stroke-width: 2.13; stroke-linecap: butt;' />
+<polyline points='83.60,130.28 159.37,271.09 235.13,301.49 310.89,320.44 386.65,333.81 462.41,346.44 538.17,358.77 613.93,366.86 689.70,369.63 ' style='stroke-width: 2.13; stroke-dasharray: 2.85,8.54; stroke-linecap: butt;' />
+<polyline points='83.60,97.26 159.37,221.55 235.13,235.43 310.89,237.87 386.65,234.73 462.41,230.84 538.17,226.66 613.93,218.23 689.70,204.49 ' style='stroke-width: 2.13; stroke-dasharray: 11.38,11.38; stroke-linecap: butt;' />
+<polyline points='83.60,151.04 159.37,302.23 235.13,343.01 310.89,372.34 386.65,396.10 462.41,419.10 538.17,441.81 613.93,460.28 689.70,473.44 ' style='stroke-width: 2.13; stroke-linecap: butt;' />
 <line x1='83.29' y1='510.14' x2='690.01' y2='510.14' style='stroke-width: 0.64; stroke-linecap: butt;' />
 <line x1='53.30' y1='490.50' x2='53.30' y2='90.62' style='stroke-width: 0.64; stroke-linecap: butt;' />
 <circle cx='310.89' cy='237.87' r='3.56' style='stroke-width: 0.71; fill: #FF0000;' />

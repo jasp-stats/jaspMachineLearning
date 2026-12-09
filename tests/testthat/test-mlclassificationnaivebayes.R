@@ -34,30 +34,29 @@ results <- jaspTools::runAnalysis("mlClassificationNaiveBayes", "iris.csv", opti
 test_that("Class Proportions table results match", {
 	table <- results[["results"]][["classProportionsTable"]][["data"]]
 	jaspTools::expect_equal_tables(table,
-		list(0.333333333333333, "setosa", 0.333333333333333, 0.333333333333333,
-			 0.333333333333333, "versicolor", 0.266666666666667, 0.35, 0.333333333333333,
-			 "virginica", 0.4, 0.316666666666667))
+		list(0.333333333333333, "setosa", 0.366666666666667, 0.325,
+			 0.333333333333333, "versicolor", 0.4, 0.316666666666667,
+			 0.333333333333333, "virginica", 0.233333333333333, 0.358333333333333))
 })
 
 test_that("Naive Bayes Classification table results match", {
 	table <- results[["results"]][["classificationTable"]][["data"]]
 	jaspTools::expect_equal_tables(table,
-		list(0, 30, 120, 0.933333333333333))
+		list(30, 120, 0, 0.966666666666667))
 })
 
 test_that("Confusion Matrix table results match", {
 	table <- results[["results"]][["confusionTable"]][["data"]]
 	jaspTools::expect_equal_tables(table,
-		list("Observed", "setosa", 10, 0, 0, "", "versicolor", 0, 8, 0, "",
-			 "virginica", 0, 2, 10))
+		list("Observed", "setosa", 11, 0, 0, "", "versicolor", 0, 12, 0, "",
+			 "virginica", 0, 1, 6))
 })
 
 test_that("Feature Importance Metrics table results match", {
 	table <- results[["results"]][["featureImportanceTable"]][["data"]]
 	jaspTools::expect_equal_tables(table,
-		list(367.294111641075, "Petal.Width", 327.44389556469, "Petal.Length",
-			 12.389624058683, "Sepal.Length", 12.1155516071998, "Sepal.Width"
-			))
+		list(344.143406831158, "Petal.Width", 330.653842731091, "Petal.Length",
+			 13.9105392813405, "Sepal.Length", 10.9109794294602, "Sepal.Width"))
 })
 
 test_that("Data Split plot matches", {
@@ -69,61 +68,63 @@ test_that("Data Split plot matches", {
 test_that("Feature: Sepal.Length table results match", {
 	table <- results[["results"]][["tablePosterior"]][["collection"]][["tablePosterior_feature1"]][["data"]]
 	jaspTools::expect_equal_tables(table,
-		list("setosa", -1.04862800686438, 0.426962749287489, "versicolor",
-			 0.0885597548983344, 0.657086555415105, "virginica", 0.929665560990182,
-			 0.811889042216069))
+		list("setosa", -1.00914769655132, 0.424153182829955, "versicolor",
+			 0.160594005294109, 0.66408493161004, "virginica", 0.969944630551431,
+			 0.742262341355637))
 })
 
 test_that("Feature: Sepal.Width table results match", {
 	table <- results[["results"]][["tablePosterior"]][["collection"]][["tablePosterior_feature2"]][["data"]]
 	jaspTools::expect_equal_tables(table,
-		list("setosa", 0.780438126147034, 0.915485516118744, "versicolor",
-			 -0.683258912427182, 0.727388010910457, "virginica", -0.0772005634982874,
-			 0.722438739863254))
+		list("setosa", 0.833236016940911, 0.84080019326853, "versicolor",
+			 -0.662846131225118, 0.701804252151708, "virginica", -0.168887582372807,
+			 0.747517837409444))
 })
 
 test_that("Feature: Petal.Length table results match", {
 	table <- results[["results"]][["tablePosterior"]][["collection"]][["tablePosterior_feature3"]][["data"]]
 	jaspTools::expect_equal_tables(table,
-		list("setosa", -1.30034685173936, 0.0857546418235293, "versicolor",
-			 0.280055201476138, 0.283165878623355, "virginica", 1.02108883463916,
-			 0.324893053996134))
+		list("setosa", -1.30089154070093, 0.106863126041659, "versicolor",
+			 0.311502456911641, 0.263202532720013, "virginica", 1.04081497539189,
+			 0.309767609829058))
 })
 
 test_that("Feature: Petal.Width table results match", {
 	table <- results[["results"]][["tablePosterior"]][["collection"]][["tablePosterior_feature4"]][["data"]]
 	jaspTools::expect_equal_tables(table,
-		list("setosa", -1.25857507756316, 0.14185991996451, "versicolor", 0.175798186650587,
-			 0.269748295281221, "virginica", 1.11601236898582, 0.340677934597233
-			))
+		list("setosa", -1.2437738525103, 0.150101957444835, "versicolor",
+			 0.159686805313141, 0.26792541565672, "virginica", 1.10838488778786,
+			 0.363596973628121))
 })
 
 test_that("Additive Explanations for Predictions of Test Set Cases table results match", {
 	table <- results[["results"]][["tableShap"]][["data"]]
 	jaspTools::expect_equal_tables(table,
-		list(0.666655074505453, 1.30432331602037e-11, 1.06145057998663e-06,
-			 1.05307106397223e-05, 0.333333333320284, 1, "setosa (1)", 0.666633012004413,
-			 1.30432331602037e-11, 1.49072378297088e-06, 3.21639384768257e-05,
-			 0.333333333320284, 2, "setosa (1)", 0.666522114033375, 1.30432331602037e-11,
-			 0.000144552633280504, 1.7430501486615e-14, 0.333333333320284,
-			 3, "setosa (1)", 0.664692021290772, 1.06680775324719e-11, 2.0288353114406e-05,
-			 0.00195435702516034, 0.333333333320284, 4, "setosa (1)", 0.65856041509887,
-			 1.29588562103322e-11, 0.000265658219975262, 0.00784059334768517,
-			 0.333333333320284, 5, "setosa (1)"))
+		list(0.674996226833178, 3.00703906219724e-13, 3.77316682032003e-06,
+			 1.11022302462516e-16, 0.324999999999701, 1, "setosa (1)",
+			 0.674998962650222, 3.00703906219724e-13, 5.5616113603385e-08,
+			 9.8173366269716e-07, 0.324999999999701, 2, "setosa (1)",
+			 0.674996226833178, 3.00703906219724e-13, 3.77316682009798e-06,
+			 3.33066907387547e-16, 0.324999999999701, 3, "setosa (1)",
+			 0.674998962650222, 3.00703906219724e-13, 1.03734977630054e-06, 0,
+			 0.324999999999701, 4, "setosa (1)", 0.674996226833178,
+			 3.00703906219724e-13, 9.35586238481889e-08, 3.67960819658286e-06,
+			 0.324999999999701, 5, "setosa (1)"))
 })
 
 test_that("Model Performance Metrics table results match", {
 	table <- results[["results"]][["validationMeasures"]][["data"]]
 	jaspTools::expect_equal_tables(table,
-		list(1, 1, 1, 0, 0, 0, 0, "setosa", 1, 1, 1, 1, 0.333333333333333,
-			 10, 1, 1, 0.933333333333333, 0.931818181818182, 0.888888888888889,
-			 0.2, 0, 0, 0.0909090909090909, "versicolor", 0.852802865422442,
-			 1, 0.8, 1, 0.333333333333333, 8, 0.909090909090909, 0.8, 0.933333333333333,
-			 0.958333333333333, 0.909090909090909, 0, 0.166666666666667,
-			 0.1, 0, "virginica", 0.866025403784439, 0.9, 1, 0.833333333333333,
-			 0.333333333333333, 12, 1, 0.833333333333333, 0.955555555555556, 0.963383838383838,
-			 0.934006734006734, 0.0666666666666667, 0.0555555555555556, 0.0333333333333333,
-			 0.0303030303030303, "Average / Total", 0.906276089735627, 0.966666666666667,
-			 0.946666666666667, 0.933333333333333, 1, 30, 0.96969696969697,
-			 0.877777777777778))
+		list(1, 1, 1, 0, 0, 0, 0, "setosa", 1, 1, 1, 1, 0.366666666666667, 11, 1, 1,
+			 0.966666666666667, 0.930555555555555, 0.96, 0.0769230769230769, 0, 0,
+			 0.0555555555555556, "versicolor", 0.933699561847853, 1,
+			 0.923076923076923, 1, 0.433333333333333, 12, 0.944444444444444,
+			 0.923076923076923, 0.966666666666667, 0.906832298136646,
+			 0.923076923076923, 0, 0.142857142857143, 0.0416666666666667, 0,
+			 "virginica", 0.906326967174966, 0.958333333333333, 1, 0.857142857142857,
+			 0.2, 7, 1, 0.857142857142857, 0.977777777777778, 0.945795951230734,
+			 0.966051282051282, 0.0256410256410256, 0.0476190476190476,
+			 0.0138888888888889, 0.0185185185185185, "Average / Total",
+			 0.946675509674273, 0.986111111111111, 0.969230769230769,
+			 0.966666666666667, 1, 30, 0.981481481481482, 0.926739926739927))
 })

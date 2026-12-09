@@ -20,7 +20,7 @@ results <- jaspTools::runAnalysis("mlRegressionDecisionTree", "iris.csv", option
 
 table <- results[["results"]][["regressionTable"]][["data"]]
 jaspTools::expect_equal_tables(table,
-		list(30, 120, 0.01, 29, 0.10398915405807))
+		list(30, 120, 0.01, 24, 0.192215519903626))
 
 # Test optimized model #########################################################
 options <- initMlOptions("mlRegressionDecisionTree")
@@ -63,10 +63,9 @@ test_that("Decision Tree Plot matches", {
 test_that("Feature Importance Metrics table results match", {
 	table <- results[["results"]][["featureImportanceTable"]][["data"]]
 	jaspTools::expect_equal_tables(table,
-		list(1.27712381058387, 39.9000216493892, "Petal.Length", 0.337167110036066,
-			 28.6623341222225, "Petal.Width", 0.283663885556263, 25.0579150108176,
-			 "Species", 0.359928871626635, 6.37972921757074, "Sepal.Width"
-			))
+		list(1.13309921951897, 34.9596076630281, "Petal.Length", 0.358445647765058,
+			 26.4291225092797, "Petal.Width", 0.297744257086858, 22.8082729379587,
+			 "Species", 0.397165934977682, 15.8029968897334, "Sepal.Width"))
 })
 
 test_that("Mean Squared Error Plot matches", {
@@ -90,23 +89,24 @@ test_that("Predictive Performance Plot matches", {
 test_that("Decision Tree Regression table results match", {
 	table <- results[["results"]][["regressionTable"]][["data"]]
 	jaspTools::expect_equal_tables(table,
-		list(30, 96, 24, 0, 41, 0.180120741111441, 0.156299879128076))
+		list(30, 96, 24, 0, 42, 0.167172393984221, 0.145150252712032))
 })
 
 test_that("Additive Explanations for Predictions of Test Set Cases table results match", {
 	table <- results[["results"]][["tableShap"]][["data"]]
 	jaspTools::expect_equal_tables(table,
-		list(-1.01335784313725, 0, 0.343566176470584, 0, 5.85729166666667,
-			 1, 5.1875, -1.01335784313725, 0, 0.343566176470584, 0, 5.85729166666667,
-			 2, 5.1875, -1.01335784313725, 0, 0.343566176470584, 0, 5.85729166666667,
-			 3, 5.1875, -1.01335784313725, 0, 0.343566176470584, 0, 5.85729166666667,
-			 4, 5.1875, -1.01335784313725, 0, 0.343566176470584, 0, 5.85729166666667,
-			 5, 5.1875))
+		list(-0.706640624999993, -0.370963541666675, -0.151770833333337, 0,
+			 5.859375, 1, 4.63, -0.706640624999993, -0.101692708333333,
+			 0.0489583333333341, 0, 5.859375, 2, 5.1, -0.706640624999993,
+			 -0.101692708333333, 0.0489583333333341, 0, 5.859375, 3, 5.1,
+			 -0.706640624999993, -0.449296875000009, -0.0734375000000025, 0,
+			 5.859375, 4, 4.63, -0.706640624999993, -0.101692708333333,
+			 0.0489583333333341, 0, 5.859375, 5, 5.1))
 })
 
 test_that("Model Performance Metrics table results match", {
 	table <- results[["results"]][["validationMeasures"]][["data"]]
 	jaspTools::expect_equal_tables(table,
-		list("Values", 0.354130485527544, 0.0600871978449155, 0.180120741111441,
-	 0.349303919563206, 0.671294371379323, 0.424406339622114))
+		list("Values", 0.331064102564103, 0.0588337804065286, 0.167172393984221,
+			 0.299292051246157, 0.714352503094112, 0.408867208252535))
 })

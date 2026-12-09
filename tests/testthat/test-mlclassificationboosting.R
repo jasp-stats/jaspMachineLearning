@@ -62,35 +62,26 @@ results <- jaspTools::runAnalysis("mlClassificationBoosting", "wine.csv", option
 test_that("Class Proportions table results match", {
   table <- results[["results"]][["classProportionsTable"]][["data"]]
   jaspTools::expect_equal_tables(table,
-                      list(0.331460674157303, 1, 0.371428571428571, 0.324561403508772, 0.310344827586207,
-                           0.398876404494382, 2, 0.4, 0.368421052631579, 0.517241379310345,
-                           0.269662921348315, 3, 0.228571428571429, 0.307017543859649,
-                           0.172413793103448))
+                      list(0.331460674157303, 1, 0.4, 0.289473684210526, 0.413793103448276,
+                      	 0.398876404494382, 2, 0.428571428571429,
+                      	 0.412280701754386, 0.310344827586207,
+                      	 0.269662921348315, 3, 0.171428571428571,
+                      	 0.298245614035088, 0.275862068965517))
 })
 
 test_that("Confusion Matrix table results match", {
   table <- results[["results"]][["confusionTable"]][["data"]]
   jaspTools::expect_equal_tables(table,
-                      list("Observed", 1, 12, 0, 1, "", 2, 1, 13, 0, "", 3, 0, 0, 8))
+                      list("Observed", 1, 14, 0, 0, "", 2, 0, 15, 0, "", 3, 0, 0, 6))
 })
 
 test_that("Evaluation Metrics table results match", {
   table <- results[["results"]][["validationMeasures"]][["data"]]
   jaspTools::expect_equal_tables(table,
-   list(0.942857142857143, 0.951048951048951, 0.923076923076923, 0.0769230769230769,
-        0.0769230769230769, 0.0454545454545455, 0.0454545454545455,
-        1, 0.877622377622378, 0.954545454545455, 0.923076923076923,
-        0.923076923076923, 0.371428571428571, 13, 0.954545454545455,
-        0.857142857142857, 0.971428571428571, 1, 0.962962962962963, 0, 0.0714285714285714,
-        0.0454545454545455, 0, 2, 0.941468871691272, 0.954545454545455,
-        1, 0.928571428571429, 0.371428571428571, 14, 1, 0.928571428571429, 0.971428571428571,
-        1, 0.941176470588235, 0.111111111111111, 0, 0, 0.037037037037037,
-        3, 0.925184888651615, 1, 0.888888888888889, 1, 0.257142857142857,
-        8, 0.962962962962963, 0.888888888888889, 0.961904761904762, 0.983682983682984,
-        0.943168378462496, 0.0626780626780627, 0.0494505494505494, 0.0303030303030303,
-        0.0274971941638608, "Average / Total", 0.914758712655088, 0.96969696969697,
-        0.946031746031746, 0.942857142857143, 1, 35, 0.972502805836139,
-        0.891534391534392))
+   list(1, 0.989795918367347, 1, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0.4, 14, 1, 1, 1, 1,
+   	 1, 0, 0, 0, 0, 2, 1, 1, 1, 1, 0.428571428571429, 15, 1, 1, 1, 1, 1, 0, 0,
+   	 0, 0, 3, 1, 1, 1, 1, 0.171428571428571, 6, 1, 1, 1, 0.996598639455782, 1,
+   	 0, 0, 0, 0, "Average / Total", 1, 1, 1, 1, 1, 35, 1, 1))
 })
 
 test_that("Feature Contributions to Predictions for Test Set Cases table results match", {
@@ -127,31 +118,33 @@ test_that("Data Split plot matches", {
   jaspTools::expect_equal_plots(testPlot, "data-split")
 })
 
-# Tests specific for windows and linux
 test_that("Andrews Curves Plot matches", {
-  testthat::skip_on_os("mac")
   plotName <- results[["results"]][["andrewsCurve"]][["data"]]
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
   jaspTools::expect_equal_plots(testPlot, "andrews-curves-plot")
 })
 
+test_that("Boosting Classification table results match", {
+  table <- results[["results"]][["classificationTable"]][["data"]]
+  jaspTools::expect_equal_tables(table,
+   list(35, 114, 29, 0.1, 1, 37, 1))
+})
+
+# Tests specific for windows and linux
 test_that("Relative Influence table results match", {
   testthat::skip_on_os("mac")
   table <- results[["results"]][["featureImportanceTable"]][["data"]]
   jaspTools::expect_equal_tables(table,
-                      list(16.3458735499254, "Proline", 31.1797927388636, 1.92298108138859, "Color", 20.173253110114, 6.11564217900192, "Flavanoids",
-                           19.8438729446546, 0.580073791483201, "Alcohol", 11.3080195393476, 1.46276253431049, "Hue", 9.04159967448256,
-                           0.170561653950044, "Dilution", 5.78903515515603, 0.0655054520688096, "Phenols", 2.06207785543184, 0.134398642455039, "Malic",
-                           0.318048182535448, 0.0796903953021984, "Magnesium", 0.198970273683845, 0.0820480575235912, "Ash", 0.0761054305928261,
-                           0.0583723130067498, "Nonflavanoids", 0.00505359720114565, 0.0642402307210398, "Alcalinity", 0.00416148218437122,
-                           0.0549408459183189, "Proanthocyanins", 1.00157520318044e-05))
-})
-
-test_that("Boosting Classification table results match", {
-  testthat::skip_on_os("mac")
-  table <- results[["results"]][["classificationTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                      list(35, 114, 29, 0.1, 0.942857142857143, 84, 0.96551724137931))
+   list(21.4684229860115, "Proline", 29.5932400467341, 15.6343238010218,
+   	 "Flavanoids", 22.2402862239123, 10.5930091966071, "Color",
+   	 18.1859793176053, 7.62411521522484, "Alcohol", 11.3696233469182,
+   	 4.0615176920658, "Dilution", 7.8530352998027, 6.00779839512275, "Hue",
+   	 6.44567758092844, 4.70268858213815, "Alcalinity", 1.95644097584882,
+   	 4.22207659424387, "Malic", 1.09818499126916, 3.41438532531419, "Ash",
+   	 0.539066635381255, 3.59393806804732, "Magnesium", 0.40333626609041,
+   	 3.71376375864298, "Phenols", 0.269195786679968, 3.30121524268066,
+   	 "Proanthocyanins", 0.0459335288292677, 3.25041213166829, "Nonflavanoids",
+   	 0))
 })
 
 test_that("Deviance Plot matches", {
@@ -183,34 +176,19 @@ test_that("ROC Curves Plot matches", {
 })
 
 # Tests specific for mac
-test_that("Andrews Curves Plot matches", {
+test_that("Relative Influence table results match", {
   testthat::skip_on_os(c("windows", "linux"))
-  plotName <- results[["results"]][["andrewsCurve"]][["data"]]
-  testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
-  jaspTools::expect_equal_plots(testPlot, "andrews-curves-plot-mac")
-})
-
-test_that("Feature Importance Metrics table results match", {
-	testthat::skip_on_os(c("windows", "linux"))
-	table <- results[["results"]][["featureImportanceTable"]][["data"]]
-	jaspTools::expect_equal_tables(table,
-		list(16.6628167288637, "Proline", 31.1710479606241, 2.30906967311753,
-			 "Color", 20.2027929087086, 5.40187240801467, "Flavanoids", 18.9322276092634,
-			 0.571452911587973, "Alcohol", 11.3558373164206, 1.28390495673821,
-			 "Hue", 9.00503138188843, 0.202003460109013, "Dilution", 6.60449049492057,
-			 0.0767927443803931, "Phenols", 2.0342983889147, 0.16239385993903,
-			 "Malic", 0.349135278911687, 0.0887765925280579, "Magnesium",
-			 0.194500356950665, 0.0894373829126091, "Ash", 0.0798365790091133,
-			 0.0756253804363032, "Alcalinity", 0.0659567852299842, 0.0662982852417071,
-			 "Nonflavanoids", 0.00484493915816381, 0.0625753440706065, "Proanthocyanins",
-			 0))
-})
-
-test_that("Boosting Classification table results match", {
-  testthat::skip_on_os(c("windows", "linux"))
-  table <- results[["results"]][["classificationTable"]][["data"]]
+  table <- results[["results"]][["featureImportanceTable"]][["data"]]
   jaspTools::expect_equal_tables(table,
-                      list(35, 114, 29, 0.1, 0.942857142857143, 83, 0.96551724137931))
+   list(21.3997563227487, "Proline", 29.5961484987575, 15.6199185197088,
+   	 "Flavanoids", 22.2398071540161, 10.5859602010927, "Color",
+   	 18.1892054860962, 7.61553130596101, "Alcohol", 11.3679460751185,
+   	 4.05813085204088, "Dilution", 7.85296065107014, 6.00368210719023, "Hue",
+   	 6.44441438082148, 4.70243878546607, "Alcalinity", 1.95638427688373,
+   	 4.21813146653957, "Malic", 1.09673598526802, 3.41184402918288, "Ash",
+   	 0.538116793848285, 3.59080880317585, "Magnesium", 0.403277190074695,
+   	 3.7105817679555, "Phenols", 0.269139658479032, 3.29818777718397,
+   	 "Proanthocyanins", 0.0458638495662933, 3.2474220391152, "Nonflavanoids", 0))
 })
 
 test_that("Deviance Plot matches", {

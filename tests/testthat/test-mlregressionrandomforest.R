@@ -23,7 +23,7 @@ test_that("Random Forest Regression table results match", {
   testthat::skip_on_os("mac")
   table <- results[["results"]][["regressionTable"]][["data"]]
   jaspTools::expect_equal_tables(table,
-		list(30, 120, 0.154553780715417, 1, 0.0939947930433144, 100))
+		list(30, 120, 0.145637543597777, 1, 0.111866738221476, 100))
 })
 
 # Tests specific to mac
@@ -31,7 +31,7 @@ test_that("Random Forest Regression table results match", {
   testthat::skip_on_os(c("windows", "linux"))
   table <- results[["results"]][["regressionTable"]][["data"]]
   jaspTools::expect_equal_tables(table,
-		list(30, 120, 0.154745360868566, 1, 0.0939947930433144, 100))
+		list(30, 120, 0.14049359994286, 1, 0.108121265264039, 100))
 })
 
 # Test optimized model #########################################################
@@ -76,9 +76,17 @@ test_that("Data Split plot matches", {
 })
 
 test_that("Total Increase in Node Purity plot matches", {
+  testthat::skip_on_os("mac")
   plotName <- results[["results"]][["purityIncreasePlot"]][["data"]]
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
   jaspTools::expect_equal_plots(testPlot, "total-increase-in-node-purity")
+})
+
+test_that("Total Increase in Node Purity plot matches", {
+  testthat::skip_on_os(c("windows", "linux"))
+  plotName <- results[["results"]][["purityIncreasePlot"]][["data"]]
+  testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
+  jaspTools::expect_equal_plots(testPlot, "total-increase-in-node-purity-mac")
 })
 
 test_that("Feature Contributions to Predictions for Test Set Cases table results match", {
@@ -113,31 +121,42 @@ test_that("Random Forest Regression table results match", {
   testthat::skip_on_os("mac")
   table <- results[["results"]][["regressionTable"]][["data"]]
   jaspTools::expect_equal_tables(table,
-                      list(35, 114, 29, 0.290897987516422, 3, 0.35516909919041, 38, 0.401169845352203
-                      ))
+                      list(35, 114, 29, 0.252084219021285, 3, 0.312554948236353, 91,
+                      	 0.292915322620402))
 })
 
 test_that("Evaluation Metrics table results match", {
   testthat::skip_on_os("mac")
   table <- results[["results"]][["validationMeasures"]][["data"]]
   jaspTools::expect_equal_tables(table,
-                      list("Values", 0.473497619047619, 0.0371154907694286, 0.355223330180166,
-	 0.531126446557653, 0.527985480021831, 0.59600614944828))
+                      list("Values", 0.452395866038723, 0.0336923411249286, 0.312554948236353,
+                      	 0.393343587639888, 0.636076019854556,
+                      	 0.559066139411387))
 })
 
 test_that("Feature Importance Metrics table results match", {
   testthat::skip_on_os("mac")
   table <- results[["results"]][["featureImportanceTable"]][["data"]]
   jaspTools::expect_equal_tables(table,
-                      list(0.307663962052935, 7.0343691905776, 0.595808564481455, "Color", 0.0747131651235033,
-                           4.22786015675743, 0.424064269976166, "Flavanoids", 0.0359932779052557, 3.61895125740788,
-                           0.409770970482336, "Phenols", 0.111256935132681, 3.26768977057375, 0.423439714991959, "Proline",
-                           0.0152626450040049, 2.91627904379051, 0.399654153492494, "Alcalinity", 0.0438531063289394,
-                           1.76974836172652, 0.397381477144956, "Malic", 0.0195664237526175, 1.72001045784324,
-                           0.387365661732971, "Hue", 0.0135869015081512, 1.71283101502024, 0.383750280509374, "Dilution", 0.0145300260542608,
-                           1.43782951785641, 0.38488531466346, "Ash", 0.00752052501101563, 1.41690658037497, 0.382710960885085,
-                           "Magnesium", 0.0135558535655626, 1.4057430301992, 0.384041452184052, "Proanthocyanins",
-                           -0.00394389539625634, 0.876409911962745, 0.373175045745205, "Nonflavanoids"))
+                      list(0.277588836781405, 9.32296498481074, 0.570100691610038, "Color",
+                      	 0.148722246950804, 4.81747073643867,
+                      	 0.448253124244603, "Proline", 0.0641058065578072,
+                      	 4.35810644236739, 0.395835711723718, "Flavanoids",
+                      	 0.040057667716708, 2.54334595568626,
+                      	 0.371268550546749, "Alcalinity", 0.036717876210257,
+                      	 1.95738120051879, 0.358780298636887, "Dilution",
+                      	 0.0175993806305277, 1.78537825521756,
+                      	 0.355668252487621, "Hue", 0.0126259957658254,
+                      	 1.74808947423876, 0.363483576491315, "Ash",
+                      	 0.000815261974073576, 1.7030990390664,
+                      	 0.355036894677545, "Proanthocyanins",
+                      	 0.0207670600088593, 1.67685875178757,
+                      	 0.358571993504955, "Malic", 0.011861088707454,
+                      	 1.53331960877595, 0.353979185302323,
+                      	 "Nonflavanoids", 0.0158483476435145,
+                      	 1.43429130149863, 0.357256585307744, "Phenols",
+                      	 0.0146594118330832, 1.14995631244274,
+                      	 0.348221116378711, "Magnesium"))
 })
 
 test_that("Mean Decrease in Accuracy plot matches", {
@@ -166,31 +185,42 @@ test_that("Random Forest Regression table results match", {
   testthat::skip_on_os(c("windows", "linux"))
   table <- results[["results"]][["regressionTable"]][["data"]]
   jaspTools::expect_equal_tables(table,
-                      list(35, 114, 29, 0.291321779981174, 3, 0.35516909919041, 38, 0.401664270085537
-                      ))
+                      list(35, 114, 29, 0.271967265535663, 3, 0.340242440518642, 66,
+                      	 0.310152884228161))
 })
 
 test_that("Evaluation Metrics table results match", {
   testthat::skip_on_os(c("windows", "linux"))
   table <- results[["results"]][["validationMeasures"]][["data"]]
   jaspTools::expect_equal_tables(table,
-                      list("Values", 0.474173308270677, 0.0371687545468009, 0.355223330180166,
-	 0.530948953827784, 0.528118252477076, 0.59600614944828))
+                      list("Values", 0.476964285714286, 0.0355081060163273, 0.340242440518642,
+                      	 0.435799897199898, 0.601696883340788,
+                      	 0.583303043467666))
 })
 
 test_that("Feature Importance Metrics table results match", {
   testthat::skip_on_os(c("windows", "linux"))
   table <- results[["results"]][["featureImportanceTable"]][["data"]]
   jaspTools::expect_equal_tables(table,
-                      list(0.30801152309703, 7.0343691905776, 0.595933685617779, "Color", 0.0758113177168946,
-                           4.22786015675743, 0.424215588182356, "Flavanoids", 0.0354811022864141, 3.61895125740788,
-                           0.410009159266135, "Phenols", 0.111985839320969, 3.26768977057375, 0.42360723852141, "Proline",
-                           0.0155999234810833, 2.91627904379051, 0.399962552432926, "Alcalinity", 0.0436597732462326,
-                           1.76974836172652, 0.397567937436591, "Malic", 0.0195664237526175, 1.72001045784324,
-                           0.387611251589476, "Hue", 0.0135196305597889, 1.71283101502024, 0.383793852191865, "Dilution", 0.0145300260542608,
-                           1.43782951785641, 0.385071193382805, "Ash", 0.00752052501101563, 1.41690658037497, 0.382939334010029,
-                           "Magnesium", 0.013899214903179, 1.4057430301992, 0.384287964943447, "Proanthocyanins",
-                           -0.00394389539625634, 0.876409911962745, 0.373175045745205, "Nonflavanoids"))
+                      list(0.267318686671378, 8.43247401587598, 0.568835222230838, "Color",
+                      	 0.184511364612001, 6.53498781098765,
+                      	 0.501421429835897, "Proline", 0.0729665476482427,
+                      	 2.64950636360544, 0.394033568194394, "Flavanoids",
+                      	 0.0376316611925275, 2.31932715886404,
+                      	 0.381888149538274, "Alcalinity", 0.0255541962666039,
+                      	 2.21039762326613, 0.378436007840907, "Ash",
+                      	 0.0166635155597247, 2.16985202646536,
+                      	 0.381625849939735, "Phenols", 0.0376632696682791,
+                      	 1.98307364983027, 0.368024490980609, "Dilution",
+                      	 0.0105981856652874, 1.70257052764721,
+                      	 0.365505414279005, "Hue", 0.0251704778623447,
+                      	 1.6203996960962, 0.368934808848836, "Malic",
+                      	 0.0128781786297152, 1.57435716155947,
+                      	 0.359796797735587, "Magnesium",
+                      	 -0.00438257869008453, 1.39972133563681,
+                      	 0.358319562505647, "Proanthocyanins",
+                      	 0.00552339161931148, 0.912466166848063,
+                      	 0.355466876108537, "Nonflavanoids"))
 })
 
 test_that("Mean Decrease in Accuracy plot matches", {
