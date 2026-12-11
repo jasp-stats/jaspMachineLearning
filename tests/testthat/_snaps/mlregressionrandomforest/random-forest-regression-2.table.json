@@ -1,0 +1,75 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "nTest": 35,
+      "nTrain": 114,
+      "nValid": 29,
+      "oob": 0.25208421902128547,
+      "preds": 3,
+      "testMSE": 0.31255494823635277,
+      "trees": 91,
+      "validMSE": 0.2929153226204023
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The model is optimized with respect to the <i>out-of-bag mean squared error<\/i>."
+    }
+  ],
+  "name": "regressionTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "trees",
+        "title": "Trees",
+        "type": "integer"
+      },
+      {
+        "name": "preds",
+        "title": "Features per split",
+        "type": "integer"
+      },
+      {
+        "name": "nTrain",
+        "title": "n(Train)",
+        "type": "integer"
+      },
+      {
+        "name": "nValid",
+        "title": "n(Validation)",
+        "type": "integer"
+      },
+      {
+        "name": "nTest",
+        "title": "n(Test)",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "validMSE",
+        "title": "Validation MSE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "testMSE",
+        "title": "Test MSE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "oob",
+        "title": "OOB Error",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Summary: Random Forest Regression"
+}

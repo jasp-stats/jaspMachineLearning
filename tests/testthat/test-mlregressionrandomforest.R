@@ -21,9 +21,9 @@ results <- jaspTools::runAnalysis("mlRegressionRandomForest", "iris.csv", option
 # Tests specific to windows and linux
 test_that("Random Forest Regression table results match", {
   testthat::skip_on_os("mac")
-  table <- results[["results"]][["regressionTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-		list(30, 120, 0.145637543597777, 1, 0.111866738221476, 100))
+  snapshotTableNode <- results[["results"]][["regressionTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "random-forest-regression")
 })
 
 # Tests specific to mac
@@ -119,44 +119,23 @@ test_that("Feature Contributions to Predictions for Test Set Cases table results
 # Tests specific for windows and linux
 test_that("Random Forest Regression table results match", {
   testthat::skip_on_os("mac")
-  table <- results[["results"]][["regressionTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                      list(35, 114, 29, 0.252084219021285, 3, 0.312554948236353, 91,
-                      	 0.292915322620402))
+  snapshotTableNode <- results[["results"]][["regressionTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "random-forest-regression-2")
 })
 
 test_that("Evaluation Metrics table results match", {
   testthat::skip_on_os("mac")
-  table <- results[["results"]][["validationMeasures"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                      list("Values", 0.452395866038723, 0.0336923411249286, 0.312554948236353,
-                      	 0.393343587639888, 0.636076019854556,
-                      	 0.559066139411387))
+  snapshotTableNode <- results[["results"]][["validationMeasures"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "evaluation-metrics")
 })
 
 test_that("Feature Importance Metrics table results match", {
   testthat::skip_on_os("mac")
-  table <- results[["results"]][["featureImportanceTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                      list(0.277588836781405, 9.32296498481074, 0.570100691610038, "Color",
-                      	 0.148722246950804, 4.81747073643867,
-                      	 0.448253124244603, "Proline", 0.0641058065578072,
-                      	 4.35810644236739, 0.395835711723718, "Flavanoids",
-                      	 0.040057667716708, 2.54334595568626,
-                      	 0.371268550546749, "Alcalinity", 0.036717876210257,
-                      	 1.95738120051879, 0.358780298636887, "Dilution",
-                      	 0.0175993806305277, 1.78537825521756,
-                      	 0.355668252487621, "Hue", 0.0126259957658254,
-                      	 1.74808947423876, 0.363483576491315, "Ash",
-                      	 0.000815261974073576, 1.7030990390664,
-                      	 0.355036894677545, "Proanthocyanins",
-                      	 0.0207670600088593, 1.67685875178757,
-                      	 0.358571993504955, "Malic", 0.011861088707454,
-                      	 1.53331960877595, 0.353979185302323,
-                      	 "Nonflavanoids", 0.0158483476435145,
-                      	 1.43429130149863, 0.357256585307744, "Phenols",
-                      	 0.0146594118330832, 1.14995631244274,
-                      	 0.348221116378711, "Magnesium"))
+  snapshotTableNode <- results[["results"]][["featureImportanceTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "feature-importance-metrics")
 })
 
 test_that("Mean Decrease in Accuracy plot matches", {

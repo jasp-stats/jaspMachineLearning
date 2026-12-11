@@ -21,9 +21,9 @@ results <- jaspTools::runAnalysis("mlRegressionBoosting", "iris.csv", options)
 # Tests specific for windows and linux
 test_that("Boosting Regression table results match", {
   testthat::skip_on_os("mac")
-  table <- results[["results"]][["regressionTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-		list("Gaussian", 30, 120, 0.1, 0.102173798312874, 100))
+  snapshotTableNode <- results[["results"]][["regressionTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "boosting-regression")
 })
 
 # Tests specific for mac
@@ -70,19 +70,8 @@ results <- jaspTools::runAnalysis("mlRegressionBoosting", "wine.csv", options)
 
 
 test_that("Feature Importance Metrics table results match", {
-  table <- results[["results"]][["featureImportanceTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                      list(0.726034655453254, "Color", 56.3374659933119, 0.60427128321625,
-                      	 "Proline", 33.637301699025, 0.467765676635238,
-                      	 "Malic", 3.11112490045746, 0.463851070930653,
-                      	 "Alcalinity", 2.61212424235614, 0.465513766904581,
-                      	 "Ash", 2.31808069045886, 0.461135204573884,
-                      	 "Nonflavanoids", 1.98390247439059,
-                      	 0.456644357341719, "Magnesium", 0,
-                      	 0.456644357341719, "Phenols", 0, 0.456644357341719,
-                      	 "Flavanoids", 0, 0.456644357341719,
-                      	 "Proanthocyanins", 0, 0.456644357341719, "Hue", 0,
-                      	 0.456644357341719, "Dilution", 0))
+  table <- results[["results"]][["featureImportanceTable"]]
+  jaspTools::expect_snapshot_table(table, "feature-importance-metrics")
 })
 
 test_that("Data Split plot matches", {
@@ -116,17 +105,13 @@ test_that("Predictive Performance Plot matches", {
 })
 
 test_that("Boosting Regression table results match", {
-  table <- results[["results"]][["regressionTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                      list("Gaussian", 35, 114, 29, 0.1, 0.330497309516494, 27, 0.285171711560838))
+  table <- results[["results"]][["regressionTable"]]
+  jaspTools::expect_snapshot_table(table, "boosting-regression-2")
 })
 
 test_that("Evaluation Metrics table results match", {
-  table <- results[["results"]][["validationMeasures"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                      list("Values", 0.468953353066626, 0.0349238730429426, 0.330497309516494,
-                      	 0.419450439986695, 0.614822832694528,
-                      	 0.57488895407417))
+  table <- results[["results"]][["validationMeasures"]]
+  jaspTools::expect_snapshot_table(table, "evaluation-metrics")
 })
 
 test_that("Feature Contributions to Predictions for Test Set Cases table results match", {

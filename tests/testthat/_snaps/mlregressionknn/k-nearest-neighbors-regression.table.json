@@ -1,0 +1,53 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "distance": "Euclidean",
+      "nTest": 30,
+      "nTrain": 120,
+      "nn": 3,
+      "testMSE": 0.14537037037037043,
+      "weights": "rectangular"
+    }
+  ],
+  "footnotes": [],
+  "name": "regressionTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "nn",
+        "title": "Nearest neighbors",
+        "type": "integer"
+      },
+      {
+        "name": "weights",
+        "title": "Weights",
+        "type": "string"
+      },
+      {
+        "name": "distance",
+        "title": "Distance",
+        "type": "string"
+      },
+      {
+        "name": "nTrain",
+        "title": "n(Train)",
+        "type": "integer"
+      },
+      {
+        "name": "nTest",
+        "title": "n(Test)",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "testMSE",
+        "title": "Test MSE",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Summary: K-Nearest Neighbors Regression"
+}

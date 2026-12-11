@@ -1,0 +1,99 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "dl": 0.7260346554532542,
+      "predictor": "Color",
+      "relIn": 56.337465993311916
+    },
+    {
+      "dl": 0.6042712832162503,
+      "predictor": "Proline",
+      "relIn": 33.63730169902504
+    },
+    {
+      "dl": 0.4677656766352382,
+      "predictor": "Malic",
+      "relIn": 3.1111249004574617
+    },
+    {
+      "dl": 0.46385107093065275,
+      "predictor": "Alcalinity",
+      "relIn": 2.6121242423561375
+    },
+    {
+      "dl": 0.46551376690458124,
+      "predictor": "Ash",
+      "relIn": 2.318080690458857
+    },
+    {
+      "dl": 0.4611352045738837,
+      "predictor": "Nonflavanoids",
+      "relIn": 1.9839024743905886
+    },
+    {
+      "dl": 0.4566443573417195,
+      "predictor": "Magnesium",
+      "relIn": 0
+    },
+    {
+      "dl": 0.4566443573417195,
+      "predictor": "Phenols",
+      "relIn": 0
+    },
+    {
+      "dl": 0.4566443573417195,
+      "predictor": "Flavanoids",
+      "relIn": 0
+    },
+    {
+      "dl": 0.4566443573417195,
+      "predictor": "Proanthocyanins",
+      "relIn": 0
+    },
+    {
+      "dl": 0.4566443573417195,
+      "predictor": "Hue",
+      "relIn": 0
+    },
+    {
+      "dl": 0.4566443573417195,
+      "predictor": "Dilution",
+      "relIn": 0
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Mean dropout loss (defined as root mean squared error (RMSE)) is based on 50 permutations."
+    }
+  ],
+  "name": "featureImportanceTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "predictor",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "relIn",
+        "title": "Relative Influence",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "dl",
+        "title": "Mean dropout loss",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Feature Importance Metrics"
+}

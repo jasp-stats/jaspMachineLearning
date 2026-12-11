@@ -21,9 +21,9 @@ results <- jaspTools::runAnalysis("mlClassificationRandomForest", "iris.csv", op
 
 test_that("Random Forest Classification table results match (fixed model)", {
 	testthat::skip_on_os("mac")
-	table <- results[["results"]][["classificationTable"]][["data"]]
-	jaspTools::expect_equal_tables(table,
-		list(30, 120, 0.930232558139535, 2, 0.933333333333333, 100))
+	snapshotTableNode <- results[["results"]][["classificationTable"]]
+	table <- snapshotTableNode[["data"]]
+	jaspTools::expect_snapshot_table(snapshotTableNode, "random-forest-classification-table-results-match-fixed-model")
 })
 
 test_that("Random Forest Classification table results match (fixed model)", {
@@ -85,20 +85,15 @@ test_that("Andrews Curves Plot matches", {
 })
 
 test_that("Class Proportions table results match", {
-  table <- results[["results"]][["classProportionsTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                      list(0.331460674157303, 1, 0.4, 0.289473684210526, 0.413793103448276,
-                      	 0.398876404494382, 2, 0.428571428571429,
-                      	 0.412280701754386, 0.310344827586207,
-                      	 0.269662921348315, 3, 0.171428571428571,
-                      	 0.298245614035088, 0.275862068965517))
+  table <- results[["results"]][["classProportionsTable"]]
+  jaspTools::expect_snapshot_table(table, "class-proportions")
 })
 
 test_that("Random Forest Classification table results match", {
   testthat::skip_on_os("mac")
-  table <- results[["results"]][["classificationTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                      list(35, 114, 29, 0.970588235294118, 3, 1, 28, 0.96551724137931))
+  snapshotTableNode <- results[["results"]][["classificationTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "random-forest-classification")
 })
 
 test_that("Random Forest Classification table results match", {
@@ -109,9 +104,8 @@ test_that("Random Forest Classification table results match", {
 })
 
 test_that("Confusion Matrix table results match", {
-  table <- results[["results"]][["confusionTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                      list("Observed", 1, 14, 0, 0, "", 2, 0, 15, 0, "", 3, 0, 0, 6))
+  table <- results[["results"]][["confusionTable"]]
+  jaspTools::expect_snapshot_table(table, "confusion-matrix")
 })
 
 test_that("Data Split plot matches", {
@@ -165,38 +159,16 @@ test_that("Feature Contributions to Predictions for Test Set Cases table results
 # Tests specific for windows and linux
 test_that("Feature Importance Metrics table results match", {
   testthat::skip_on_os("mac")
-  table <- results[["results"]][["featureImportanceTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                      list(0.135928396478208, 0.111688024683606, 29.0487904157496, "Alcohol",
-                      	 0.0920527437103404, 0.0989225853789569,
-                      	 29.4789593939614, "Color", 0.18281082872092,
-                      	 0.0490298104353404, 26.8787329180026, "Proline",
-                      	 0.0835026859714137, 0.0254293424204436,
-                      	 23.4850677802097, "Dilution", 0.0436856352692939,
-                      	 0.0235573046613091, 20.9381982957266, "Hue",
-                      	 0.048889693177042, 0.0114680242099597,
-                      	 20.3186932329177, "Flavanoids", 0.0502705804601849,
-                      	 0.011008376330957, 17.5684887645844, "Alcalinity",
-                      	 0, 0.00213880355009387, 15.0974395601245, "Malic",
-                      	 0.010562119584676, 0.0018373442566991,
-                      	 13.7979477542814, "Magnesium", 0.0148501048016461,
-                      	 0.00159924901860386, 13.1016348151441,
-                      	 "Nonflavanoids", 0.00358037952022914,
-                      	 5.49450549450549e-05, 12.9194281021941, "Ash",
-                      	 0.0311452332129024, -0.000442495718993415,
-                      	 14.6662077788322, "Proanthocyanins",
-                      	 0.0964411209147691, -0.00428997419204792,
-                      	 19.052062853152, "Phenols"))
+  snapshotTableNode <- results[["results"]][["featureImportanceTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "feature-importance-metrics")
 })
 
 test_that("Evaluation Metrics table results match", {
   testthat::skip_on_os("mac")
-  table <- results[["results"]][["validationMeasures"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(1, 1, 1, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0.4, 14, 1, 1, 1, 1, 1, 0, 0, 0, 0,
-    	 2, 1, 1, 1, 1, 0.428571428571429, 15, 1, 1, 1, 1, 1, 0, 0, 0, 0, 3, 1,
-    	 1, 1, 1, 0.171428571428571, 6, 1, 1, 1, 1, 1, 0, 0, 0, 0,
-    	 "Average / Total", 1, 1, 1, 1, 1, 35, 1, 1))
+  snapshotTableNode <- results[["results"]][["validationMeasures"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "evaluation-metrics")
 })
 
 test_that("Mean Decrease in Accuracy plot matches", {

@@ -1,0 +1,54 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "distribution": "Gaussian",
+      "nTest": 30,
+      "nTrain": 120,
+      "shrinkage": 0.1,
+      "testMSE": 0.10217379831287404,
+      "trees": 100
+    }
+  ],
+  "footnotes": [],
+  "name": "regressionTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "trees",
+        "title": "Trees",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "shrinkage",
+        "title": "Shrinkage",
+        "type": "number"
+      },
+      {
+        "name": "distribution",
+        "title": "Loss function",
+        "type": "integer"
+      },
+      {
+        "name": "nTrain",
+        "title": "n(Train)",
+        "type": "integer"
+      },
+      {
+        "name": "nTest",
+        "title": "n(Test)",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "testMSE",
+        "title": "Test MSE",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Summary: Boosting Regression"
+}

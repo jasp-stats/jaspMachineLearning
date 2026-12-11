@@ -66,26 +66,18 @@ test_that("Andrews Curves Plot matches", {
 })
 
 test_that("Class Proportions table results match", {
-  table <- results[["results"]][["classProportionsTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                      list(0.331460674157303, 1, 0.4, 0.289473684210526, 0.413793103448276,
-                      	 0.398876404494382, 2, 0.428571428571429,
-                      	 0.412280701754386, 0.310344827586207,
-                      	 0.269662921348315, 3, 0.171428571428571,
-                      	 0.298245614035088, 0.275862068965517))
+  table <- results[["results"]][["classProportionsTable"]]
+  jaspTools::expect_snapshot_table(table, "class-proportions")
 })
 
 test_that("K-Nearest Neighbors Classification table results match", {
-  table <- results[["results"]][["classificationTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                      list("Euclidean", 35, 114, 29, 1, 0.942857142857143, 0.96551724137931,
-                      	 "rectangular"))
+  table <- results[["results"]][["classificationTable"]]
+  jaspTools::expect_snapshot_table(table, "k-nearest-neighbors-classification")
 })
 
 test_that("Confusion Matrix table results match", {
-  table <- results[["results"]][["confusionTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                      list("Observed", 1, 14, 0, 0, "", 2, 2, 13, 0, "", 3, 0, 0, 6))
+  table <- results[["results"]][["confusionTable"]]
+  jaspTools::expect_snapshot_table(table, "confusion-matrix")
 })
 
 test_that("Data Split plot matches", {
@@ -113,56 +105,21 @@ test_that("ROC Curves Plot matches", {
 })
 
 test_that("Evaluation Metrics table results match", {
-  table <- results[["results"]][["validationMeasures"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-   list(0.942857142857143, 0.952380952380952, 0.933333333333333, 0.125, 0, 0,
-   	 0.0952380952380952, 1, 0.889756521002609, 1, 0.875, 1,
-   	 0.457142857142857, 14, 0.904761904761905, 0.875, 0.942857142857143,
-   	 0.933333333333333, 0.928571428571429, 0, 0.133333333333333,
-   	 0.0909090909090909, 0, 2, 0.887625364598595, 0.909090909090909, 1,
-   	 0.866666666666667, 0.371428571428571, 15, 1, 0.866666666666667, 1, 1,
-   	 1, 0, 0, 0, 0, 3, 1, 1, 1, 1, 0.171428571428571, 6, 1, 1,
-   	 0.961904761904762, 0.961904761904762, 0.942721088435374,
-   	 0.0416666666666667, 0.0444444444444444, 0.0303030303030303,
-   	 0.0317460317460317, "Average / Total", 0.925793961867068,
-   	 0.96969696969697, 0.95, 0.942857142857143, 1, 35, 0.968253968253968,
-   	 0.913888888888889))
+  table <- results[["results"]][["validationMeasures"]]
+  jaspTools::expect_snapshot_table(table, "evaluation-metrics")
 })
 
 test_that("Additive Explanations for Predictions of Test Set Cases table results match", {
-	table <- results[["results"]][["tableShap"]][["data"]]
-	jaspTools::expect_equal_tables(table,
-		list(0.0701754385964912, 0.166666666666667, 0.0526315789473685,
-			 0.0263157894736842, 0, 0.114035087719298, 0, 0, 0.043859649122807,
-			 0.0789473684210527, 0.0614035087719298, 0, 0.0964912280701754,
-			 0.289473684210526, 1, "1 (1)", 0.0175438596491228, 0.201754385964912,
-			 0.00877192982456143, 0, 0, 0.192982456140351, 0, 0.00877192982456143,
-			 0.0350877192982456, 0, 0, 0.087719298245614, 0.157894736842105,
-			 0.289473684210526, 2, "1 (1)", 0.0175438596491228, 0.105263157894737,
-			 0.00877192982456138, 0.201754385964912, 0, 0.0175438596491228,
-			 0.140350877192982, 0.0350877192982456, 0.00877192982456143,
-			 0.0175438596491228, 0.0350877192982457, 0.12280701754386, 0,
-			 0.289473684210526, 3, "1 (1)", 0.0263157894736842, 0.201754385964912,
-			 -0.00877192982456143, 0, 0, 0.18421052631579, 0, -0.00877192982456143,
-			 0.0350877192982456, 0, 0.0350877192982456, 0.0964912280701755,
-			 0.149122807017544, 0.289473684210526, 4, "1 (1)", 0.043859649122807,
-			 0.201754385964912, 0.0175438596491229, 0.00877192982456143, 0,
-			 0.219298245614035, 0, 0.00877192982456132, -0.00877192982456132,
-			 0.0701754385964912, 0.0438596491228069, 0, 0.105263157894737,
-			 0.289473684210526, 5, "1 (1)"))
+	table <- results[["results"]][["tableShap"]]
+	jaspTools::expect_snapshot_table(table, "additive-explanations-for-predictions-of-test-set-cases")
 })
 
 # Tests specific for windows and linux
 test_that("Feature Importance Metrics table results match", {
 	testthat::skip_on_os("mac")
-	table <- results[["results"]][["featureImportanceTable"]][["data"]]
-	jaspTools::expect_equal_tables(table,
-		list(21.9206100853033, "Proline", 14.1839241728433, "Color",
-			 12.1576492910086, "Alcohol", 9.76296079429475, "Alcalinity",
-			 9.02613356453666, "Ash", 7.36827229758095, "Flavanoids",
-			 7.18406549014142, "Proanthocyanins", 6.2630314529438, "Magnesium",
-			 6.07882464550428, "Malic", 4.05254976366952, "Hue", 2.57889530415333,
-			 "Nonflavanoids", 0.552620422318571, "Dilution", 0, "Phenols"))
+	snapshotTableNode <- results[["results"]][["featureImportanceTable"]]
+	table <- snapshotTableNode[["data"]]
+	jaspTools::expect_snapshot_table(snapshotTableNode, "feature-importance-metrics")
 })
 
 # Tests specific for mac

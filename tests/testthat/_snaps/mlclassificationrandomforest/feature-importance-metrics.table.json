@@ -1,0 +1,123 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "MDiA": 0.13592839647820848,
+      "MDiNI": 0.1116880246836064,
+      "dl": 29.0487904157496,
+      "predictor": "Alcohol"
+    },
+    {
+      "MDiA": 0.0920527437103404,
+      "MDiNI": 0.09892258537895686,
+      "dl": 29.478959393961365,
+      "predictor": "Color"
+    },
+    {
+      "MDiA": 0.18281082872092044,
+      "MDiNI": 0.04902981043534039,
+      "dl": 26.878732918002555,
+      "predictor": "Proline"
+    },
+    {
+      "MDiA": 0.08350268597141375,
+      "MDiNI": 0.025429342420443642,
+      "dl": 23.485067780209704,
+      "predictor": "Dilution"
+    },
+    {
+      "MDiA": 0.04368563526929391,
+      "MDiNI": 0.02355730466130911,
+      "dl": 20.938198295726593,
+      "predictor": "Hue"
+    },
+    {
+      "MDiA": 0.04888969317704198,
+      "MDiNI": 0.011468024209959694,
+      "dl": 20.318693232917653,
+      "predictor": "Flavanoids"
+    },
+    {
+      "MDiA": 0.0502705804601849,
+      "MDiNI": 0.011008376330956976,
+      "dl": 17.568488764584387,
+      "predictor": "Alcalinity"
+    },
+    {
+      "MDiA": 0,
+      "MDiNI": 0.0021388035500938727,
+      "dl": 15.09743956012449,
+      "predictor": "Malic"
+    },
+    {
+      "MDiA": 0.010562119584675974,
+      "MDiNI": 0.0018373442566990954,
+      "dl": 13.797947754281411,
+      "predictor": "Magnesium"
+    },
+    {
+      "MDiA": 0.01485010480164606,
+      "MDiNI": 0.0015992490186038572,
+      "dl": 13.101634815144084,
+      "predictor": "Nonflavanoids"
+    },
+    {
+      "MDiA": 0.003580379520229144,
+      "MDiNI": 5.49450549450549e-05,
+      "dl": 12.919428102194132,
+      "predictor": "Ash"
+    },
+    {
+      "MDiA": 0.03114523321290238,
+      "MDiNI": -0.000442495718993415,
+      "dl": 14.666207778832241,
+      "predictor": "Proanthocyanins"
+    },
+    {
+      "MDiA": 0.09644112091476907,
+      "MDiNI": -0.004289974192047925,
+      "dl": 19.052062853151966,
+      "predictor": "Phenols"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Mean dropout loss (defined as cross entropy) is based on 50 permutations."
+    }
+  ],
+  "name": "featureImportanceTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "predictor",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "MDiA",
+        "title": "Mean decrease in accuracy",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "MDiNI",
+        "title": "Total increase in node purity",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "dl",
+        "title": "Mean dropout loss",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Feature Importance Metrics"
+}
