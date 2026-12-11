@@ -1,0 +1,64 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "dataset": 0.3333333333333333,
+      "group": "setosa",
+      "test": 0.36666666666666664,
+      "train": 0.34375,
+      "valid": 0.25
+    },
+    {
+      "dataset": 0.3333333333333333,
+      "group": "versicolor",
+      "test": 0.4,
+      "train": 0.3125,
+      "valid": 0.3333333333333333
+    },
+    {
+      "dataset": 0.3333333333333333,
+      "group": "virginica",
+      "test": 0.23333333333333334,
+      "train": 0.34375,
+      "valid": 0.4166666666666667
+    }
+  ],
+  "footnotes": [],
+  "name": "classProportionsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "group",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "dataset",
+        "title": "Data Set",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "train",
+        "title": "Training Set",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "valid",
+        "title": "Validation Set",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "test",
+        "title": "Test Set",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Class Proportions"
+}

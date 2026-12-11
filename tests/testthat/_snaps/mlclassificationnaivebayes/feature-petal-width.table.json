@@ -1,0 +1,54 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "level": "setosa",
+      "mean": -1.2437738525103015,
+      "sd": 0.15010195744483465
+    },
+    {
+      "level": "versicolor",
+      "mean": 0.15968680531314194,
+      "sd": 0.2679254156567195
+    },
+    {
+      "level": "virginica",
+      "mean": 1.108384887787861,
+      "sd": 0.36359697362812105
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The table displays the mean and standard deviation of the feature given the target class."
+    }
+  ],
+  "name": "tablePosterior_feature4",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "level",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "sd",
+        "title": "Std. deviation",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Feature: Petal.Width"
+}

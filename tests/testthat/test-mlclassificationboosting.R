@@ -1,7 +1,7 @@
 context("Machine Learning Boosting Classification")
 
 # Test fixed model #########################################################
-options <- initMlOptions("mlClassificationBoosting")
+options <- initMlOptions("mlClassificationBoosting", "iris.csv")
 options$holdoutData <- "holdoutManual"
 options$modelOptimization <- "manual"
 options$modelValid <- "validationManual"
@@ -24,7 +24,7 @@ jaspTools::expect_equal_tables(table,
 		list(30, 120, 0.1, 0.933333333333333, 100))
 
 # Test optimized model #########################################################
-options <- initMlOptions("mlClassificationBoosting")
+options <- initMlOptions("mlClassificationBoosting", "wine.csv")
 options$addPredictions <- FALSE
 options$addIndicator <- FALSE
 options$andrewsCurve <- TRUE
@@ -225,7 +225,7 @@ test_that("ROC Curves Plot matches", {
 data <- iris
 data$predictions <- NA_real_
 data$testSet <- NA_real_
-options <- initMlOptions("mlClassificationBoosting")
+options <- initMlOptions("mlClassificationBoosting", data)
 options$target <- "Species"
 options$target.types <- "nominal"
 options$predictors <- c("Sepal.Length", "Sepal.Width", "Petal.Length", "Petal.Width")

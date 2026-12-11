@@ -1,7 +1,7 @@
 context("Machine Learning Random Forest Regression")
 
 # Test fixed model #############################################################
-options <- initMlOptions("mlRegressionRandomForest")
+options <- initMlOptions("mlRegressionRandomForest", "iris.csv")
 options$target <- "Sepal.Length"
 options$target.types <- "scale"
 options$predictors <- c("Sepal.Width", "Petal.Length", "Petal.Width")
@@ -35,7 +35,7 @@ test_that("Random Forest Regression table results match", {
 })
 
 # Test optimized model #########################################################
-options <- initMlOptions("mlRegressionRandomForest")
+options <- initMlOptions("mlRegressionRandomForest", "wine.csv")
 options$addIndicator <- FALSE
 options$addPredictions <- FALSE
 options$savePath <- ""

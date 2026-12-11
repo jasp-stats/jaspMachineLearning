@@ -1,7 +1,7 @@
 context("Machine Learning SVM Regression")
 
 # Test fixed model #############################################################
-options <- initMlOptions("mlRegressionSvm")
+options <- initMlOptions("mlRegressionSvm", "iris.csv")
 options$target <- "Sepal.Length"
 options$target.types <- "scale"
 options$predictors <- c("Sepal.Width", "Petal.Length", "Petal.Width")
@@ -23,7 +23,7 @@ jaspTools::expect_equal_tables(table,
 		list(1, 30, 120, 0.0909054981006285, 116))
 
 # Test optimized model #########################################################
-options <- initMlOptions("mlRegressionSvm")
+options <- initMlOptions("mlRegressionSvm", "iris.csv")
 options$target <- "Sepal.Length"
 options$target.types <- "scale"
 options$predictors <- c("Sepal.Width", "Petal.Length", "Petal.Width")

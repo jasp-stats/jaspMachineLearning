@@ -1,7 +1,7 @@
 context("Machine Learning Boosting Regression")
 
 # Test fixed model #############################################################
-options <- initMlOptions("mlRegressionBoosting")
+options <- initMlOptions("mlRegressionBoosting", "iris.csv")
 options$target <- "Sepal.Length"
 options$target.types <- "scale"
 options$predictors <- c("Sepal.Width", "Petal.Length", "Petal.Width")
@@ -35,7 +35,7 @@ test_that("Boosting Regression table results match", {
 })
 
 # Test optimized model #########################################################
-options <- initMlOptions("mlRegressionBoosting")
+options <- initMlOptions("mlRegressionBoosting", "wine.csv")
 options$addIndicator <- FALSE
 options$addPredictions <- FALSE
 options$featureImportanceTable <- TRUE
@@ -158,7 +158,7 @@ test_that("Feature Contributions to Predictions for Test Set Cases table results
 data <- iris
 data$predictions <- NA_real_
 data$testSet <- NA_real_
-options <- initMlOptions("mlRegressionBoosting")
+options <- initMlOptions("mlRegressionBoosting", data)
 options$target <- "Sepal.Length"
 options$target.types <- "scale"
 options$predictors <- c("Sepal.Width", "Petal.Length", "Petal.Width")

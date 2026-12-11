@@ -1,0 +1,55 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "dataset": 0.33146067415730335,
+      "group": "1",
+      "test": 0.4,
+      "train": 0.3146853146853147
+    },
+    {
+      "dataset": 0.398876404494382,
+      "group": "2",
+      "test": 0.42857142857142855,
+      "train": 0.3916083916083916
+    },
+    {
+      "dataset": 0.2696629213483146,
+      "group": "3",
+      "test": 0.17142857142857143,
+      "train": 0.2937062937062937
+    }
+  ],
+  "footnotes": [],
+  "name": "classProportionsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "group",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "dataset",
+        "title": "Data Set",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "train",
+        "title": "Training Set",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "test",
+        "title": "Test Set",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Class Proportions"
+}

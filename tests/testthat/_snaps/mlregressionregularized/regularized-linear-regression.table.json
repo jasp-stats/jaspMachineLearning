@@ -1,0 +1,69 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "lambda": 0.047800147480840195,
+      "nTest": 35,
+      "nTrain": 114,
+      "nValid": 29,
+      "penalty": "L1 (Lasso)",
+      "testMSE": 0.3814122354352713,
+      "validMSE": 0.3000368250452868
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The model is optimized with respect to the <i>validation set mean squared error<\/i>."
+    }
+  ],
+  "name": "regressionTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "penalty",
+        "title": "Penalty",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lambda",
+        "title": "λ",
+        "type": "number"
+      },
+      {
+        "name": "nTrain",
+        "title": "n(Train)",
+        "type": "integer"
+      },
+      {
+        "name": "nValid",
+        "title": "n(Validation)",
+        "type": "integer"
+      },
+      {
+        "name": "nTest",
+        "title": "n(Test)",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "validMSE",
+        "title": "Validation MSE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "testMSE",
+        "title": "Test MSE",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Summary: Regularized Linear Regression"
+}

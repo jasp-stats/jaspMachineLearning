@@ -1,0 +1,155 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "coefs": 7.760619122231955,
+      "lower": -3861.8910769722575,
+      "p": 0.9968637438397008,
+      "se": 1974.3483689587204,
+      "upper": 3877.4123152167217,
+      "var": "(Intercept) : setosa",
+      "z": 0.0039307243059262835
+    },
+    {
+      "coefs": 21.92450751954372,
+      "lower": -1.8696462563842537,
+      "p": 0.0709248822041545,
+      "se": 12.140097452613022,
+      "upper": 45.71866129547169,
+      "var": "(Intercept) : versicolor",
+      "z": 1.8059581156677382
+    },
+    {
+      "coefs": 7.048388363935768,
+      "lower": -7594.8094837506005,
+      "p": 0.9985500334164462,
+      "se": 3878.5701839814524,
+      "upper": 7608.906260478471,
+      "var": "Sepal.Length : setosa",
+      "z": 0.0018172646180403562
+    },
+    {
+      "coefs": 0.044704415222405966,
+      "lower": -5.599903789614627,
+      "p": 0.9876152476215816,
+      "se": 2.8799550651751686,
+      "upper": 5.6893126200594395,
+      "var": "Sepal.Length : versicolor",
+      "z": 0.015522608586147122
+    },
+    {
+      "coefs": 5.283799109600752,
+      "lower": -2451.2861757792107,
+      "p": 0.9966364024764495,
+      "se": 1253.375059065331,
+      "upper": 2461.853773998412,
+      "var": "Sepal.Width : setosa",
+      "z": 0.004215656815080552
+    },
+    {
+      "coefs": 3.288020619058773,
+      "lower": -1.1343840727688375,
+      "p": 0.14505657075811182,
+      "se": 2.2563703857371746,
+      "upper": 7.710425310886384,
+      "var": "Sepal.Width : versicolor",
+      "z": 1.45721670513086
+    },
+    {
+      "coefs": -42.68740911213736,
+      "lower": -11364.583648183516,
+      "p": 0.9941039002026646,
+      "se": 5776.583819078848,
+      "upper": 11279.208829959241,
+      "var": "Petal.Length : setosa",
+      "z": -0.007389732487071299
+    },
+    {
+      "coefs": -18.066612760705308,
+      "lower": -40.701379164741326,
+      "p": 0.11772281285159679,
+      "se": 11.548562413685236,
+      "upper": 4.568153643330707,
+      "var": "Petal.Length : versicolor",
+      "z": -1.5644036126345973
+    },
+    {
+      "coefs": -21.229736539471016,
+      "lower": -11095.710423021617,
+      "p": 0.9970021605856731,
+      "se": 5650.349074695372,
+      "upper": 11053.250949942674,
+      "var": "Petal.Width : setosa",
+      "z": -0.0037572433594495356
+    },
+    {
+      "coefs": -12.638411908110095,
+      "lower": -26.659695914622887,
+      "p": 0.07728529890944366,
+      "se": 7.153847783485255,
+      "upper": 1.3828720984026965,
+      "var": "Petal.Width : versicolor",
+      "z": -1.7666593266474055
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The regression coefficients for numeric features are standardized."
+    }
+  ],
+  "name": "coefTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "var",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "coefs",
+        "title": "Coefficient (β)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "se",
+        "title": "Standard Error",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "z",
+        "title": "z",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower",
+        "overTitle": "95% Confidence interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper",
+        "overTitle": "95% Confidence interval",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Regression Coefficients"
+}

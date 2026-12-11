@@ -1,0 +1,188 @@
+{
+  "casesAcrossColumns": true,
+  "data": [
+    {
+      "accuracy": 0.9333333333333333,
+      "auc": 1,
+      "f1": 0.9166666666666666,
+      "fdr": 0.15384615384615385,
+      "fnr": 0,
+      "for": 0,
+      "fpr": 0.10526315789473684,
+      "group": "setosa",
+      "mcc": 0.8701063269755686,
+      "npv": 1,
+      "precision": 0.8461538461538461,
+      "recall": 1,
+      "stp": 0.43333333333333335,
+      "support": 11,
+      "tnr": 0.8947368421052632,
+      "ts": 0.8461538461538461
+    },
+    {
+      "accuracy": 0.9,
+      "auc": 0.7361111111111112,
+      "f1": 0.8571428571428571,
+      "fdr": 0,
+      "fnr": 0.25,
+      "for": 0.14285714285714285,
+      "fpr": 0,
+      "group": "versicolor",
+      "mcc": 0.8017837257372731,
+      "npv": 0.8571428571428571,
+      "precision": 1,
+      "recall": 0.75,
+      "stp": 0.3,
+      "support": 12,
+      "tnr": 1,
+      "ts": 0.75
+    },
+    {
+      "accuracy": 0.9666666666666667,
+      "auc": 0.9285714285714286,
+      "f1": 0.9333333333333333,
+      "fdr": 0.125,
+      "fnr": 0,
+      "for": 0,
+      "fpr": 0.043478260869565216,
+      "group": "virginica",
+      "mcc": 0.9148532788043832,
+      "npv": 1,
+      "precision": 0.875,
+      "recall": 1,
+      "stp": 0.26666666666666666,
+      "support": 7,
+      "tnr": 0.9565217391304348,
+      "ts": 0.875
+    },
+    {
+      "accuracy": 0.9333333333333333,
+      "auc": 0.8882275132275133,
+      "f1": 0.8967460317460317,
+      "fdr": 0.09294871794871795,
+      "fnr": 0.08333333333333333,
+      "for": 0.047619047619047616,
+      "fpr": 0.04958047292143402,
+      "group": "Average / Total",
+      "mcc": 0.8622477771724083,
+      "npv": 0.9523809523809523,
+      "precision": 0.9144230769230769,
+      "recall": 0.9,
+      "stp": 1,
+      "support": 30,
+      "tnr": 0.950419527078566,
+      "ts": 0.8237179487179487
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "All metrics are calculated for every class against all other classes."
+    }
+  ],
+  "name": "validationMeasures",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "group",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "support",
+        "title": "Support",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "accuracy",
+        "title": "Accuracy",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "precision",
+        "title": "Precision (Positive Predictive Value)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "recall",
+        "title": "Recall (True Positive Rate)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "fpr",
+        "title": "False Positive Rate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "fdr",
+        "title": "False Discovery Rate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "f1",
+        "title": "F1 Score",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mcc",
+        "title": "Matthews Correlation Coefficient",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "auc",
+        "title": "Area Under Curve (AUC)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "npv",
+        "title": "Negative Predictive Value",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "tnr",
+        "title": "True Negative Rate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "fnr",
+        "title": "False Negative Rate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "for",
+        "title": "False Omission Rate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "ts",
+        "title": "Threat Score",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "stp",
+        "title": "Statistical Parity",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Performance Metrics"
+}

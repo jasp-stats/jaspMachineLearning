@@ -1,0 +1,48 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "obs_name": "Observed",
+      "varname_obs": "Black",
+      "varname_pred1": 11,
+      "varname_pred2": 6
+    },
+    {
+      "obs_name": "",
+      "varname_obs": "Red",
+      "varname_pred1": 14,
+      "varname_pred2": 9
+    }
+  ],
+  "footnotes": [],
+  "name": "confusionTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "obs_name",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "varname_obs",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "varname_pred1",
+        "overTitle": "Predicted",
+        "title": "Black",
+        "type": "integer"
+      },
+      {
+        "name": "varname_pred2",
+        "overTitle": "Predicted",
+        "title": "Red",
+        "type": "integer"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Confusion Matrix"
+}

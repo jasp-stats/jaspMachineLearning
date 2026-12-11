@@ -1,7 +1,7 @@
 context("Machine Learning KNN Regression")
 
 # Test fixed model #############################################################
-options <- initMlOptions("mlRegressionKnn")
+options <- initMlOptions("mlRegressionKnn", "iris.csv")
 options$target <- "Sepal.Length"
 options$target.types <- "scale"
 options$predictors <- c("Sepal.Width", "Petal.Length", "Petal.Width")
@@ -35,7 +35,7 @@ test_that("K-Nearest Neighbors Regression table results match", {
 })
 
 # Test optimized model #########################################################
-options <- initMlOptions("mlRegressionKnn")
+options <- initMlOptions("mlRegressionKnn", "wine.csv")
 options$addIndicator <- FALSE
 options$addPredictions <- FALSE
 options$savePath <- ""

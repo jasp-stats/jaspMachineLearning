@@ -1,0 +1,59 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Hartigan, J. A., & Wong, M. A. (1979). Algorithm AS 136: A k-means clustering algorithm. Journal of the Royal Statistical Society. Series C (Applied Statistics), 28(1), 100-108."
+  ],
+  "data": [
+    {
+      "Silh": 0.46,
+      "aic": 162.89,
+      "bic": 199.02,
+      "clusters": 3,
+      "measure": 0.7669658394004171,
+      "n": 150
+    }
+  ],
+  "footnotes": [],
+  "name": "clusteringTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "clusters",
+        "title": "Clusters",
+        "type": "integer"
+      },
+      {
+        "name": "n",
+        "title": "N",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "measure",
+        "title": "R²",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "aic",
+        "title": "AIC",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "bic",
+        "title": "BIC",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Silh",
+        "title": "Silhouette",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Summary: K-Means Clustering"
+}

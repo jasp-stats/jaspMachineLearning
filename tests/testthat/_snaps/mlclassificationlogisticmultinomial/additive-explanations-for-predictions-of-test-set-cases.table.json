@@ -1,0 +1,85 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "avg": 0.5187499999999564,
+      "id": 1,
+      "pred_jaspname": "Black (0.551)",
+      "x": 0.0012847841511341995,
+      "y": 0.030759945247787024
+    },
+    {
+      "avg": 0.5187499999999564,
+      "id": 2,
+      "pred_jaspname": "Black (0.774)",
+      "x": 0.0011712807141320836,
+      "y": 0.25406235002090627
+    },
+    {
+      "avg": 0.48125000000004353,
+      "id": 3,
+      "pred_jaspname": "Red (0.753)",
+      "x": -0.002981063740744805,
+      "y": 0.2745849779400337
+    },
+    {
+      "avg": 0.5187499999999564,
+      "id": 4,
+      "pred_jaspname": "Black (0.598)",
+      "x": 0.0013160285938895733,
+      "y": 0.07823681777443359
+    },
+    {
+      "avg": 0.5187499999999564,
+      "id": 5,
+      "pred_jaspname": "Black (0.722)",
+      "x": 5.461044275711924e-05,
+      "y": 0.20308949314338798
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Displayed values represent feature contributions to the predicted class probability without features (column 'Base') for the test set."
+    }
+  ],
+  "name": "tableShap",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "id",
+        "title": "Case",
+        "type": "integer"
+      },
+      {
+        "name": "pred_jaspname",
+        "title": "Predicted (Prob.)",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "avg",
+        "title": "Base",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "x",
+        "title": "x",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "y",
+        "title": "y",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Additive Explanations for Predictions of Test Set Cases"
+}

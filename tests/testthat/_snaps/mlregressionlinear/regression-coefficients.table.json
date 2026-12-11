@@ -1,0 +1,93 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "coefs": 2.5284087735013543,
+      "p": 6.331991135400273e-31,
+      "se": 0.15800072448990835,
+      "t": 16.002513796465827,
+      "var": "(Intercept)"
+    },
+    {
+      "coefs": 0.40330111589804873,
+      "p": 0.00013692660081638912,
+      "se": 0.10216106592061583,
+      "t": 3.9476987858704757,
+      "var": "Petal.Width"
+    },
+    {
+      "coefs": 0.5047157002295677,
+      "p": 4.754157947885953e-19,
+      "se": 0.046925824427256645,
+      "t": 10.75560645742019,
+      "var": "Sepal.Length"
+    },
+    {
+      "coefs": -0.06711452923750265,
+      "p": 0.10782646086042559,
+      "se": 0.04140864046178533,
+      "t": -1.6207856256338684,
+      "var": "Sepal.Width"
+    },
+    {
+      "coefs": 1.5895431746750035,
+      "p": 1.038296223192741e-12,
+      "se": 0.19823728207230995,
+      "t": 8.018386642807151,
+      "var": "Species (versicolor)"
+    },
+    {
+      "coefs": 2.119046107640882,
+      "p": 9.604244522683921e-12,
+      "se": 0.2792735131652168,
+      "t": 7.587708850811301,
+      "var": "Species (virginica)"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The regression coefficients for numeric features are standardized."
+    }
+  ],
+  "name": "coefTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "var",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "coefs",
+        "title": "Coefficient (β)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "se",
+        "title": "Standard Error",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Regression Coefficients"
+}

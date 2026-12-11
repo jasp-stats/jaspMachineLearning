@@ -1,0 +1,64 @@
+{
+  "casesAcrossColumns": true,
+  "data": [
+    {
+      "colTitle": "Values",
+      "mae": 0.18905675765949337,
+      "mape": 0.07436482570463805,
+      "mse": 0.05880860737267304,
+      "mse_scaled": 0.02167546506971429,
+      "r_squared": 0.9777028016542167,
+      "rmse": 0.24250486051350195
+    }
+  ],
+  "footnotes": [],
+  "name": "validationMeasures",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "colTitle",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mse",
+        "title": "MSE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mse_scaled",
+        "title": "MSE(scaled)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "rmse",
+        "title": "RMSE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mae",
+        "title": "MAE / MAD",
+        "type": "number"
+      },
+      {
+        "format": "pc",
+        "name": "mape",
+        "title": "MAPE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "r_squared",
+        "title": "R²",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Performance Metrics"
+}

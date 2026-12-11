@@ -1,0 +1,54 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "level": "setosa",
+      "mean": 0.8332360169409124,
+      "sd": 0.8408001932685294
+    },
+    {
+      "level": "versicolor",
+      "mean": -0.6628461312251156,
+      "sd": 0.7018042521517074
+    },
+    {
+      "level": "virginica",
+      "mean": -0.16888758237280496,
+      "sd": 0.747517837409444
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The table displays the mean and standard deviation of the feature given the target class."
+    }
+  ],
+  "name": "tablePosterior_feature2",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "level",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "sd",
+        "title": "Std. deviation",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Feature: Sepal.Width"
+}

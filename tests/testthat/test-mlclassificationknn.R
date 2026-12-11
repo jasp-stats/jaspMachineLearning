@@ -1,7 +1,7 @@
 context("Machine Learning KNN Classification")
 
 # Test fixed model #########################################################
-options <- initMlOptions("mlClassificationKnn")
+options <- initMlOptions("mlClassificationKnn", "iris.csv")
 options$holdoutData <- "holdoutManual"
 options$modelOptimization <- "manual"
 options$modelValid <- "validationManual"
@@ -24,7 +24,7 @@ jaspTools::expect_equal_tables(table,
 		list("Euclidean", 30, 120, 3, 0.933333333333333, "rectangular"))
 
 # Test optimized model #########################################################
-options <- initMlOptions("mlClassificationKnn")
+options <- initMlOptions("mlClassificationKnn", "wine.csv")
 options$addPredictions <- FALSE
 options$addIndicator <- FALSE
 options$andrewsCurve <- TRUE

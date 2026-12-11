@@ -1,0 +1,59 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "dl": 1.1330992195189717,
+      "imp": 34.95960766302812,
+      "predictor": "Petal.Length"
+    },
+    {
+      "dl": 0.35844564776505783,
+      "imp": 26.42912250927969,
+      "predictor": "Petal.Width"
+    },
+    {
+      "dl": 0.29774425708685825,
+      "imp": 22.808272937958744,
+      "predictor": "Species"
+    },
+    {
+      "dl": 0.39716593497768177,
+      "imp": 15.802996889733443,
+      "predictor": "Sepal.Width"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Mean dropout loss (defined as root mean squared error (RMSE)) is based on 50 permutations."
+    }
+  ],
+  "name": "featureImportanceTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "predictor",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "imp",
+        "title": "Relative Importance",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "dl",
+        "title": "Mean dropout loss",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Feature Importance Metrics"
+}

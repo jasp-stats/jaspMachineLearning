@@ -1,0 +1,235 @@
+{
+  "casesAcrossColumns": true,
+  "data": [
+    {
+      "centroid1": 1.5020228649671366,
+      "centroid10": 0.5702101427803509,
+      "centroid11": -0.07634124629149495,
+      "centroid12": 0.9835549585593909,
+      "centroid13": 0.7084834746630709,
+      "centroid2": -0.5696196012013026,
+      "centroid3": -0.24245783299696252,
+      "centroid4": -0.9566949586738427,
+      "centroid5": 1.2783789980740028,
+      "centroid6": 1.445851440427106,
+      "centroid7": 0.971839512074906,
+      "centroid8": -0.8184105974292384,
+      "centroid9": 0.7671779930924585,
+      "cluster": 1,
+      "percentage": 0.12384084356859978,
+      "silh_scores": 0.2179869391833512,
+      "size": 29,
+      "withinss": 141.36697841092754
+    },
+    {
+      "centroid1": 0.6274517998920527,
+      "centroid10": -0.37013980564352233,
+      "centroid11": 0.6236583333549239,
+      "centroid12": 0.3638282944051556,
+      "centroid13": 1.1054254662339251,
+      "centroid2": -0.48010579435586076,
+      "centroid3": 1.033312690289421,
+      "centroid4": -0.1482061295220074,
+      "centroid5": 0.7182523232255782,
+      "centroid6": 0.08770080445131212,
+      "centroid7": 0.5013024811113858,
+      "centroid8": -0.5773564005030316,
+      "centroid9": -0.08892825764352205,
+      "cluster": 2,
+      "percentage": 0.23543285914019926,
+      "silh_scores": 0.02397529485088573,
+      "size": 38,
+      "withinss": 268.75165701579857
+    },
+    {
+      "centroid1": -0.8753322837580905,
+      "centroid10": -0.9308989491990431,
+      "centroid11": 1.1924079918176382,
+      "centroid12": 0.18072723454140432,
+      "centroid13": -1.0126570007881526,
+      "centroid2": -0.8292096410530836,
+      "centroid3": -1.4088765971445123,
+      "centroid4": -1.0465270508018247,
+      "centroid5": -1.032143535675749,
+      "centroid6": 0.40726565997502784,
+      "centroid7": 0.4712682025392464,
+      "centroid8": -0.5773564005030316,
+      "centroid9": 0.3129175335182649,
+      "cluster": 3,
+      "percentage": 0.19829073897798613,
+      "silh_scores": 0.07614474634317585,
+      "size": 29,
+      "withinss": 226.35313042469755
+    },
+    {
+      "centroid1": -1.6759959348831646,
+      "centroid10": -0.9740342679340833,
+      "centroid11": 0.18615859607591212,
+      "centroid12": 0.19481193145400028,
+      "centroid13": -0.21242194578131068,
+      "centroid2": -0.24736989655771227,
+      "centroid3": 0.34075154907681315,
+      "centroid4": 0.6303386689205014,
+      "centroid5": -1.102159370031802,
+      "centroid6": -0.5514289065961204,
+      "centroid7": -0.3396573189085223,
+      "centroid8": 0.9493201800296126,
+      "centroid9": -0.4208878242554329,
+      "cluster": 4,
+      "percentage": 0.17892695060444466,
+      "silh_scores": 0.16466214642406066,
+      "size": 33,
+      "withinss": 204.24895078512762
+    },
+    {
+      "centroid1": 0.3934116557170312,
+      "centroid10": 1.4501706449751681,
+      "centroid11": -1.782590221679639,
+      "centroid12": -1.396758819669377,
+      "centroid13": -0.30768802375831567,
+      "centroid2": 0.8088930242185002,
+      "centroid3": 0.049146858039925315,
+      "centroid4": 0.6003946382111737,
+      "centroid5": -0.5420326951833773,
+      "centroid6": -0.583385392148492,
+      "centroid7": -1.270719954644849,
+      "centroid8": 0.7082659831034058,
+      "centroid9": -0.595603385630123,
+      "cluster": 5,
+      "percentage": 0.2635086077087702,
+      "silh_scores": 0.29930434702491726,
+      "size": 49,
+      "withinss": 300.80072602561387
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The Between Sum of Squares of the 5 cluster model is 1574.76"
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The Total Sum of Squares of the 5 cluster model is 2716.28"
+    }
+  ],
+  "name": "clusterInfoTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "cluster",
+        "title": "Cluster",
+        "type": "integer"
+      },
+      {
+        "name": "size",
+        "title": "Size",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "percentage",
+        "title": "Explained proportion within-cluster heterogeneity",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "withinss",
+        "title": "Within sum of squares",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "silh_scores",
+        "title": "Silhouette score",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "centroid1",
+        "title": "Center Alcohol",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "centroid2",
+        "title": "Center Malic",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "centroid3",
+        "title": "Center Ash",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "centroid4",
+        "title": "Center Alcalinity",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "centroid5",
+        "title": "Center Magnesium",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "centroid6",
+        "title": "Center Phenols",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "centroid7",
+        "title": "Center Flavanoids",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "centroid8",
+        "title": "Center Nonflavanoids",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "centroid9",
+        "title": "Center Proanthocyanins",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "centroid10",
+        "title": "Center Color",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "centroid11",
+        "title": "Center Hue",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "centroid12",
+        "title": "Center Dilution",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "centroid13",
+        "title": "Center Proline",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Cluster Information"
+}

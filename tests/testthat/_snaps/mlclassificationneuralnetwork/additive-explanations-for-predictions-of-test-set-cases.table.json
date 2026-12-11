@@ -1,0 +1,107 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Petal.Length": 0.5813312695886712,
+      "Petal.Width": 0.09063376183369487,
+      "Sepal.Length": -0.0017265863039621632,
+      "Sepal.Width": 0.005583727552707973,
+      "avg": 0.32417782732888817,
+      "id": 1,
+      "pred_jaspname": "setosa (1)"
+    },
+    {
+      "Petal.Length": 0.593545448266396,
+      "Petal.Width": 0.07881929556888567,
+      "Sepal.Length": 0.001067469140850319,
+      "Sepal.Width": 0.002389959694979904,
+      "avg": 0.32417782732888817,
+      "id": 2,
+      "pred_jaspname": "setosa (1)"
+    },
+    {
+      "Petal.Length": 0.5813312695886712,
+      "Petal.Width": 0.09063376183369487,
+      "Sepal.Length": 0.0015007182116106854,
+      "Sepal.Width": 0.0023564230371351247,
+      "avg": 0.32417782732888817,
+      "id": 3,
+      "pred_jaspname": "setosa (1)"
+    },
+    {
+      "Petal.Length": 0.593545448266396,
+      "Petal.Width": 0.07881929556888567,
+      "Sepal.Length": -0.0019271541604750642,
+      "Sepal.Width": 0.005384582996305287,
+      "avg": 0.32417782732888817,
+      "id": 4,
+      "pred_jaspname": "setosa (1)"
+    },
+    {
+      "Petal.Length": 0.5813312695886712,
+      "Petal.Width": 0.09063376183369487,
+      "Sepal.Length": 0.0010579792059242088,
+      "Sepal.Width": 0.0027991620428216013,
+      "avg": 0.32417782732888817,
+      "id": 5,
+      "pred_jaspname": "setosa (1)"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Displayed values represent feature contributions to the predicted class probability without features (column 'Base') for the test set."
+    }
+  ],
+  "name": "tableShap",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "id",
+        "title": "Case",
+        "type": "integer"
+      },
+      {
+        "name": "pred_jaspname",
+        "title": "Predicted (Prob.)",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "avg",
+        "title": "Base",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Sepal.Length",
+        "title": "Sepal.Length",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Sepal.Width",
+        "title": "Sepal.Width",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Petal.Length",
+        "title": "Petal.Length",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Petal.Width",
+        "title": "Petal.Width",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Additive Explanations for Predictions of Test Set Cases"
+}

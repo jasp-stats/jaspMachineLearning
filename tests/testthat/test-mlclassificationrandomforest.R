@@ -1,7 +1,7 @@
 context("Machine Learning Random Forest Classification")
 
 # Test fixed model #########################################################
-options <- initMlOptions("mlClassificationRandomForest")
+options <- initMlOptions("mlClassificationRandomForest", "iris.csv")
 options$holdoutData <- "holdoutManual"
 options$modelOptimization <- "manual"
 options$modelValid <- "validationManual"
@@ -34,7 +34,7 @@ test_that("Random Forest Classification table results match (fixed model)", {
 })
 
 # Test optimized model #########################################################
-options <- initMlOptions("mlClassificationRandomForest")
+options <- initMlOptions("mlClassificationRandomForest", "wine.csv")
 options$addPredictions <- FALSE
 options$addIndicator <- FALSE
 options$andrewsCurve <- TRUE

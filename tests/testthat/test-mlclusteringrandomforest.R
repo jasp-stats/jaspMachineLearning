@@ -1,7 +1,7 @@
 context("Machine Learning Random Forest Clustering")
 
 # Test fixed model #############################################################
-options <- initMlOptions("mlClusteringRandomForest")
+options <- initMlOptions("mlClusteringRandomForest", "iris.csv")
 options$predictors <- c("Sepal.Length", "Sepal.Width", "Petal.Length", "Petal.Width")
 options$predictors.types <- rep("scale", length(options$predictors))
 options$modelOptimization <- "manual"
@@ -28,7 +28,7 @@ test_that("Random Forest Clustering table results match", {
 })
 
 # Test optimized model #########################################################
-options <- initMlOptions("mlClusteringRandomForest")
+options <- initMlOptions("mlClusteringRandomForest", "wine.csv")
 options$addPredictions <- FALSE
 options$predictionsColumn <- ""
 options$validationMeasures <- TRUE
