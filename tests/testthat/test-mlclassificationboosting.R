@@ -60,28 +60,18 @@ set.seed(1)
 results <- jaspTools::runAnalysis("mlClassificationBoosting", "wine.csv", options)
 
 test_that("Class Proportions table results match", {
-  table <- results[["results"]][["classProportionsTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                      list(0.331460674157303, 1, 0.4, 0.289473684210526, 0.413793103448276,
-                      	 0.398876404494382, 2, 0.428571428571429,
-                      	 0.412280701754386, 0.310344827586207,
-                      	 0.269662921348315, 3, 0.171428571428571,
-                      	 0.298245614035088, 0.275862068965517))
+  table <- results[["results"]][["classProportionsTable"]]
+  jaspTools::expect_snapshot_table(table, "class-proportions")
 })
 
 test_that("Confusion Matrix table results match", {
-  table <- results[["results"]][["confusionTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                      list("Observed", 1, 14, 0, 0, "", 2, 0, 15, 0, "", 3, 0, 0, 6))
+  table <- results[["results"]][["confusionTable"]]
+  jaspTools::expect_snapshot_table(table, "confusion-matrix")
 })
 
 test_that("Evaluation Metrics table results match", {
-  table <- results[["results"]][["validationMeasures"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-   list(1, 0.989795918367347, 1, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0.4, 14, 1, 1, 1, 1,
-   	 1, 0, 0, 0, 0, 2, 1, 1, 1, 1, 0.428571428571429, 15, 1, 1, 1, 1, 1, 0, 0,
-   	 0, 0, 3, 1, 1, 1, 1, 0.171428571428571, 6, 1, 1, 1, 0.996598639455782, 1,
-   	 0, 0, 0, 0, "Average / Total", 1, 1, 1, 1, 1, 35, 1, 1))
+  table <- results[["results"]][["validationMeasures"]]
+  jaspTools::expect_snapshot_table(table, "evaluation-metrics")
 })
 
 test_that("Feature Contributions to Predictions for Test Set Cases table results match", {
@@ -125,26 +115,16 @@ test_that("Andrews Curves Plot matches", {
 })
 
 test_that("Boosting Classification table results match", {
-  table <- results[["results"]][["classificationTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-   list(35, 114, 29, 0.1, 1, 37, 1))
+  table <- results[["results"]][["classificationTable"]]
+  jaspTools::expect_snapshot_table(table, "boosting-classification")
 })
 
 # Tests specific for windows and linux
 test_that("Relative Influence table results match", {
   testthat::skip_on_os("mac")
-  table <- results[["results"]][["featureImportanceTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-   list(21.4684229860115, "Proline", 29.5932400467341, 15.6343238010218,
-   	 "Flavanoids", 22.2402862239123, 10.5930091966071, "Color",
-   	 18.1859793176053, 7.62411521522484, "Alcohol", 11.3696233469182,
-   	 4.0615176920658, "Dilution", 7.8530352998027, 6.00779839512275, "Hue",
-   	 6.44567758092844, 4.70268858213815, "Alcalinity", 1.95644097584882,
-   	 4.22207659424387, "Malic", 1.09818499126916, 3.41438532531419, "Ash",
-   	 0.539066635381255, 3.59393806804732, "Magnesium", 0.40333626609041,
-   	 3.71376375864298, "Phenols", 0.269195786679968, 3.30121524268066,
-   	 "Proanthocyanins", 0.0459335288292677, 3.25041213166829, "Nonflavanoids",
-   	 0))
+  snapshotTableNode <- results[["results"]][["featureImportanceTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "relative-influence")
 })
 
 test_that("Deviance Plot matches", {
