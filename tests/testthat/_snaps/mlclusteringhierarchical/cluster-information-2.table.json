@@ -1,0 +1,72 @@
+{
+  "casesAcrossColumns": true,
+  "data": [
+    {
+      "cluster": 1,
+      "percentage": 0.2425349848650654,
+      "size": 56,
+      "withinss": 261.4875317659939
+    },
+    {
+      "cluster": 2,
+      "percentage": 0.10910907367599308,
+      "size": 9,
+      "withinss": 117.63524501293071
+    },
+    {
+      "cluster": 3,
+      "percentage": 0.2307651293030976,
+      "size": 36,
+      "withinss": 248.79793780142222
+    },
+    {
+      "cluster": 4,
+      "percentage": 0.20290409676433233,
+      "size": 34,
+      "withinss": 218.75974502248368
+    },
+    {
+      "cluster": 5,
+      "percentage": 0.12361630717080062,
+      "size": 23,
+      "withinss": 133.2761253643599
+    },
+    {
+      "cluster": 6,
+      "percentage": 0.09107040822071094,
+      "size": 20,
+      "withinss": 98.18697403924635
+    }
+  ],
+  "footnotes": [],
+  "name": "clusterInfoTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "cluster",
+        "title": "Cluster",
+        "type": "integer"
+      },
+      {
+        "name": "size",
+        "title": "Size",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "percentage",
+        "title": "Explained proportion within-cluster heterogeneity",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "withinss",
+        "title": "Within sum of squares",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Cluster Information"
+}

@@ -1,7 +1,7 @@
 context("Machine Learning K-Means Clustering")
 
 # Test fixed model #############################################################
-options <- initMlOptions("mlClusteringModelBased")
+options <- initMlOptions("mlClusteringModelBased", "iris.csv")
 options$predictors <- c("Sepal.Length", "Sepal.Width", "Petal.Length", "Petal.Width")
 options$predictors.types <- rep("scale", length(options$predictors))
 options$modelOptimization <- "manual"
@@ -16,7 +16,7 @@ jaspTools::expect_equal_tables(table,
 		list(3, 150, 0.71682015857423, 193.04, 229.17, 0.37))
 
 # Test optimized model #########################################################
-options <- initMlOptions("mlClusteringModelBased")
+options <- initMlOptions("mlClusteringModelBased", "wine.csv")
 options$predictors <- c("Alcohol", "Malic", "Ash", "Alcalinity", "Magnesium", "Phenols",
     "Flavanoids", "Nonflavanoids", "Proanthocyanins", "Color",
     "Hue", "Dilution", "Proline")
@@ -38,21 +38,13 @@ results <- jaspTools::runAnalysis("mlClusteringModelBased", "wine.csv", options)
 
 
 test_that("Evaluation Metrics table results match", {
-	table <- results[["results"]][["clusterEvaluationMetrics"]][["data"]]
-	jaspTools::expect_equal_tables(table,
-		list("Maximum diameter", 11.17996, "Minimum separation", 1.790417,
-			 "Pearson's <unicode><unicode>", 0.5790489, "Dunn index",
-			 0.1601452, "Entropy", 1.084467, "Calinski-Harabasz index",
-			 66.8498))
+	table <- results[["results"]][["clusterEvaluationMetrics"]]
+	jaspTools::expect_snapshot_table(table, "evaluation-metrics")
 })
 
 test_that("Cluster Information table results match", {
-	table <- results[["results"]][["clusterInfoTable"]][["data"]]
-	jaspTools::expect_equal_tables(table,
-		list(1, 0.198670219387692, 0.408694169619655, 56, 259.150095821772,
-			2, 0.55585808750625, 0.111942422928099, 73, 725.074332149633,
-			3, 0.245471693106059, 0.357009685073831, 49, 320.199036302614
-			))
+	table <- results[["results"]][["clusterInfoTable"]]
+	jaspTools::expect_snapshot_table(table, "cluster-information")
 })
 
 test_that("All predictors plot matches", {
@@ -62,9 +54,8 @@ test_that("All predictors plot matches", {
 })
 
 test_that("Model-Based Clustering table results match", {
-	table <- results[["results"]][["clusteringTable"]][["data"]]
-	jaspTools::expect_equal_tables(table,
-		list(0.27, 1382.42, 1506.51, 3, 0.4330966, 178))
+	table <- results[["results"]][["clusteringTable"]]
+	jaspTools::expect_snapshot_table(table, "model-based-clustering")
 })
 
 test_that("Elbow Method Plot matches", {

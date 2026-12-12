@@ -1,0 +1,92 @@
+{
+  "casesAcrossColumns": true,
+  "data": [
+    {
+      "cluster": "Noisepoints",
+      "percentage": 0,
+      "silh_scores": 0,
+      "size": 85,
+      "withinss": 0
+    },
+    {
+      "cluster": "1",
+      "percentage": 0.9457526349438178,
+      "silh_scores": 0.22185596294589177,
+      "size": 74,
+      "withinss": 570.5090865325217
+    },
+    {
+      "cluster": "2",
+      "percentage": 0.013439525789054768,
+      "silh_scores": 0.34189354168051744,
+      "size": 5,
+      "withinss": 8.107163858760364
+    },
+    {
+      "cluster": "3",
+      "percentage": 0.009602970294275967,
+      "silh_scores": 0.4453006811679084,
+      "size": 5,
+      "withinss": 5.792827435169427
+    },
+    {
+      "cluster": "4",
+      "percentage": 0.03120486897285148,
+      "silh_scores": 0.28966374323452376,
+      "size": 9,
+      "withinss": 18.82380300650824
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The Between Sum of Squares of the 4 cluster model is 325.58"
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The Total Sum of Squares of the 4 cluster model is 928.81"
+    }
+  ],
+  "name": "clusterInfoTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "cluster",
+        "title": "Cluster",
+        "type": "integer"
+      },
+      {
+        "name": "size",
+        "title": "Size",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "percentage",
+        "title": "Explained proportion within-cluster heterogeneity",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "withinss",
+        "title": "Within sum of squares",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "silh_scores",
+        "title": "Silhouette score",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Cluster Information"
+}

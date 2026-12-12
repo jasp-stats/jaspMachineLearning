@@ -1,0 +1,130 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Alcalinity": 0.02033598618477738,
+      "Alcohol": -0.0001277265634350586,
+      "Ash": 0.03185886564273877,
+      "Color": 0.012137710898308658,
+      "Dilution": 0.020644593631952788,
+      "Flavanoids": 0.02247026844698925,
+      "Hue": 0.0135586997230953,
+      "Magnesium": 0.02049452255725492,
+      "Malic": -0.012281064408197958,
+      "Nonflavanoids": -0.0011220821365747447,
+      "Phenols": 0.020957401769072976,
+      "Proanthocyanins": 0.028380762136626887,
+      "Proline": 0.016942478148088014,
+      "cluster": "Cluster 1"
+    },
+    {
+      "Alcalinity": -1.1862658607786851,
+      "Alcohol": 0.007450716200327427,
+      "Ash": -1.8584338291597138,
+      "Color": -0.7080331357346695,
+      "Dilution": -1.2042679618638947,
+      "Flavanoids": -1.310765659407702,
+      "Hue": -0.79092415051388,
+      "Magnesium": -1.1955138158398726,
+      "Malic": 0.7163954238115435,
+      "Nonflavanoids": 0.06545479130018726,
+      "Phenols": -1.2225151031959245,
+      "Proanthocyanins": -1.655544457969909,
+      "Proline": -0.9883112253051403,
+      "cluster": "Cluster 2"
+    }
+  ],
+  "footnotes": [],
+  "name": "clusterMeansTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "format": "sf:4;dp:3",
+        "name": "cluster",
+        "title": "",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Alcohol",
+        "title": "Alcohol",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Malic",
+        "title": "Malic",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Ash",
+        "title": "Ash",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Alcalinity",
+        "title": "Alcalinity",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Magnesium",
+        "title": "Magnesium",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Phenols",
+        "title": "Phenols",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Flavanoids",
+        "title": "Flavanoids",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Nonflavanoids",
+        "title": "Nonflavanoids",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Proanthocyanins",
+        "title": "Proanthocyanins",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Color",
+        "title": "Color",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Hue",
+        "title": "Hue",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Dilution",
+        "title": "Dilution",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Proline",
+        "title": "Proline",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Cluster Means"
+}

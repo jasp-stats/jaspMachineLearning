@@ -1,0 +1,92 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "coefs": -0.1377912071227589,
+      "lower": -0.474825553166212,
+      "p": 0.41813984843839064,
+      "se": 0.17018558503722728,
+      "upper": 0.19440188548652654,
+      "var": "(Intercept)",
+      "z": -0.809652633580087
+    },
+    {
+      "coefs": -0.011282759202280924,
+      "lower": -0.33569082896547286,
+      "p": 0.9454577514893633,
+      "se": 0.1649239339608435,
+      "upper": 0.31377569457576965,
+      "var": "x",
+      "z": -0.0684118971171261
+    },
+    {
+      "coefs": -0.7816411034466282,
+      "lower": -1.1572630324855617,
+      "p": 2.1107771274741203e-05,
+      "se": 0.1837927974771849,
+      "upper": -0.43365197954548457,
+      "var": "y",
+      "z": -4.252838599639124
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The regression coefficients for numeric features are standardized."
+    }
+  ],
+  "name": "coefTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "var",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "coefs",
+        "title": "Coefficient (β)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "se",
+        "title": "Standard Error",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "z",
+        "title": "z",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower",
+        "overTitle": "95% Confidence interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper",
+        "overTitle": "95% Confidence interval",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Regression Coefficients"
+}

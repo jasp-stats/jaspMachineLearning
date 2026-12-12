@@ -1,0 +1,141 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "fromLayer": "",
+      "fromNode": "Intercept",
+      "separator": "→",
+      "toLayer": "1",
+      "toNode": "Hidden 1",
+      "value": -1.2300137820169323
+    },
+    {
+      "fromLayer": "input",
+      "fromNode": "Sepal.Length",
+      "separator": "→",
+      "toLayer": "1",
+      "toNode": "Hidden 1",
+      "value": -0.2937660663815653
+    },
+    {
+      "fromLayer": "input",
+      "fromNode": "Sepal.Width",
+      "separator": "→",
+      "toLayer": "1",
+      "toNode": "Hidden 1",
+      "value": -0.49668342380820807
+    },
+    {
+      "fromLayer": "input",
+      "fromNode": "Petal.Length",
+      "separator": "→",
+      "toLayer": "1",
+      "toNode": "Hidden 1",
+      "value": 1.856922173538476
+    },
+    {
+      "fromLayer": "input",
+      "fromNode": "Petal.Width",
+      "separator": "→",
+      "toLayer": "1",
+      "toNode": "Hidden 1",
+      "value": 1.4198711101542238
+    },
+    {
+      "fromLayer": "",
+      "fromNode": "Intercept",
+      "separator": "→",
+      "toLayer": "output",
+      "toNode": "versicolor",
+      "value": 2.672218074843015
+    },
+    {
+      "fromLayer": "1",
+      "fromNode": "Hidden 1",
+      "separator": "→",
+      "toLayer": "output",
+      "toNode": "versicolor",
+      "value": -14.593947487175445
+    },
+    {
+      "fromLayer": "",
+      "fromNode": "Intercept",
+      "separator": "→",
+      "toLayer": "output",
+      "toNode": "virginica",
+      "value": -0.7783444303787367
+    },
+    {
+      "fromLayer": "1",
+      "fromNode": "Hidden 1",
+      "separator": "→",
+      "toLayer": "output",
+      "toNode": "virginica",
+      "value": 0.01982547492717858
+    },
+    {
+      "fromLayer": "",
+      "fromNode": "Intercept",
+      "separator": "→",
+      "toLayer": "output",
+      "toNode": "setosa",
+      "value": -9.278211540041514
+    },
+    {
+      "fromLayer": "1",
+      "fromNode": "Hidden 1",
+      "separator": "→",
+      "toLayer": "output",
+      "toNode": "setosa",
+      "value": 13.269182505690358
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The weights are input for the logistic sigmoid activation function."
+    }
+  ],
+  "name": "coefficientsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "fromNode",
+        "title": "Node",
+        "type": "string"
+      },
+      {
+        "name": "fromLayer",
+        "title": "Layer",
+        "type": "string"
+      },
+      {
+        "name": "separator",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "toNode",
+        "title": "Node",
+        "type": "string"
+      },
+      {
+        "name": "toLayer",
+        "title": "Layer",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "value",
+        "title": "Weight",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Network Weights"
+}

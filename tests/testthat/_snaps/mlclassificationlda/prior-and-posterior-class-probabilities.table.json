@@ -1,0 +1,46 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "posterior": 0.3998893730082523,
+      "prior": 0.3146853146853147,
+      "typeprob": "1"
+    },
+    {
+      "posterior": 0.42823860885542586,
+      "prior": 0.3916083916083916,
+      "typeprob": "2"
+    },
+    {
+      "posterior": 0.17187201813632189,
+      "prior": 0.2937062937062937,
+      "typeprob": "3"
+    }
+  ],
+  "footnotes": [],
+  "name": "priorTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "typeprob",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "prior",
+        "title": "Prior",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "posterior",
+        "title": "Posterior",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Prior and Posterior Class Probabilities"
+}

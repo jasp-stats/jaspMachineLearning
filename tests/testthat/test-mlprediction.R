@@ -1,7 +1,7 @@
 context("Machine Learning Prediction")
 
 # Predictors assigned, but no trained model loaded ############################
-options <- initMlOptions("mlPrediction")
+options <- initMlOptions("mlPrediction", "iris.csv")
 options$trainedModelFilePath <- ""
 options$predictors <- c("Petal.Width", "Sepal.Length", "Species")
 options$predictors.types <- c("scale", "scale", "nominal")

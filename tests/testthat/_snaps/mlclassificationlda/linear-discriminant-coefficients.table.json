@@ -1,0 +1,101 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "LD1": 0.1911982701625027,
+      "LD2": -0.06079916815760677,
+      "pred_level": "(Constant)"
+    },
+    {
+      "LD1": -0.34608313376013294,
+      "LD2": 0.8152852399382686,
+      "pred_level": "Alcohol"
+    },
+    {
+      "LD1": 0.12489337215310113,
+      "LD2": 0.24730417520339587,
+      "pred_level": "Malic"
+    },
+    {
+      "LD1": -0.08690329402168218,
+      "LD2": 0.6309435912236664,
+      "pred_level": "Ash"
+    },
+    {
+      "LD1": 0.5334561774696827,
+      "LD2": -0.4703028943871731,
+      "pred_level": "Alcalinity"
+    },
+    {
+      "LD1": -0.0512402834908174,
+      "LD2": 0.0026596586808461387,
+      "pred_level": "Magnesium"
+    },
+    {
+      "LD1": 0.41121463259148316,
+      "LD2": 0.07992141676458475,
+      "pred_level": "Phenols"
+    },
+    {
+      "LD1": -1.5544380006037193,
+      "LD2": -0.5557537484484085,
+      "pred_level": "Flavanoids"
+    },
+    {
+      "LD1": -0.1528410726942661,
+      "LD2": -0.20434584237396325,
+      "pred_level": "Nonflavanoids"
+    },
+    {
+      "LD1": 0.06039994570110732,
+      "LD2": -0.10725082618161727,
+      "pred_level": "Proanthocyanins"
+    },
+    {
+      "LD1": 0.7754145963910143,
+      "LD2": 0.49406433630806756,
+      "pred_level": "Color"
+    },
+    {
+      "LD1": -0.24736369918542403,
+      "LD2": -0.35635060194167545,
+      "pred_level": "Hue"
+    },
+    {
+      "LD1": -0.8792948184613214,
+      "LD2": -0.05346239751568394,
+      "pred_level": "Dilution"
+    },
+    {
+      "LD1": -0.830551269973071,
+      "LD2": 0.9194711035669005,
+      "pred_level": "Proline"
+    }
+  ],
+  "footnotes": [],
+  "name": "coefficientsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "pred_level",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "LD1",
+        "title": "LD1",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "LD2",
+        "title": "LD2",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Linear Discriminant Coefficients"
+}

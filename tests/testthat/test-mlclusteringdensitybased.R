@@ -1,7 +1,7 @@
 context("Machine Learning Density-Based Clustering")
 
 # Test fixed model #############################################################
-options <- initMlOptions("mlClusteringDensityBased")
+options <- initMlOptions("mlClusteringDensityBased", "wine.csv")
 options$addPredictions <- FALSE
 options$predictionsColumn <- ""
 options$validationMeasures <- TRUE
@@ -25,22 +25,13 @@ results <- jaspTools::runAnalysis("mlClusteringDensityBased", "wine.csv", option
 
 
 test_that("Evaluation Metrics table results match", {
-	table <- results[["results"]][["clusterEvaluationMetrics"]][["data"]]
-	jaspTools::expect_equal_tables(table,
-		list("Maximum diameter", 11.1799587393255, "Minimum separation", 1.5585337772221,
-			 "Pearson's <unicode><unicode>", 0.148453138441374, "Dunn index",
-			 0.139404251264358, "Entropy", 1.06944886479123, "Calinski-Harabasz index",
-			 9.2823961813625))
+	table <- results[["results"]][["clusterEvaluationMetrics"]]
+	jaspTools::expect_snapshot_table(table, "evaluation-metrics")
 })
 
 test_that("Cluster Information table results match", {
-	table <- results[["results"]][["clusterInfoTable"]][["data"]]
-	jaspTools::expect_equal_tables(table,
-		list("Noisepoints", 0, 0, 85, 0, 1, 0.945752634943818, 0.221855962945892,
-			 74, 570.509086532522, 2, 0.0134395257890548, 0.341893541680517,
-			 5, 8.10716385876036, 3, 0.00960297029427597, 0.445300681167908,
-			 5, 5.79282743516943, 4, 0.0312048689728515, 0.289663743234524,
-			 9, 18.8238030065082))
+	table <- results[["results"]][["clusterInfoTable"]]
+	jaspTools::expect_snapshot_table(table, "cluster-information")
 })
 
 test_that("All predictors plot matches", {
@@ -50,9 +41,8 @@ test_that("All predictors plot matches", {
 })
 
 test_that("Density-Based Clustering table results match", {
-	table <- results[["results"]][["clusteringTable"]][["data"]]
-	jaspTools::expect_equal_tables(table,
-		list(-0.01, 707.23, 872.69, 4, 0.350534294802836, 178))
+	table <- results[["results"]][["clusteringTable"]]
+	jaspTools::expect_snapshot_table(table, "density-based-clustering")
 })
 
 test_that("K-Distance Plot matches", {

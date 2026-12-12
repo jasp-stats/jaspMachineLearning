@@ -1,0 +1,54 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "nTest": 30,
+      "nTrain": 120,
+      "oob": 0.9302325581395349,
+      "preds": 2,
+      "testAcc": 0.9333333333333333,
+      "trees": 100
+    }
+  ],
+  "footnotes": [],
+  "name": "classificationTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "trees",
+        "title": "Trees",
+        "type": "integer"
+      },
+      {
+        "name": "preds",
+        "title": "Features per split",
+        "type": "integer"
+      },
+      {
+        "name": "nTrain",
+        "title": "n(Train)",
+        "type": "integer"
+      },
+      {
+        "name": "nTest",
+        "title": "n(Test)",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "testAcc",
+        "title": "Test Accuracy",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "oob",
+        "title": "OOB Accuracy",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Summary: Random Forest Classification"
+}

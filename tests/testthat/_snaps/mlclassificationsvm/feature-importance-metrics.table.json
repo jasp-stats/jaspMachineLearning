@@ -1,0 +1,49 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "dl": 229.13214811696076,
+      "predictor": "Petal.Width"
+    },
+    {
+      "dl": 216.19577287869072,
+      "predictor": "Sepal.Length"
+    },
+    {
+      "dl": 192.81140169382863,
+      "predictor": "Sepal.Width"
+    },
+    {
+      "dl": 191.71092712126924,
+      "predictor": "Petal.Length"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Mean dropout loss (defined as cross entropy) is based on 50 permutations."
+    }
+  ],
+  "name": "featureImportanceTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "predictor",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "dl",
+        "title": "Mean dropout loss",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Feature Importance Metrics"
+}

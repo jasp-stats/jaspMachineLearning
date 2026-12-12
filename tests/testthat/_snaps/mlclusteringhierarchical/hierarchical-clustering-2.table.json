@@ -1,0 +1,64 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Silh": 0.19,
+      "aic": 1234.14,
+      "bic": 1482.32,
+      "clusters": 6,
+      "measure": 0.5314456501493103,
+      "n": 178
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The model is optimized with respect to the <i>BIC<\/i> value."
+    }
+  ],
+  "name": "clusteringTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "clusters",
+        "title": "Clusters",
+        "type": "integer"
+      },
+      {
+        "name": "n",
+        "title": "N",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "measure",
+        "title": "R²",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "aic",
+        "title": "AIC",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "bic",
+        "title": "BIC",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Silh",
+        "title": "Silhouette",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Summary: Hierarchical Clustering"
+}

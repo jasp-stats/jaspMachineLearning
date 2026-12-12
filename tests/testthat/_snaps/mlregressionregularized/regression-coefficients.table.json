@@ -1,0 +1,77 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "coefs": 12.945932349131187,
+      "var": "(Intercept)"
+    },
+    {
+      "coefs": 0.11892183263380093,
+      "var": "Malic"
+    },
+    {
+      "coefs": 0,
+      "var": "Ash"
+    },
+    {
+      "coefs": -0.09112100040658386,
+      "var": "Alcalinity"
+    },
+    {
+      "coefs": 0,
+      "var": "Magnesium"
+    },
+    {
+      "coefs": 0,
+      "var": "Phenols"
+    },
+    {
+      "coefs": 0,
+      "var": "Flavanoids"
+    },
+    {
+      "coefs": 0,
+      "var": "Nonflavanoids"
+    },
+    {
+      "coefs": 0,
+      "var": "Proanthocyanins"
+    },
+    {
+      "coefs": 0.2233119509464315,
+      "var": "Color"
+    },
+    {
+      "coefs": 0,
+      "var": "Hue"
+    },
+    {
+      "coefs": 0,
+      "var": "Dilution"
+    },
+    {
+      "coefs": 0.3852910014850545,
+      "var": "Proline"
+    }
+  ],
+  "footnotes": [],
+  "name": "coefTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "var",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "coefs",
+        "title": "Coefficient (β)",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Regression Coefficients"
+}

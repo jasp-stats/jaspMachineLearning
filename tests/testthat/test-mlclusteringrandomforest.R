@@ -1,7 +1,7 @@
 context("Machine Learning Random Forest Clustering")
 
 # Test fixed model #############################################################
-options <- initMlOptions("mlClusteringRandomForest")
+options <- initMlOptions("mlClusteringRandomForest", "iris.csv")
 options$predictors <- c("Sepal.Length", "Sepal.Width", "Petal.Length", "Petal.Width")
 options$predictors.types <- rep("scale", length(options$predictors))
 options$modelOptimization <- "manual"
@@ -14,9 +14,9 @@ results <- jaspTools::runAnalysis("mlClusteringRandomForest", "iris.csv", option
 # Tests specific for windows and linux
 test_that("Random Forest Clustering table results match", {
   testthat::skip_on_os("mac")
-  table <- results[["results"]][["clusteringTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-		list(3, 150, 0.756064175255188, 169.39, 205.51, 0.450))
+  snapshotTableNode <- results[["results"]][["clusteringTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "random-forest-clustering")
 })
 
 # Tests specific for mac
@@ -28,7 +28,7 @@ test_that("Random Forest Clustering table results match", {
 })
 
 # Test optimized model #########################################################
-options <- initMlOptions("mlClusteringRandomForest")
+options <- initMlOptions("mlClusteringRandomForest", "wine.csv")
 options$addPredictions <- FALSE
 options$predictionsColumn <- ""
 options$validationMeasures <- TRUE
@@ -60,22 +60,16 @@ test_that("t-SNE Cluster Plot matches", {
 # Tests specific for windows and linux
 test_that("Evaluation Metrics table results match", {
 	testthat::skip_on_os("mac")
-	table <- results[["results"]][["clusterEvaluationMetrics"]][["data"]]
-	jaspTools::expect_equal_tables(table,
-		list("Maximum diameter", 11.1799587393255, "Minimum separation", 1.91296244175494,
-			 "Pearson's <unicode><unicode>", 0.556526809045383, "Dunn index",
-			 0.171106395502703, "Entropy", 1.07850807265, "Calinski-Harabasz index",
-			 64.0845132710531))
+	snapshotTableNode <- results[["results"]][["clusterEvaluationMetrics"]]
+	table <- snapshotTableNode[["data"]]
+	jaspTools::expect_snapshot_table(snapshotTableNode, "evaluation-metrics")
 })
 
 test_that("Cluster Information table results match", {
 	testthat::skip_on_os("mac")
-	table <- results[["results"]][["clusterInfoTable"]][["data"]]
-	jaspTools::expect_equal_tables(table,
-		list(1, 0.201146634109287, 0.409774198440774, 57, 267.166873258102,
-			 2, 0.605247626150293, 0.0820430005029718, 75, 803.901673729259,
-			 3, 0.19360573974042, 0.394537832399485, 46, 257.15091062954
-			))
+	snapshotTableNode <- results[["results"]][["clusterInfoTable"]]
+	table <- snapshotTableNode[["data"]]
+	jaspTools::expect_snapshot_table(snapshotTableNode, "cluster-information")
 })
 
 test_that("All predictors plot matches", {
@@ -87,21 +81,16 @@ test_that("All predictors plot matches", {
 
 test_that("Random Forest Clustering table results match", {
 	testthat::skip_on_os("mac")
-	table <- results[["results"]][["clusteringTable"]][["data"]]
-	jaspTools::expect_equal_tables(table,
-		list(0.27, 1406.22, 1530.31, 3, 0.422764251361625, 178))
+	snapshotTableNode <- results[["results"]][["clusteringTable"]]
+	table <- snapshotTableNode[["data"]]
+	jaspTools::expect_snapshot_table(snapshotTableNode, "random-forest-clustering-2")
 })
 
 test_that("Variable Importance table results match", {
 	testthat::skip_on_os("mac")
-	table <- results[["results"]][["importanceTable"]][["data"]]
-	jaspTools::expect_equal_tables(table,
-		list(20.9122039237879, "Flavanoids", 16.7564424183852, "Phenols", 16.1286527609624,
-			 "Dilution", 14.8508385264296, "Proline", 14.5421300011253, "Color",
-			 13.6772809549555, "Hue", 13.4601315432519, "Alcohol", 13.4314873093631,
-			 "Proanthocyanins", 11.6570120327778, "Malic", 11.0596207822425,
-			 "Alcalinity", 10.9112870469843, "Nonflavanoids", 10.058673972256,
-			 "Magnesium", 10.0524690645575, "Ash"))
+	snapshotTableNode <- results[["results"]][["importanceTable"]]
+	table <- snapshotTableNode[["data"]]
+	jaspTools::expect_snapshot_table(snapshotTableNode, "variable-importance")
 })
 
 test_that("Elbow Method Plot matches", {
