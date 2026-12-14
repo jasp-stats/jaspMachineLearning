@@ -1,0 +1,49 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "arsquared": 0.9775724172449469,
+      "nTest": 30,
+      "nTrain": 120,
+      "rsquared": 0.9785147526548231,
+      "testMSE": 0.05880860737267304
+    }
+  ],
+  "footnotes": [],
+  "name": "regressionTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "nTrain",
+        "title": "n(Train)",
+        "type": "integer"
+      },
+      {
+        "name": "nTest",
+        "title": "n(Test)",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "testMSE",
+        "title": "Test MSE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "rsquared",
+        "title": "R²",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "arsquared",
+        "title": "Adjusted R²",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Summary: Linear Regression"
+}

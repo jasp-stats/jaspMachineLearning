@@ -1,0 +1,54 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "nTest": 30,
+      "nTrain": 120,
+      "oob": 0.1456375435977768,
+      "preds": 1,
+      "testMSE": 0.11186673822147575,
+      "trees": 100
+    }
+  ],
+  "footnotes": [],
+  "name": "regressionTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "trees",
+        "title": "Trees",
+        "type": "integer"
+      },
+      {
+        "name": "preds",
+        "title": "Features per split",
+        "type": "integer"
+      },
+      {
+        "name": "nTrain",
+        "title": "n(Train)",
+        "type": "integer"
+      },
+      {
+        "name": "nTest",
+        "title": "n(Test)",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "testMSE",
+        "title": "Test MSE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "oob",
+        "title": "OOB Error",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Summary: Random Forest Regression"
+}

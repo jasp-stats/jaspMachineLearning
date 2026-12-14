@@ -1,0 +1,56 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Silh": 0.45,
+      "aic": 169.39,
+      "bic": 205.51,
+      "clusters": 3,
+      "measure": 0.7560641752551879,
+      "n": 150
+    }
+  ],
+  "footnotes": [],
+  "name": "clusteringTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "clusters",
+        "title": "Clusters",
+        "type": "integer"
+      },
+      {
+        "name": "n",
+        "title": "N",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "measure",
+        "title": "R²",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "aic",
+        "title": "AIC",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "bic",
+        "title": "BIC",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Silh",
+        "title": "Silhouette",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Summary: Random Forest Clustering"
+}

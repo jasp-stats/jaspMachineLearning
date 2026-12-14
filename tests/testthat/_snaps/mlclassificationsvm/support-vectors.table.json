@@ -1,0 +1,358 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Petal.Length": 0.19373496985182329,
+      "Petal.Width": -0.2615107353657999,
+      "Sepal.Length": -0.052330764258108065,
+      "Sepal.Width": -0.8198232937085954,
+      "row": 1
+    },
+    {
+      "Petal.Length": 0.5336208818725665,
+      "Petal.Width": 0.2632599710538652,
+      "Sepal.Length": 1.39682886135102,
+      "Sepal.Width": 0.3273175090552983,
+      "row": 4
+    },
+    {
+      "Petal.Length": 0.4203255778656521,
+      "Petal.Width": 0.39445264765878163,
+      "Sepal.Length": -0.5353839727944834,
+      "Sepal.Width": -0.13153881205025958,
+      "row": 5
+    },
+    {
+      "Petal.Length": 0.5336208818725665,
+      "Petal.Width": 0.000874617844032679,
+      "Sepal.Length": 0.3099591421441737,
+      "Sepal.Width": -0.5903951331558175,
+      "row": 8
+    },
+    {
+      "Petal.Length": 0.646916185879481,
+      "Petal.Width": 0.39445264765878163,
+      "Sepal.Length": 0.5514857464123619,
+      "Sepal.Width": -1.2786796148141533,
+      "row": 10
+    },
+    {
+      "Petal.Length": 0.4203255778656521,
+      "Petal.Width": 0.39445264765878163,
+      "Sepal.Length": 0.1891958400100801,
+      "Sepal.Width": -0.3609669726030385,
+      "row": 11
+    },
+    {
+      "Petal.Length": 1.2700403579175095,
+      "Petal.Width": 0.7880306774735306,
+      "Sepal.Length": 1.638355465619208,
+      "Sepal.Width": 0.3273175090552983,
+      "row": 15
+    },
+    {
+      "Petal.Length": 0.7602114898863949,
+      "Petal.Width": 0.525645324263698,
+      "Sepal.Length": 0.1891958400100801,
+      "Sepal.Width": -0.8198232937085954,
+      "row": 17
+    },
+    {
+      "Petal.Length": -1.3923992862449772,
+      "Petal.Width": -1.179859471600214,
+      "Sepal.Length": -1.6222536920013297,
+      "Sepal.Width": -1.7375359359197111,
+      "row": 20
+    },
+    {
+      "Petal.Length": 0.7602114898863949,
+      "Petal.Width": 1.0504160306833632,
+      "Sepal.Length": 0.7930123506805501,
+      "Sepal.Width": 0.3273175090552983,
+      "row": 22
+    },
+    {
+      "Petal.Length": 0.646916185879481,
+      "Petal.Width": 0.7880306774735306,
+      "Sepal.Length": 0.5514857464123619,
+      "Sepal.Width": -0.8198232937085954,
+      "row": 25
+    },
+    {
+      "Petal.Length": 0.9301544458967668,
+      "Petal.Width": 1.4439940604981119,
+      "Sepal.Length": 0.43072244427826833,
+      "Sepal.Width": 0.7861738301608552,
+      "row": 27
+    },
+    {
+      "Petal.Length": 0.5902685338760235,
+      "Petal.Width": 0.7880306774735306,
+      "Sepal.Length": 0.43072244427826833,
+      "Sepal.Width": -0.5903951331558175,
+      "row": 32
+    },
+    {
+      "Petal.Length": -1.1658086782311483,
+      "Petal.Width": -0.9174741183903814,
+      "Sepal.Length": -0.8976738791967662,
+      "Sepal.Width": 0.5567456696080763,
+      "row": 34
+    },
+    {
+      "Petal.Length": -1.2791039822380628,
+      "Petal.Width": -1.0486667949952977,
+      "Sepal.Length": -0.5353839727944834,
+      "Sepal.Width": 0.7861738301608552,
+      "row": 35
+    },
+    {
+      "Petal.Length": 0.703563837882938,
+      "Petal.Width": 0.9192233540784467,
+      "Sepal.Length": 0.5514857464123619,
+      "Sepal.Width": -1.2786796148141533,
+      "row": 36
+    },
+    {
+      "Petal.Length": 0.7602114898863949,
+      "Petal.Width": 0.9192233540784467,
+      "Sepal.Length": -0.052330764258108065,
+      "Sepal.Width": -0.8198232937085954,
+      "row": 39
+    },
+    {
+      "Petal.Length": -0.08950329016546227,
+      "Petal.Width": 0.1320672944489491,
+      "Sepal.Length": -0.29385736852629624,
+      "Sepal.Width": -0.3609669726030385,
+      "row": 40
+    },
+    {
+      "Petal.Length": 0.703563837882938,
+      "Petal.Width": 0.39445264765878163,
+      "Sepal.Length": 0.1891958400100801,
+      "Sepal.Width": -1.966964096472489,
+      "row": 41
+    },
+    {
+      "Petal.Length": 0.3070302738587377,
+      "Petal.Width": 0.1320672944489491,
+      "Sepal.Length": 0.6722490485464565,
+      "Sepal.Width": -0.3609669726030385,
+      "row": 42
+    },
+    {
+      "Petal.Length": 1.156745053910595,
+      "Petal.Width": 0.525645324263698,
+      "Sepal.Length": 1.638355465619208,
+      "Sepal.Width": -0.13153881205025958,
+      "row": 50
+    },
+    {
+      "Petal.Length": 0.25038262185528076,
+      "Petal.Width": 0.1320672944489491,
+      "Sepal.Length": -0.29385736852629624,
+      "Sepal.Width": -0.8198232937085954,
+      "row": 52
+    },
+    {
+      "Petal.Length": 0.47697322986910906,
+      "Petal.Width": 0.2632599710538652,
+      "Sepal.Length": 0.3099591421441737,
+      "Sepal.Width": -0.13153881205025958,
+      "row": 53
+    },
+    {
+      "Petal.Length": 0.7602114898863949,
+      "Petal.Width": 0.39445264765878163,
+      "Sepal.Length": 0.5514857464123619,
+      "Sepal.Width": -0.5903951331558175,
+      "row": 55
+    },
+    {
+      "Petal.Length": -1.2224563302346054,
+      "Petal.Width": -1.3110521482051303,
+      "Sepal.Length": -1.259963785599048,
+      "Sepal.Width": 0.09788934850251935,
+      "row": 57
+    },
+    {
+      "Petal.Length": 0.9301544458967668,
+      "Petal.Width": 1.1816087072882795,
+      "Sepal.Length": 1.2760655592169263,
+      "Sepal.Width": 0.09788934850251935,
+      "row": 59
+    },
+    {
+      "Petal.Length": 1.0434497499036808,
+      "Petal.Width": 0.2632599710538652,
+      "Sepal.Length": 0.3099591421441737,
+      "Sepal.Width": -1.0492514542613742,
+      "row": 62
+    },
+    {
+      "Petal.Length": 0.8168591418898523,
+      "Petal.Width": 1.0504160306833632,
+      "Sepal.Length": 0.7930123506805501,
+      "Sepal.Width": -0.13153881205025958,
+      "row": 65
+    },
+    {
+      "Petal.Length": 0.47697322986910906,
+      "Petal.Width": 0.1320672944489491,
+      "Sepal.Length": 0.9137756528146436,
+      "Sepal.Width": -0.3609669726030385,
+      "row": 66
+    },
+    {
+      "Petal.Length": -0.2594462461758339,
+      "Petal.Width": -0.2615107353657999,
+      "Sepal.Length": -1.1392004834649534,
+      "Sepal.Width": -1.508107775366932,
+      "row": 68
+    },
+    {
+      "Petal.Length": 0.36367792586219516,
+      "Petal.Width": 0.1320672944489491,
+      "Sepal.Length": 0.5514857464123619,
+      "Sepal.Width": -1.7375359359197111,
+      "row": 69
+    },
+    {
+      "Petal.Length": 0.8735067938933093,
+      "Petal.Width": 0.9192233540784467,
+      "Sepal.Length": 0.6722490485464565,
+      "Sepal.Width": -0.8198232937085954,
+      "row": 71
+    },
+    {
+      "Petal.Length": 0.5902685338760235,
+      "Petal.Width": 0.2632599710538652,
+      "Sepal.Length": 1.1553022570828317,
+      "Sepal.Width": -0.5903951331558175,
+      "row": 72
+    },
+    {
+      "Petal.Length": 0.703563837882938,
+      "Petal.Width": 1.0504160306833632,
+      "Sepal.Length": -0.17309406639220162,
+      "Sepal.Width": -1.2786796148141533,
+      "row": 74
+    },
+    {
+      "Petal.Length": 0.36367792586219516,
+      "Petal.Width": 0.2632599710538652,
+      "Sepal.Length": 0.9137756528146436,
+      "Sepal.Width": -0.13153881205025958,
+      "row": 75
+    },
+    {
+      "Petal.Length": 0.4203255778656521,
+      "Petal.Width": 0.525645324263698,
+      "Sepal.Length": 0.1891958400100801,
+      "Sepal.Width": 0.7861738301608552,
+      "row": 78
+    },
+    {
+      "Petal.Length": -0.2594462461758339,
+      "Petal.Width": -0.2615107353657999,
+      "Sepal.Length": -1.0184371813308597,
+      "Sepal.Width": -1.7375359359197111,
+      "row": 79
+    },
+    {
+      "Petal.Length": -1.2791039822380628,
+      "Petal.Width": -1.3110521482051303,
+      "Sepal.Length": -1.1392004834649534,
+      "Sepal.Width": 0.09788934850251935,
+      "row": 80
+    },
+    {
+      "Petal.Length": 0.3070302738587377,
+      "Petal.Width": 0.1320672944489491,
+      "Sepal.Length": 0.43072244427826833,
+      "Sepal.Width": -0.3609669726030385,
+      "row": 81
+    },
+    {
+      "Petal.Length": 0.47697322986910906,
+      "Petal.Width": 0.39445264765878163,
+      "Sepal.Length": 0.7930123506805501,
+      "Sepal.Width": -0.5903951331558175,
+      "row": 83
+    },
+    {
+      "Petal.Length": 1.1000974019071381,
+      "Petal.Width": 1.1816087072882795,
+      "Sepal.Length": 1.0345389549487383,
+      "Sepal.Width": 0.5567456696080763,
+      "row": 84
+    },
+    {
+      "Petal.Length": 0.4203255778656521,
+      "Petal.Width": 0.1320672944489491,
+      "Sepal.Length": -0.17309406639220162,
+      "Sepal.Width": -0.5903951331558175,
+      "row": 85
+    },
+    {
+      "Petal.Length": 0.646916185879481,
+      "Petal.Width": 1.0504160306833632,
+      "Sepal.Length": -0.29385736852629624,
+      "Sepal.Width": -0.5903951331558175,
+      "row": 94
+    },
+    {
+      "Petal.Length": 0.8735067938933093,
+      "Petal.Width": 1.4439940604981119,
+      "Sepal.Length": 0.6722490485464565,
+      "Sepal.Width": 0.3273175090552983,
+      "row": 95
+    },
+    {
+      "Petal.Length": 0.36367792586219516,
+      "Petal.Width": 0.2632599710538652,
+      "Sepal.Length": 1.0345389549487383,
+      "Sepal.Width": 0.09788934850251935,
+      "row": 96
+    }
+  ],
+  "footnotes": [],
+  "name": "supportVectorsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "row",
+        "title": "Row",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Sepal.Length",
+        "title": "Sepal.Length",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Sepal.Width",
+        "title": "Sepal.Width",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Petal.Length",
+        "title": "Petal.Length",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Petal.Width",
+        "title": "Petal.Width",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Support Vectors"
+}

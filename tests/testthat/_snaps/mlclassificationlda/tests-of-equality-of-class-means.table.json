@@ -1,0 +1,140 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "df1": 1,
+      "df2": 176,
+      "f": 21.249632375434693,
+      "model": "Alcohol",
+      "p": 7.723253314616992e-06
+    },
+    {
+      "df1": 1,
+      "df2": 176,
+      "f": 41.726932330162136,
+      "model": "Malic",
+      "p": 9.917703256898307e-10
+    },
+    {
+      "df1": 1,
+      "df2": 176,
+      "f": 0.43481467203643565,
+      "model": "Ash",
+      "p": 0.5104977496460879
+    },
+    {
+      "df1": 1,
+      "df2": 176,
+      "f": 64.4956585871675,
+      "model": "Alcalinity",
+      "p": 1.3353947853314137e-13
+    },
+    {
+      "df1": 1,
+      "df2": 176,
+      "f": 8.053445761302555,
+      "model": "Magnesium",
+      "p": 0.005075415772107542
+    },
+    {
+      "df1": 1,
+      "df2": 176,
+      "f": 188.5370944240118,
+      "model": "Phenols",
+      "p": 1.2340511416928821e-29
+    },
+    {
+      "df1": 1,
+      "df2": 176,
+      "f": 448.6718710160393,
+      "model": "Flavanoids",
+      "p": 2.736652261701168e-50
+    },
+    {
+      "df1": 1,
+      "df2": 176,
+      "f": 55.34388045914748,
+      "model": "Nonflavanoids",
+      "p": 4.286739039764532e-12
+    },
+    {
+      "df1": 1,
+      "df2": 176,
+      "f": 58.39495012300726,
+      "model": "Proanthocyanins",
+      "p": 1.3272509181443919e-12
+    },
+    {
+      "df1": 1,
+      "df2": 176,
+      "f": 13.365259366778648,
+      "model": "Color",
+      "p": 0.0003382416493269078
+    },
+    {
+      "df1": 1,
+      "df2": 176,
+      "f": 108.3960646217321,
+      "model": "Hue",
+      "p": 4.4053994633826466e-20
+    },
+    {
+      "df1": 1,
+      "df2": 176,
+      "f": 288.75504315558777,
+      "model": "Dilution",
+      "p": 5.886163581957035e-39
+    },
+    {
+      "df1": 1,
+      "df2": 176,
+      "f": 118.11615464262961,
+      "model": "Proline",
+      "p": 2.231319169403874e-21
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The null hypothesis specifies equal class means."
+    }
+  ],
+  "name": "manovaTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "model",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "f",
+        "title": "F",
+        "type": "number"
+      },
+      {
+        "name": "df1",
+        "title": "df1",
+        "type": "integer"
+      },
+      {
+        "name": "df2",
+        "title": "df2",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Tests of Equality of Class Means"
+}

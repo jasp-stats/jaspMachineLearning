@@ -1,0 +1,101 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "fromLayer": "",
+      "fromNode": "Intercept",
+      "separator": "→",
+      "toLayer": "1",
+      "toNode": "Hidden 1",
+      "value": -0.43596899605686357
+    },
+    {
+      "fromLayer": "input",
+      "fromNode": "Sepal.Width",
+      "separator": "→",
+      "toLayer": "1",
+      "toNode": "Hidden 1",
+      "value": 0.2533871287627406
+    },
+    {
+      "fromLayer": "input",
+      "fromNode": "Petal.Length",
+      "separator": "→",
+      "toLayer": "1",
+      "toNode": "Hidden 1",
+      "value": 1.1012077189342524
+    },
+    {
+      "fromLayer": "input",
+      "fromNode": "Petal.Width",
+      "separator": "→",
+      "toLayer": "1",
+      "toNode": "Hidden 1",
+      "value": -0.36568385677864607
+    },
+    {
+      "fromLayer": "",
+      "fromNode": "Intercept",
+      "separator": "→",
+      "toLayer": "output",
+      "toNode": "Sepal.Length",
+      "value": 3.8166045915584133
+    },
+    {
+      "fromLayer": "1",
+      "fromNode": "Hidden 1",
+      "separator": "→",
+      "toLayer": "output",
+      "toNode": "Sepal.Length",
+      "value": 5.067768072006282
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The weights are input for the logistic sigmoid activation function."
+    }
+  ],
+  "name": "coefficientsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "fromNode",
+        "title": "Node",
+        "type": "string"
+      },
+      {
+        "name": "fromLayer",
+        "title": "Layer",
+        "type": "string"
+      },
+      {
+        "name": "separator",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "toNode",
+        "title": "Node",
+        "type": "string"
+      },
+      {
+        "name": "toLayer",
+        "title": "Layer",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "value",
+        "title": "Weight",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Network Weights"
+}

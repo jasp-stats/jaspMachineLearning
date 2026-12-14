@@ -1,0 +1,64 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "dataset": 0.33146067415730335,
+      "group": "1",
+      "test": 0.4,
+      "train": 0.2894736842105263,
+      "valid": 0.41379310344827586
+    },
+    {
+      "dataset": 0.398876404494382,
+      "group": "2",
+      "test": 0.42857142857142855,
+      "train": 0.41228070175438597,
+      "valid": 0.3103448275862069
+    },
+    {
+      "dataset": 0.2696629213483146,
+      "group": "3",
+      "test": 0.17142857142857143,
+      "train": 0.2982456140350877,
+      "valid": 0.27586206896551724
+    }
+  ],
+  "footnotes": [],
+  "name": "classProportionsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "group",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "dataset",
+        "title": "Data Set",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "train",
+        "title": "Training Set",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "valid",
+        "title": "Validation Set",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "test",
+        "title": "Test Set",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Class Proportions"
+}

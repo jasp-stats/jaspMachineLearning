@@ -1,0 +1,78 @@
+{
+  "casesAcrossColumns": true,
+  "data": [
+    {
+      "cluster": 1,
+      "percentage": 0.20114663410928657,
+      "silh_scores": 0.4097741984407743,
+      "size": 57,
+      "withinss": 267.1668732581019
+    },
+    {
+      "cluster": 2,
+      "percentage": 0.6052476261502931,
+      "silh_scores": 0.08204300050297177,
+      "size": 75,
+      "withinss": 803.9016737292593
+    },
+    {
+      "cluster": 3,
+      "percentage": 0.19360573974042025,
+      "silh_scores": 0.3945378323994851,
+      "size": 46,
+      "withinss": 257.1509106295399
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The Between Sum of Squares of the 3 cluster model is 972.78"
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The Total Sum of Squares of the 3 cluster model is 2301"
+    }
+  ],
+  "name": "clusterInfoTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "cluster",
+        "title": "Cluster",
+        "type": "integer"
+      },
+      {
+        "name": "size",
+        "title": "Size",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "percentage",
+        "title": "Explained proportion within-cluster heterogeneity",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "withinss",
+        "title": "Within sum of squares",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "silh_scores",
+        "title": "Silhouette score",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Cluster Information"
+}

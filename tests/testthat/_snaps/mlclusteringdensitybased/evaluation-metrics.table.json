@@ -1,0 +1,57 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "metric": "Maximum diameter",
+      "value": 11.179958739325546
+    },
+    {
+      "metric": "Minimum separation",
+      "value": 1.5585337772220973
+    },
+    {
+      "metric": "Pearson's γ",
+      "value": 0.14845313844137362
+    },
+    {
+      "metric": "Dunn index",
+      "value": 0.13940425126435835
+    },
+    {
+      "metric": "Entropy",
+      "value": 1.0694488647912288
+    },
+    {
+      "metric": "Calinski-Harabasz index",
+      "value": 9.282396181362499
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "All metrics are based on the <i>euclidean<\/i> distance."
+    }
+  ],
+  "name": "clusterEvaluationMetrics",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "metric",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "value",
+        "title": "Value",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Performance Metrics"
+}

@@ -1,0 +1,47 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "family": "Binomial",
+      "link": "Logit",
+      "nTest": 40,
+      "nTrain": 160,
+      "testAcc": 0.5
+    }
+  ],
+  "footnotes": [],
+  "name": "classificationTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "family",
+        "title": "Family",
+        "type": "string"
+      },
+      {
+        "name": "link",
+        "title": "Link",
+        "type": "string"
+      },
+      {
+        "name": "nTrain",
+        "title": "n(Train)",
+        "type": "integer"
+      },
+      {
+        "name": "nTest",
+        "title": "n(Test)",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "testAcc",
+        "title": "Test Accuracy",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Summary: Logistic Regression Classification"
+}

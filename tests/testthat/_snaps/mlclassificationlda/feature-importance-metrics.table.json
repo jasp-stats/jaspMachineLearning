@@ -1,0 +1,85 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "dl": 114.30131069307981,
+      "predictor": "Flavanoids"
+    },
+    {
+      "dl": 55.281524492042,
+      "predictor": "Proline"
+    },
+    {
+      "dl": 20.50350113813792,
+      "predictor": "Alcohol"
+    },
+    {
+      "dl": 18.514837210608196,
+      "predictor": "Color"
+    },
+    {
+      "dl": 16.643739920571722,
+      "predictor": "Alcalinity"
+    },
+    {
+      "dl": 13.194551005142937,
+      "predictor": "Dilution"
+    },
+    {
+      "dl": 11.64258554298598,
+      "predictor": "Ash"
+    },
+    {
+      "dl": 4.510683385141905,
+      "predictor": "Phenols"
+    },
+    {
+      "dl": 3.027921285539195,
+      "predictor": "Nonflavanoids"
+    },
+    {
+      "dl": 2.4115761064752075,
+      "predictor": "Hue"
+    },
+    {
+      "dl": 1.4668173807903597,
+      "predictor": "Malic"
+    },
+    {
+      "dl": 0.762422571564904,
+      "predictor": "Magnesium"
+    },
+    {
+      "dl": 0.6845143661229025,
+      "predictor": "Proanthocyanins"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Mean dropout loss (defined as cross entropy) is based on 50 permutations."
+    }
+  ],
+  "name": "featureImportanceTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "predictor",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "dl",
+        "title": "Mean dropout loss",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Feature Importance Metrics"
+}

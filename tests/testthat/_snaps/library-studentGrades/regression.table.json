@@ -1,0 +1,75 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "distribution": "Gaussian",
+      "nTest": 79,
+      "nTrain": 252,
+      "nValid": 64,
+      "shrinkage": 0.1,
+      "testMSE": 17.937003636446068,
+      "trees": 18,
+      "validMSE": 19.495024926144136
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The model is optimized with respect to the <i>out-of-bag mean squared error<\/i>."
+    }
+  ],
+  "name": "regressionTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "trees",
+        "title": "Trees",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "shrinkage",
+        "title": "Shrinkage",
+        "type": "number"
+      },
+      {
+        "name": "distribution",
+        "title": "Loss function",
+        "type": "integer"
+      },
+      {
+        "name": "nTrain",
+        "title": "n(Train)",
+        "type": "integer"
+      },
+      {
+        "name": "nValid",
+        "title": "n(Validation)",
+        "type": "integer"
+      },
+      {
+        "name": "nTest",
+        "title": "n(Test)",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "validMSE",
+        "title": "Validation MSE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "testMSE",
+        "title": "Test MSE",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Summary: Boosting Regression"
+}

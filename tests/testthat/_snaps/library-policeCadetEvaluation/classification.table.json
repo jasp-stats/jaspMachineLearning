@@ -1,0 +1,48 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "nTest": 400,
+      "nTrain": 1600,
+      "penalty": 0.001,
+      "splits": 0,
+      "testAcc": 0.8125
+    }
+  ],
+  "footnotes": [],
+  "name": "classificationTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "format": "sf:4;dp:3",
+        "name": "penalty",
+        "title": "Complexity penalty",
+        "type": "number"
+      },
+      {
+        "name": "splits",
+        "title": "Splits",
+        "type": "integer"
+      },
+      {
+        "name": "nTrain",
+        "title": "n(Train)",
+        "type": "integer"
+      },
+      {
+        "name": "nTest",
+        "title": "n(Test)",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "testAcc",
+        "title": "Test Accuracy",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Summary: Decision Tree Classification"
+}

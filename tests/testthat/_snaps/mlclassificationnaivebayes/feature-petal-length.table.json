@@ -1,0 +1,54 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "level": "setosa",
+      "mean": -1.300891540700931,
+      "sd": 0.10686312604165937
+    },
+    {
+      "level": "versicolor",
+      "mean": 0.3115024569116423,
+      "sd": 0.26320253272001304
+    },
+    {
+      "level": "virginica",
+      "mean": 1.040814975391892,
+      "sd": 0.30976760982905766
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The table displays the mean and standard deviation of the feature given the target class."
+    }
+  ],
+  "name": "tablePosterior_feature3",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "level",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "sd",
+        "title": "Std. deviation",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Feature: Petal.Length"
+}

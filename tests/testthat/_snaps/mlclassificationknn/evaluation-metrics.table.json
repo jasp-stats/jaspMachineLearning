@@ -1,0 +1,188 @@
+{
+  "casesAcrossColumns": true,
+  "data": [
+    {
+      "accuracy": 0.9428571428571428,
+      "auc": 0.9523809523809523,
+      "f1": 0.9333333333333333,
+      "fdr": 0.125,
+      "fnr": 0,
+      "for": 0,
+      "fpr": 0.09523809523809523,
+      "group": "1",
+      "mcc": 0.8897565210026093,
+      "npv": 1,
+      "precision": 0.875,
+      "recall": 1,
+      "stp": 0.45714285714285713,
+      "support": 14,
+      "tnr": 0.9047619047619048,
+      "ts": 0.875
+    },
+    {
+      "accuracy": 0.9428571428571428,
+      "auc": 0.9333333333333333,
+      "f1": 0.9285714285714286,
+      "fdr": 0,
+      "fnr": 0.13333333333333333,
+      "for": 0.09090909090909091,
+      "fpr": 0,
+      "group": "2",
+      "mcc": 0.8876253645985946,
+      "npv": 0.9090909090909091,
+      "precision": 1,
+      "recall": 0.8666666666666667,
+      "stp": 0.37142857142857144,
+      "support": 15,
+      "tnr": 1,
+      "ts": 0.8666666666666667
+    },
+    {
+      "accuracy": 1,
+      "auc": 1,
+      "f1": 1,
+      "fdr": 0,
+      "fnr": 0,
+      "for": 0,
+      "fpr": 0,
+      "group": "3",
+      "mcc": 1,
+      "npv": 1,
+      "precision": 1,
+      "recall": 1,
+      "stp": 0.17142857142857143,
+      "support": 6,
+      "tnr": 1,
+      "ts": 1
+    },
+    {
+      "accuracy": 0.9619047619047619,
+      "auc": 0.9619047619047619,
+      "f1": 0.942721088435374,
+      "fdr": 0.041666666666666664,
+      "fnr": 0.044444444444444446,
+      "for": 0.030303030303030304,
+      "fpr": 0.031746031746031744,
+      "group": "Average / Total",
+      "mcc": 0.925793961867068,
+      "npv": 0.9696969696969697,
+      "precision": 0.95,
+      "recall": 0.9428571428571428,
+      "stp": 1,
+      "support": 35,
+      "tnr": 0.9682539682539683,
+      "ts": 0.9138888888888889
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "All metrics are calculated for every class against all other classes."
+    }
+  ],
+  "name": "validationMeasures",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "group",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "support",
+        "title": "Support",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "accuracy",
+        "title": "Accuracy",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "precision",
+        "title": "Precision (Positive Predictive Value)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "recall",
+        "title": "Recall (True Positive Rate)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "fpr",
+        "title": "False Positive Rate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "fdr",
+        "title": "False Discovery Rate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "f1",
+        "title": "F1 Score",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mcc",
+        "title": "Matthews Correlation Coefficient",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "auc",
+        "title": "Area Under Curve (AUC)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "npv",
+        "title": "Negative Predictive Value",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "tnr",
+        "title": "True Negative Rate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "fnr",
+        "title": "False Negative Rate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "for",
+        "title": "False Omission Rate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "ts",
+        "title": "Threat Score",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "stp",
+        "title": "Statistical Parity",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Performance Metrics"
+}

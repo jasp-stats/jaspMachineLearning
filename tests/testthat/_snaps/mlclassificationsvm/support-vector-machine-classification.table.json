@@ -1,0 +1,61 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "cost": 0.09999999999999999,
+      "nTest": 30,
+      "nTrain": 96,
+      "nValid": 24,
+      "testAcc": 0.9666666666666667,
+      "validAcc": 0.9583333333333334,
+      "vectors": 45
+    }
+  ],
+  "footnotes": [],
+  "name": "classificationTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "format": "sf:4;dp:3",
+        "name": "cost",
+        "title": "Violation cost",
+        "type": "number"
+      },
+      {
+        "name": "vectors",
+        "title": "Support Vectors",
+        "type": "integer"
+      },
+      {
+        "name": "nTrain",
+        "title": "n(Train)",
+        "type": "integer"
+      },
+      {
+        "name": "nValid",
+        "title": "n(Validation)",
+        "type": "integer"
+      },
+      {
+        "name": "nTest",
+        "title": "n(Test)",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "validAcc",
+        "title": "Validation Accuracy",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "testAcc",
+        "title": "Test Accuracy",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Summary: Support Vector Machine Classification"
+}

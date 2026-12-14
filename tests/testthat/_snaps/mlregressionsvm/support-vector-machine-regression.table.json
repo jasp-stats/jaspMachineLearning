@@ -1,0 +1,61 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "cost": 3.5999999999999996,
+      "nTest": 30,
+      "nTrain": 96,
+      "nValid": 24,
+      "testMSE": 0.09108188973566077,
+      "validMSE": 0.0964392839853405,
+      "vectors": 91
+    }
+  ],
+  "footnotes": [],
+  "name": "regressionTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "format": "sf:4;dp:3",
+        "name": "cost",
+        "title": "Violation cost",
+        "type": "number"
+      },
+      {
+        "name": "vectors",
+        "title": "Support Vectors",
+        "type": "integer"
+      },
+      {
+        "name": "nTrain",
+        "title": "n(Train)",
+        "type": "integer"
+      },
+      {
+        "name": "nValid",
+        "title": "n(Validation)",
+        "type": "integer"
+      },
+      {
+        "name": "nTest",
+        "title": "n(Test)",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "validMSE",
+        "title": "Validation MSE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "testMSE",
+        "title": "Test MSE",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Summary: Support Vector Machine Regression"
+}

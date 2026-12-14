@@ -1,0 +1,47 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "lda": 2,
+      "method": "Moment",
+      "nTest": 35,
+      "nTrain": 143,
+      "testAcc": 1
+    }
+  ],
+  "footnotes": [],
+  "name": "classificationTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "lda",
+        "title": "Linear Discriminants",
+        "type": "integer"
+      },
+      {
+        "name": "method",
+        "title": "Method",
+        "type": "string"
+      },
+      {
+        "name": "nTrain",
+        "title": "n(Train)",
+        "type": "integer"
+      },
+      {
+        "name": "nTest",
+        "title": "n(Test)",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "testAcc",
+        "title": "Test Accuracy",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Summary: Linear Discriminant Classification"
+}

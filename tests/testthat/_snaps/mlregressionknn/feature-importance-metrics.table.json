@@ -1,0 +1,81 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "dl": 0.5643129124128223,
+      "predictor": "Proline"
+    },
+    {
+      "dl": 0.5084149478301382,
+      "predictor": "Color"
+    },
+    {
+      "dl": 0.4844771908936019,
+      "predictor": "Alcalinity"
+    },
+    {
+      "dl": 0.4809050894159617,
+      "predictor": "Malic"
+    },
+    {
+      "dl": 0.4688262419590871,
+      "predictor": "Hue"
+    },
+    {
+      "dl": 0.462042454537614,
+      "predictor": "Ash"
+    },
+    {
+      "dl": 0.4587013910432778,
+      "predictor": "Phenols"
+    },
+    {
+      "dl": 0.45786692781067556,
+      "predictor": "Nonflavanoids"
+    },
+    {
+      "dl": 0.453239829752073,
+      "predictor": "Dilution"
+    },
+    {
+      "dl": 0.4518098262361057,
+      "predictor": "Flavanoids"
+    },
+    {
+      "dl": 0.4506931710466312,
+      "predictor": "Proanthocyanins"
+    },
+    {
+      "dl": 0.4347214248213839,
+      "predictor": "Magnesium"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Mean dropout loss (defined as root mean squared error (RMSE)) is based on 50 permutations."
+    }
+  ],
+  "name": "featureImportanceTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "predictor",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "dl",
+        "title": "Mean dropout loss",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Feature Importance Metrics"
+}

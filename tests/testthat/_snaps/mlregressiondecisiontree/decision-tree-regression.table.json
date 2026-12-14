@@ -1,0 +1,61 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "nTest": 30,
+      "nTrain": 96,
+      "nValid": 24,
+      "penalty": 0,
+      "splits": 42,
+      "testMSE": 0.16717239398422143,
+      "validMSE": 0.1451502527120317
+    }
+  ],
+  "footnotes": [],
+  "name": "regressionTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "format": "sf:4;dp:3",
+        "name": "penalty",
+        "title": "Complexity penalty",
+        "type": "number"
+      },
+      {
+        "name": "splits",
+        "title": "Splits",
+        "type": "integer"
+      },
+      {
+        "name": "nTrain",
+        "title": "n(Train)",
+        "type": "integer"
+      },
+      {
+        "name": "nValid",
+        "title": "n(Validation)",
+        "type": "integer"
+      },
+      {
+        "name": "nTest",
+        "title": "n(Test)",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "validMSE",
+        "title": "Validation MSE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "testMSE",
+        "title": "Test MSE",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Summary: Decision Tree Regression"
+}

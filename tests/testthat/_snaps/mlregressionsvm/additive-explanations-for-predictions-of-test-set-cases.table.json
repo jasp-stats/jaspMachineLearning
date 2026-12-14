@@ -1,0 +1,97 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Petal.Length": -1.5522746144919406,
+      "Petal.Width": 0.5032206876650811,
+      "Sepal.Width": 0.03189026872400369,
+      "avg": 5.857222584642127,
+      "id": 1,
+      "pred_jaspname": 4.840058926539271
+    },
+    {
+      "Petal.Length": -1.6214246669240682,
+      "Petal.Width": 0.5032206876650838,
+      "Sepal.Width": 0.36465829019156004,
+      "avg": 5.857222584642127,
+      "id": 2,
+      "pred_jaspname": 5.1036768955747025
+    },
+    {
+      "Petal.Length": -1.5522746144919406,
+      "Petal.Width": 0.5032206876650811,
+      "Sepal.Width": 0.23155108160449434,
+      "avg": 5.857222584642127,
+      "id": 3,
+      "pred_jaspname": 5.039719739419762
+    },
+    {
+      "Petal.Length": -1.6214246669240682,
+      "Petal.Width": 0.5032206876650838,
+      "Sepal.Width": -0.10121693986308955,
+      "avg": 5.857222584642127,
+      "id": 4,
+      "pred_jaspname": 4.637801665520053
+    },
+    {
+      "Petal.Length": -1.5522746144919406,
+      "Petal.Width": 0.5032206876650811,
+      "Sepal.Width": 0.4312118944850827,
+      "avg": 5.857222584642127,
+      "id": 5,
+      "pred_jaspname": 5.23938055230035
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Displayed values represent feature contributions to the predicted value without features (column 'Base') for the test set."
+    }
+  ],
+  "name": "tableShap",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "id",
+        "title": "Case",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pred_jaspname",
+        "title": "Predicted",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "avg",
+        "title": "Base",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Sepal.Width",
+        "title": "Sepal.Width",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Petal.Length",
+        "title": "Petal.Length",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Petal.Width",
+        "title": "Petal.Width",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Additive Explanations for Predictions of Test Set Cases"
+}

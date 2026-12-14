@@ -1,0 +1,74 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "distance": "Euclidean",
+      "nTest": 35,
+      "nTrain": 114,
+      "nValid": 29,
+      "nn": 4,
+      "testMSE": 0.40969964285714283,
+      "validMSE": 0.3234615172413793,
+      "weights": "rectangular"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The model is optimized with respect to the <i>validation set mean squared error<\/i>."
+    }
+  ],
+  "name": "regressionTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "nn",
+        "title": "Nearest neighbors",
+        "type": "integer"
+      },
+      {
+        "name": "weights",
+        "title": "Weights",
+        "type": "string"
+      },
+      {
+        "name": "distance",
+        "title": "Distance",
+        "type": "string"
+      },
+      {
+        "name": "nTrain",
+        "title": "n(Train)",
+        "type": "integer"
+      },
+      {
+        "name": "nValid",
+        "title": "n(Validation)",
+        "type": "integer"
+      },
+      {
+        "name": "nTest",
+        "title": "n(Test)",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "validMSE",
+        "title": "Validation MSE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "testMSE",
+        "title": "Test MSE",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Summary: K-Nearest Neighbors Regression"
+}

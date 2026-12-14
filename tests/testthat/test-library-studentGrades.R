@@ -23,10 +23,9 @@ test_that("mlRegressionBoosting results match", {
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
   jaspTools::expect_equal_plots(testPlot, "analysis-1_figure-2_predictive-performance-plot")
 
-  table <- results[["results"]][["regressionTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list("Gaussian", 79, 252, 64, 0.1, 17.9370036364461, 18, 19.4950249261441
-    ))
+  snapshotTableNode <- results[["results"]][["regressionTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "regression")
 
 })
 

@@ -1,0 +1,1 @@
+jaspTools::preserveSnapshotReferences()

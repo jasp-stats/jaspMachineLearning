@@ -1,0 +1,104 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "dl": 21.46842298601149,
+      "predictor": "Proline",
+      "relIn": 29.593240046734095
+    },
+    {
+      "dl": 15.634323801021793,
+      "predictor": "Flavanoids",
+      "relIn": 22.240286223912317
+    },
+    {
+      "dl": 10.593009196607117,
+      "predictor": "Color",
+      "relIn": 18.185979317605316
+    },
+    {
+      "dl": 7.624115215224843,
+      "predictor": "Alcohol",
+      "relIn": 11.36962334691824
+    },
+    {
+      "dl": 4.061517692065796,
+      "predictor": "Dilution",
+      "relIn": 7.8530352998027
+    },
+    {
+      "dl": 6.007798395122752,
+      "predictor": "Hue",
+      "relIn": 6.445677580928436
+    },
+    {
+      "dl": 4.702688582138147,
+      "predictor": "Alcalinity",
+      "relIn": 1.9564409758488241
+    },
+    {
+      "dl": 4.2220765942438705,
+      "predictor": "Malic",
+      "relIn": 1.0981849912691601
+    },
+    {
+      "dl": 3.4143853253141927,
+      "predictor": "Ash",
+      "relIn": 0.5390666353812553
+    },
+    {
+      "dl": 3.5939380680473203,
+      "predictor": "Magnesium",
+      "relIn": 0.40333626609041
+    },
+    {
+      "dl": 3.713763758642981,
+      "predictor": "Phenols",
+      "relIn": 0.26919578667996846
+    },
+    {
+      "dl": 3.3012152426806565,
+      "predictor": "Proanthocyanins",
+      "relIn": 0.04593352882926769
+    },
+    {
+      "dl": 3.2504121316682877,
+      "predictor": "Nonflavanoids",
+      "relIn": 0
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Mean dropout loss (defined as cross entropy) is based on 50 permutations."
+    }
+  ],
+  "name": "featureImportanceTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "predictor",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "relIn",
+        "title": "Relative Influence",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "dl",
+        "title": "Mean dropout loss",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Feature Importance Metrics"
+}

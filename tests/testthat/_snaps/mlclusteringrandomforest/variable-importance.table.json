@@ -1,0 +1,77 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "measure": 20.912203923787928,
+      "variable": "Flavanoids"
+    },
+    {
+      "measure": 16.756442418385173,
+      "variable": "Phenols"
+    },
+    {
+      "measure": 16.12865276096242,
+      "variable": "Dilution"
+    },
+    {
+      "measure": 14.850838526429552,
+      "variable": "Proline"
+    },
+    {
+      "measure": 14.542130001125294,
+      "variable": "Color"
+    },
+    {
+      "measure": 13.677280954955517,
+      "variable": "Hue"
+    },
+    {
+      "measure": 13.46013154325193,
+      "variable": "Alcohol"
+    },
+    {
+      "measure": 13.431487309363092,
+      "variable": "Proanthocyanins"
+    },
+    {
+      "measure": 11.657012032777804,
+      "variable": "Malic"
+    },
+    {
+      "measure": 11.059620782242485,
+      "variable": "Alcalinity"
+    },
+    {
+      "measure": 10.911287046984263,
+      "variable": "Nonflavanoids"
+    },
+    {
+      "measure": 10.058673972255972,
+      "variable": "Magnesium"
+    },
+    {
+      "measure": 10.05246906455754,
+      "variable": "Ash"
+    }
+  ],
+  "footnotes": [],
+  "name": "importanceTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "variable",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "measure",
+        "title": "Mean decrease in Gini Index",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Feature Importance"
+}

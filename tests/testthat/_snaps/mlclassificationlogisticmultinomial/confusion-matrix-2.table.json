@@ -1,0 +1,63 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "obs_name": "Observed",
+      "varname_obs": "setosa",
+      "varname_pred1": 11,
+      "varname_pred2": 0,
+      "varname_pred3": 0
+    },
+    {
+      "obs_name": "",
+      "varname_obs": "versicolor",
+      "varname_pred1": 0,
+      "varname_pred2": 12,
+      "varname_pred3": 0
+    },
+    {
+      "obs_name": "",
+      "varname_obs": "virginica",
+      "varname_pred1": 0,
+      "varname_pred2": 2,
+      "varname_pred3": 5
+    }
+  ],
+  "footnotes": [],
+  "name": "confusionTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "obs_name",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "varname_obs",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "varname_pred1",
+        "overTitle": "Predicted",
+        "title": "setosa",
+        "type": "integer"
+      },
+      {
+        "name": "varname_pred2",
+        "overTitle": "Predicted",
+        "title": "versicolor",
+        "type": "integer"
+      },
+      {
+        "name": "varname_pred3",
+        "overTitle": "Predicted",
+        "title": "virginica",
+        "type": "integer"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Confusion Matrix"
+}

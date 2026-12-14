@@ -1,0 +1,196 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Alcalinity": 0.024054146356242256,
+      "Ash": 0,
+      "Color": 0.05364700235358377,
+      "Dilution": 0,
+      "Flavanoids": 0,
+      "Hue": 0,
+      "Magnesium": 0,
+      "Malic": -0.01221390430751157,
+      "Nonflavanoids": 0,
+      "Phenols": 0,
+      "Proanthocyanins": 0,
+      "Proline": 0.5669981695026589,
+      "avg": 12.936315789473682,
+      "id": 1,
+      "pred_jaspname": 13.568801203378655
+    },
+    {
+      "Alcalinity": 0.07316768697615039,
+      "Ash": 0,
+      "Color": 0.2578588045996444,
+      "Dilution": 0,
+      "Flavanoids": 0,
+      "Hue": 0,
+      "Magnesium": 0,
+      "Malic": -0.05585900272747324,
+      "Nonflavanoids": 0,
+      "Phenols": 0,
+      "Proanthocyanins": 0,
+      "Proline": 0.9279322683172424,
+      "avg": 12.936315789473682,
+      "id": 2,
+      "pred_jaspname": 14.139415546639245
+    },
+    {
+      "Alcalinity": -0.04143057447030252,
+      "Ash": 0,
+      "Color": -0.07735679531369932,
+      "Dilution": 0,
+      "Flavanoids": 0,
+      "Hue": 0,
+      "Magnesium": 0,
+      "Malic": 0.012269931391490019,
+      "Nonflavanoids": 0,
+      "Phenols": 0,
+      "Proanthocyanins": 0,
+      "Proline": 0.016420730632955127,
+      "avg": 12.936315789473682,
+      "id": 3,
+      "pred_jaspname": 12.846219081714125
+    },
+    {
+      "Alcalinity": 0.11682416752718083,
+      "Ash": 0,
+      "Color": 0.15671616669475696,
+      "Dilution": 0,
+      "Flavanoids": 0,
+      "Hue": 0,
+      "Magnesium": 0,
+      "Malic": -0.07608478004403985,
+      "Nonflavanoids": 0,
+      "Phenols": 0,
+      "Proanthocyanins": 0,
+      "Proline": 0.8912271057259282,
+      "avg": 12.936315789473682,
+      "id": 4,
+      "pred_jaspname": 14.024998449377508
+    },
+    {
+      "Alcalinity": 0.05133944670063606,
+      "Ash": 0,
+      "Color": -0.007038580389348681,
+      "Dilution": 0,
+      "Flavanoids": 0,
+      "Hue": 0,
+      "Magnesium": 0,
+      "Malic": -0.034568710815296555,
+      "Nonflavanoids": 0,
+      "Phenols": 0,
+      "Proanthocyanins": 0,
+      "Proline": 0.7015837656708079,
+      "avg": 12.936315789473682,
+      "id": 5,
+      "pred_jaspname": 13.64763171064048
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Displayed values represent feature contributions to the predicted value without features (column 'Base') for the test set."
+    }
+  ],
+  "name": "tableShap",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "id",
+        "title": "Case",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pred_jaspname",
+        "title": "Predicted",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "avg",
+        "title": "Base",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Malic",
+        "title": "Malic",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Ash",
+        "title": "Ash",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Alcalinity",
+        "title": "Alcalinity",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Magnesium",
+        "title": "Magnesium",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Phenols",
+        "title": "Phenols",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Flavanoids",
+        "title": "Flavanoids",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Nonflavanoids",
+        "title": "Nonflavanoids",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Proanthocyanins",
+        "title": "Proanthocyanins",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Color",
+        "title": "Color",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Hue",
+        "title": "Hue",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Dilution",
+        "title": "Dilution",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Proline",
+        "title": "Proline",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Additive Explanations for Predictions of Test Set Cases"
+}

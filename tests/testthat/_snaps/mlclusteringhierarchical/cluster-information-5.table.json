@@ -1,0 +1,84 @@
+{
+  "casesAcrossColumns": true,
+  "data": [
+    {
+      "cluster": 1,
+      "percentage": 0.5828059075807711,
+      "size": 91,
+      "withinss": 710.1604250881662
+    },
+    {
+      "cluster": 2,
+      "percentage": 0.015526745310132154,
+      "size": 3,
+      "withinss": 18.91964358331591
+    },
+    {
+      "cluster": 3,
+      "percentage": 0,
+      "size": 1,
+      "withinss": 0
+    },
+    {
+      "cluster": 4,
+      "percentage": 0.0889424766631771,
+      "size": 17,
+      "withinss": 108.37815165207866
+    },
+    {
+      "cluster": 5,
+      "percentage": 0.10469712093849698,
+      "size": 21,
+      "withinss": 127.5754945927444
+    },
+    {
+      "cluster": 6,
+      "percentage": 0.00751470105220235,
+      "size": 3,
+      "withinss": 9.156810568024149
+    },
+    {
+      "cluster": 7,
+      "percentage": 0.18941060750703134,
+      "size": 39,
+      "withinss": 230.80053889940908
+    },
+    {
+      "cluster": 8,
+      "percentage": 0.011102440948188927,
+      "size": 3,
+      "withinss": 13.52854197379493
+    }
+  ],
+  "footnotes": [],
+  "name": "clusterInfoTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "cluster",
+        "title": "Cluster",
+        "type": "integer"
+      },
+      {
+        "name": "size",
+        "title": "Size",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "percentage",
+        "title": "Explained proportion within-cluster heterogeneity",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "withinss",
+        "title": "Within sum of squares",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Cluster Information"
+}

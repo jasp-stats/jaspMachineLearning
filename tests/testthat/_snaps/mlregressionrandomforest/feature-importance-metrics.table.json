@@ -1,0 +1,117 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "MDiA": 0.27758883678140484,
+      "MDiNI": 9.322964984810739,
+      "dl": 0.5701006916100378,
+      "predictor": "Color"
+    },
+    {
+      "MDiA": 0.14872224695080383,
+      "MDiNI": 4.817470736438666,
+      "dl": 0.4482531242446026,
+      "predictor": "Proline"
+    },
+    {
+      "MDiA": 0.06410580655780718,
+      "MDiNI": 4.358106442367393,
+      "dl": 0.39583571172371845,
+      "predictor": "Flavanoids"
+    },
+    {
+      "MDiA": 0.040057667716708004,
+      "MDiNI": 2.543345955686259,
+      "dl": 0.37126855054674884,
+      "predictor": "Alcalinity"
+    },
+    {
+      "MDiA": 0.03671787621025705,
+      "MDiNI": 1.9573812005187945,
+      "dl": 0.35878029863688743,
+      "predictor": "Dilution"
+    },
+    {
+      "MDiA": 0.017599380630527735,
+      "MDiNI": 1.785378255217561,
+      "dl": 0.35566825248762135,
+      "predictor": "Hue"
+    },
+    {
+      "MDiA": 0.0126259957658254,
+      "MDiNI": 1.7480894742387587,
+      "dl": 0.363483576491315,
+      "predictor": "Ash"
+    },
+    {
+      "MDiA": 0.0008152619740735756,
+      "MDiNI": 1.7030990390663956,
+      "dl": 0.35503689467754534,
+      "predictor": "Proanthocyanins"
+    },
+    {
+      "MDiA": 0.020767060008859306,
+      "MDiNI": 1.6768587517875662,
+      "dl": 0.35857199350495533,
+      "predictor": "Malic"
+    },
+    {
+      "MDiA": 0.01186108870745402,
+      "MDiNI": 1.533319608775947,
+      "dl": 0.3539791853023227,
+      "predictor": "Nonflavanoids"
+    },
+    {
+      "MDiA": 0.01584834764351447,
+      "MDiNI": 1.434291301498626,
+      "dl": 0.35725658530774373,
+      "predictor": "Phenols"
+    },
+    {
+      "MDiA": 0.014659411833083235,
+      "MDiNI": 1.1499563124427383,
+      "dl": 0.34822111637871106,
+      "predictor": "Magnesium"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Mean dropout loss (defined as root mean squared error (RMSE)) is based on 50 permutations."
+    }
+  ],
+  "name": "featureImportanceTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "predictor",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "MDiA",
+        "title": "Mean decrease in accuracy",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "MDiNI",
+        "title": "Total increase in node purity",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "dl",
+        "title": "Mean dropout loss",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Feature Importance Metrics"
+}
