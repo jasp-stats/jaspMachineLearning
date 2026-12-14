@@ -347,3 +347,48 @@ test_that("Hierarchical Clustering table results match", {
 	jaspTools::expect_equal_tables(table,
 		list(0.16, 1426.52, 1757.43, 8, 0.470439110666, 178))
 })
+
+# Dendrogram with Ward.D2 linkage (https://github.com/jasp-stats/jasp-issues/issues/4750)
+dendrogramMergeHeights <- function(results) {
+	plotName <- results[["results"]][["dendrogram"]][["data"]]
+	testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
+	# the segments as drawn: each horizontal segment joins two branches at their merge height
+	isSegment <- sapply(testPlot$layers, function(layer) inherits(layer$geom, "GeomSegment"))
+	segments <- ggplot2::ggplot_build(testPlot)$data[[which(isSegment)]]
+	sort(unique(segments$y[segments$y == segments$yend & segments$y > 0]))
+}
+
+dendrogramOptions <- function() {
+	options <- initMlOptions("mlClusteringHierarchical")
+	options$predictors <- c("x1", "x2")
+	options$predictors.types <- rep("scale", length(options$predictors))
+	options$modelOptimization <- "manual"
+	options$manualNumberOfClusters <- 2
+	options$predictionsColumn <- ""
+	options$setSeed <- TRUE
+	options$dendrogram <- TRUE
+	options$linkage <- "wardD2"
+	return(options)
+}
+
+dendrogramData <- data.frame(x1 = c(0, 0, 4, 4, 10, 11), x2 = c(0, 1, 0, 2, 0, 3))
+
+test_that("Dendrogram with Ward.D2 linkage is drawn at the Ward.D2 merge heights", {
+	options <- dendrogramOptions()
+	options$scaleVariables <- FALSE
+	set.seed(1)
+	results <- jaspTools::runAnalysis("mlClusteringHierarchical", dendrogramData, options)
+	# Ward.D2 joins clusters A and B at sqrt(2 * nA * nB / (nA + nB)) * (distance between their centroids):
+	# rows 1-2 at 1, rows 3-4 at 2, rows 5-6 at sqrt(10), rows 1-2 with rows 3-4 (centroids (0, 0.5) and (4, 1))
+	# and rows 1-4 with rows 5-6 (centroids (2, 0.75) and (10.5, 1.5))
+	expect_equal(dendrogramMergeHeights(results),
+		c(1, 2, sqrt(10), sqrt(2 * (4^2 + 0.5^2)), sqrt(8 / 3 * (8.5^2 + 0.75^2))))
+})
+
+test_that("Dendrogram with Ward.D2 linkage matches hclust() with method ward.D2 on the scaled features", {
+	options <- dendrogramOptions()
+	set.seed(1)
+	results <- jaspTools::runAnalysis("mlClusteringHierarchical", dendrogramData, options)
+	expected <- hclust(dist(scale(dendrogramData)), method = "ward.D2")
+	expect_equal(dendrogramMergeHeights(results), sort(expected[["height"]]))
+})
