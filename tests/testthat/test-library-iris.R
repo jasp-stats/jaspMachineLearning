@@ -6,7 +6,7 @@ context("Library: iris")
 test_that("mlClusteringKMeans results match", {
 
   # Run the R syntax of analysis 1 of the JASP example file on the data of the file
-  jaspFile <- testthat::test_path("..", "..", "inst", "examples", "iris.jasp")
+  jaspFile <- jaspTools::examplePath("iris.jasp", source = "library")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspMachineLearning::mlClusteringKMeans(
           data = NULL,

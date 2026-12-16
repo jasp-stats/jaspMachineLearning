@@ -6,7 +6,7 @@ context("Library: wine")
 test_that("mlClusteringRandomForest results match", {
 
   # Run the R syntax of analysis 1 of the JASP example file on the data of the file
-  jaspFile <- testthat::test_path("..", "..", "inst", "examples", "wine.jasp")
+  jaspFile <- jaspTools::examplePath("wine.jasp", source = "library")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspMachineLearning::mlClusteringRandomForest(
           data = NULL,
