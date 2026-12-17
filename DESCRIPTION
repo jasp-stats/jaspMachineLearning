@@ -20,7 +20,7 @@ Imports:
   e1071,
   fpc,
   gbm,
-  Gmedian,
+  Gmedian (>= 1.2.8),
   ggparty,
   ggdendro,
   ggnetwork,

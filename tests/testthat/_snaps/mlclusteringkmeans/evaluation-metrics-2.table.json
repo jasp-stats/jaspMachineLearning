@@ -3,27 +3,27 @@
   "data": [
     {
       "metric": "Maximum diameter",
-      "value": 8.51516001364652
+      "value": 7.8348683209356125
     },
     {
       "metric": "Minimum separation",
-      "value": 1.358854715349645
+      "value": 1.5685745718930917
     },
     {
       "metric": "Pearson's γ",
-      "value": 0.5745979276371487
+      "value": 0.5509632966820582
     },
     {
       "metric": "Dunn index",
-      "value": 0.15958064360175553
+      "value": 0.20020433115661834
     },
     {
       "metric": "Entropy",
-      "value": 1.3689023002402578
+      "value": 1.5621357806841483
     },
     {
       "metric": "Calinski-Harabasz index",
-      "value": 54.29237084668143
+      "value": 46.17647475271606
     }
   ],
   "footnotes": [

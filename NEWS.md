@@ -15,6 +15,9 @@
 ---
 
 # jaspMachineLearning (development version)
+## Changed
+* K-medians clustering now uses Gmedian 1.2.8 or later. Its corrected distance calculation and new default step size can change cluster assignments and the number of clusters selected by BIC.
+
 ## Fixed
 * Boosting regression and classification: adding the predictions or the test set indicator to the data failed with "object '...' not found" because the model was fitted on the wrong columns of the data.
 * Prediction: assigning predictors without loading a trained model crashed the analysis ("invalid subscript type 'list'"). The tables stay empty until a model is loaded.
