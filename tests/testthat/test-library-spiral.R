@@ -6,7 +6,7 @@ context("Library: spiral")
 test_that("mlClassificationSvm results match", {
 
   # Run the R syntax of analysis 1 of the JASP example file on the data of the file
-  jaspFile <- testthat::test_path("..", "..", "inst", "examples", "spiral.jasp")
+  jaspFile <- jaspTools::examplePath("spiral.jasp", source = "library")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspMachineLearning::mlClassificationSvm(
           data = NULL,
