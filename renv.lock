@@ -68,7 +68,7 @@
     },
     "Gmedian": {
       "Package": "Gmedian",
-      "Version": "1.2.7",
+      "Version": "1.2.8",
       "Source": "Repository",
       "Requirements": [
         "R",
