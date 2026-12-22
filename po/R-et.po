@@ -2,1289 +2,1375 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspMachineLearning 0.96.5\n"
 "POT-Creation-Date: 2026-09-19 03:29\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-22 18:28+0000\n"
+"Last-Translator: Rauno Salupere <rauno.salupere@gmail.com>\n"
+"Language-Team: Estonian <https://hosted.weblate.org/projects/jasp/"
+"jaspmachinelearning-r/et/>\n"
 "Language: et\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid "An error occurred in the analysis: %s"
-msgstr ""
+msgstr "Analüüsis tekkis viga: %s"
 
 msgid "K-Nearest Neighbors Classification"
-msgstr ""
+msgstr "K lähima naabri klassifitseerimine"
 
 msgid "Linear Discriminant Classification"
-msgstr ""
+msgstr "Lineaarse diskriminandi klassifitseerimine"
 
 msgid "Random Forest Classification"
-msgstr ""
+msgstr "Juhusliku metsa klassifitseerimine"
 
 msgid "Boosting Classification"
-msgstr ""
+msgstr "Võimendamisega klassifitseerimine"
 
 msgid "Neural Network Classification"
-msgstr ""
+msgstr "Närvivõrgu klassifitseerimine"
 
 msgid "Decision Tree Classification"
-msgstr ""
+msgstr "Otsustuspuu klassifitseerimine"
 
 msgid "Support Vector Machine Classification"
-msgstr ""
+msgstr "Tugivektormasina klassifitseerimine"
 
 msgid "Naive Bayes Classification"
-msgstr ""
+msgstr "Naiivse Bayesi klassifitseerimine"
 
 msgid "Logistic / Multinomial Regression Classification"
-msgstr ""
+msgstr "Logistilise / multinomiaalse regressiooni klassifitseerimine"
 
 msgid "Model Summary: %1$s"
-msgstr ""
+msgstr "Mudeli kokkuvõte: %1$s"
 
 msgid "Nearest neighbors"
-msgstr ""
+msgstr "Lähimad naabrid"
 
 msgid "Weights"
-msgstr ""
+msgstr "Kaalud"
 
 msgid "Distance"
-msgstr ""
+msgstr "Kaugus"
 
 msgid "Linear Discriminants"
-msgstr ""
+msgstr "Lineaarsed diskriminandid"
 
 msgid "Method"
-msgstr ""
+msgstr "Meetod"
 
 msgid "Trees"
-msgstr ""
+msgstr "Puud"
 
 msgid "Features per split"
-msgstr ""
+msgstr "Sisendtunnuseid jaotuse kohta"
 
 msgid "Shrinkage"
-msgstr ""
+msgstr "Kokkutõmbamine"
 
 msgid "Hidden Layers"
-msgstr ""
+msgstr "Peidetud kihid"
 
 msgid "Nodes"
-msgstr ""
+msgstr "Sõlmed"
 
 msgid "Complexity penalty"
-msgstr ""
+msgstr "Keerukuskaristus"
 
 msgid "Splits"
-msgstr ""
+msgstr "Jaotused"
 
 msgid "Violation cost"
-msgstr ""
+msgstr "Rikkumise kulu"
 
 msgid "Support Vectors"
-msgstr ""
+msgstr "Tugivektorid"
 
 msgid "Smoothing"
-msgstr ""
+msgstr "Silumine"
 
 msgid "Family"
-msgstr ""
+msgstr "Jaotuspere"
 
 msgid "Link"
-msgstr ""
+msgstr "Link"
 
 msgid "n(Train)"
-msgstr ""
+msgstr "n(treening)"
 
 msgid "n(Validation)"
-msgstr ""
+msgstr "n(valideerimine)"
 
 msgid "n(Test)"
-msgstr ""
+msgstr "n(test)"
 
 msgid "Validation Accuracy"
-msgstr ""
+msgstr "Valideerimise õigsus"
 
 msgid "Test Accuracy"
-msgstr ""
+msgstr "Testi õigsus"
 
 msgid "OOB Accuracy"
-msgstr ""
+msgstr "OOB õigsus"
 
 msgid "Please provide a target variable and at least %i feature variable(s)."
-msgstr ""
+msgstr "Palun andke sihttunnus ja sisendtunnused (vähemalt %i)."
 
 msgid "The trained model is saved as <i>%1$s</i>."
-msgstr ""
+msgstr "Treenitud mudel on salvestatud nimega <i>%1$s</i>."
 
 msgid "The trained model is <b>not</b> saved because the some of the variable names in the model contain spaces (i.e., ' ') or underscores (i.e., '_'). Please remove all such characters from the variable names and try saving the model again."
 msgstr ""
+"Treenitud mudelit <b>ei</b> salvestatud, sest mõni mudeli tunnuse nimi "
+"sisaldab tühikuid (st ' ') või alakriipse (st '_'). Palun eemaldage need "
+"märgid tunnuste nimedest ja proovige mudelit uuesti salvestada."
 
 msgid "The trained model is not saved until a file name is specified under 'Save as'."
 msgstr ""
+"Treenitud mudelit ei salvestata enne, kui jaotises 'Salvesta nimega' on "
+"määratud failinimi."
 
 msgid "The model is optimized with respect to the <i>validation set accuracy</i>."
-msgstr ""
+msgstr "Mudel on optimeeritud <i>valideerimishulga õigsuse</i> järgi."
 
 msgid "The optimum number of nearest neighbors is the maximum number. You might want to adjust the range of optimization."
 msgstr ""
+"Optimaalne lähimate naabrite arv on maksimaalne arv. Võiksite optimeerimise "
+"vahemikku muuta."
 
 msgid "Manhattan"
-msgstr ""
+msgstr "Manhattani"
 
 msgid "Euclidean"
-msgstr ""
+msgstr "Eukleidiline"
 
 msgid "Moment"
-msgstr ""
+msgstr "Moment"
 
 msgid "MLE"
-msgstr ""
+msgstr "MLE"
 
 msgid "MVE"
-msgstr ""
+msgstr "MVE"
 
 msgid "t"
-msgstr ""
+msgstr "t"
 
 msgid "The model is optimized with respect to the <i>out-of-bag accuracy</i>."
-msgstr ""
+msgstr "Mudel on optimeeritud <i>kotivälise õigsuse</i> järgi."
 
 msgid "The model is optimized with respect to the <i>sum of squares</i>."
-msgstr ""
+msgstr "Mudel on optimeeritud <i>ruutude summa</i> järgi."
 
 msgid "Model Summary: Logistic Regression Classification"
-msgstr ""
+msgstr "Mudeli kokkuvõte: logistilise regressiooni klassifitseerimine"
 
 msgid "Model Summary: Multinomial Regression Classification"
-msgstr ""
+msgstr "Mudeli kokkuvõte: multinomiaalse regressiooni klassifitseerimine"
 
 msgid "Confusion Matrix"
-msgstr ""
+msgstr "Segadusmaatriks"
 
 msgid "Observed"
-msgstr ""
+msgstr "Vaadeldud"
 
 msgid "Predicted"
-msgstr ""
+msgstr "Prognoositud"
 
 msgid "Decision Boundary Matrix"
-msgstr ""
+msgstr "Otsustuspiiride maatriks"
 
 msgid "Cannot create plot: You need at least two (numeric) features to create the decision boundary matrix. You have currently included only one feature."
 msgstr ""
+"Graafikut ei saa luua: otsustuspiiride maatriksi jaoks on vaja vähemalt "
+"kahte (arvulist) sisendtunnust. Praegu on kaasatud ainult üks."
 
 msgid "Cannot create matrix: not enough numeric variables remain after removing factor variables. You need at least 2 numeric variables."
 msgstr ""
+"Maatriksit ei saa luua: pärast faktortunnuste eemaldamist jääb arvulisi "
+"tunnuseid liiga väheks. Vaja on vähemalt 2 arvulist tunnust."
 
 msgid "ROC Curves Plot"
-msgstr ""
+msgstr "ROC-kõverate graafik"
 
 msgid "False Positive Rate"
-msgstr ""
+msgstr "Valepositiivsete määr"
 
 msgid "True Positive Rate"
-msgstr ""
+msgstr "Tõeste positiivsete määr"
 
 msgid "Perfect separation"
-msgstr ""
+msgstr "Täielik eraldatus"
 
 msgid "Andrews Curves Plot"
-msgstr ""
+msgstr "Andrewsi kõverate graafik"
 
 msgid "Andrews curves require a minimum of 2 feature variables."
-msgstr ""
+msgstr "Andrewsi kõverad nõuavad vähemalt 2 sisendtunnust."
 
 msgid "Box's M-test for Homogeneity of Covariance Matrices"
-msgstr ""
+msgstr "Boxi M-test kovariatsioonimaatriksite homogeensuse kontrollimiseks"
 
 msgid "Model Performance Metrics"
-msgstr ""
+msgstr "Mudeli kvaliteedinäitajad"
 
 msgid "Support"
-msgstr ""
+msgstr "Tugi"
 
 msgid "Accuracy"
-msgstr ""
+msgstr "Õigsus"
 
 msgid "Precision (Positive Predictive Value)"
-msgstr ""
+msgstr "Täpsus (positiivne prognoosiväärtus)"
 
 msgid "Recall (True Positive Rate)"
-msgstr ""
+msgstr "Saagis (tõeste positiivsete määr)"
 
 msgid "False Discovery Rate"
-msgstr ""
+msgstr "Valeavastuste määr"
 
 msgid "F1 Score"
-msgstr ""
+msgstr "F1-skoor"
 
 msgid "Matthews Correlation Coefficient"
-msgstr ""
+msgstr "Matthewsi korrelatsioonikordaja"
 
 msgid "Area Under Curve (AUC)"
-msgstr ""
+msgstr "Kõveraalune pindala (AUC)"
 
 msgid "Negative Predictive Value"
-msgstr ""
+msgstr "Negatiivne prognoosiväärtus"
 
 msgid "True Negative Rate"
-msgstr ""
+msgstr "Tõeste negatiivsete määr"
 
 msgid "False Negative Rate"
-msgstr ""
+msgstr "Valenegatiivsete määr"
 
 msgid "False Omission Rate"
-msgstr ""
+msgstr "Valeväljajätmiste määr"
 
 msgid "Threat Score"
-msgstr ""
+msgstr "Ohuskoor"
 
 msgid "Statistical Parity"
-msgstr ""
+msgstr "Statistiline paarsus"
 
 msgid "All metrics are calculated for every class against all other classes."
 msgstr ""
+"Kõik näitajad on arvutatud iga klassi kohta kõigi teiste klasside suhtes."
 
 msgid "Average / Total"
-msgstr ""
+msgstr "Keskmine / kokku"
 
 msgid "Class Proportions"
-msgstr ""
+msgstr "Klasside osakaalud"
 
 msgid "Data Set"
-msgstr ""
+msgstr "Andmestik"
 
 msgid "Training Set"
-msgstr ""
+msgstr "Treeninghulk"
 
 msgid "Validation Set"
-msgstr ""
+msgstr "Valideerimishulk"
 
 msgid "Training and Validation Set"
-msgstr ""
+msgstr "Treening- ja valideerimishulk"
 
 msgid "Test Set"
-msgstr ""
+msgstr "Testhulk"
 
 msgid "You have specified more clusters than distinct data points. Please choose a number lower than %s."
 msgstr ""
+"Olete määranud rohkem klastreid, kui on erinevaid andmepunkte. Palun valige "
+"arv, mis on väiksem kui %s."
 
 msgid "R package error: The hclust clustering algorithm from the stats R package cannot handle data that has 65536 or more rows. We are working on a solution for this problem. Please try another algorithm in the meantime."
 msgstr ""
+"R-paketi viga: R-i paketi stats klasterdamisalgoritm hclust ei suuda "
+"käsitleda andmeid, milles on 65536 või rohkem rida. Otsime sellele "
+"probleemile lahendust. Palun proovige seni teist algoritmi."
 
 msgid "K-Means Clustering"
-msgstr ""
+msgstr "K-keskmiste klasterdamine"
 
 msgid "K-Medians Clustering"
-msgstr ""
+msgstr "K-mediaanide klasterdamine"
 
 msgid "K-Medoids Clustering"
-msgstr ""
+msgstr "K-medoidide klasterdamine"
 
 msgid "Fuzzy C-Means Clustering"
-msgstr ""
+msgstr "Hägus C-keskmiste klasterdamine"
 
 msgid "Hierarchical Clustering"
-msgstr ""
+msgstr "Hierarhiline klasterdamine"
 
 msgid "Density-Based Clustering"
-msgstr ""
+msgstr "Tiheduspõhine klasterdamine"
 
 msgid "Random Forest Clustering"
-msgstr ""
+msgstr "Juhusliku metsa klasterdamine"
 
 msgid "Model-Based Clustering"
-msgstr ""
+msgstr "Mudelipõhine klasterdamine"
 
 msgid "Clusters"
-msgstr ""
+msgstr "Klastrid"
 
 msgid "N"
-msgstr ""
+msgstr "N"
 
 msgid "R%s"
-msgstr ""
+msgstr "R%s"
 
 msgid "AIC"
-msgstr ""
+msgstr "AIC"
 
 msgid "BIC"
-msgstr ""
+msgstr "BIC"
 
 msgid "Silhouette"
-msgstr ""
+msgstr "Siluett"
 
 msgid "Please provide at least 2 features."
-msgstr ""
+msgstr "Palun andke vähemalt 2 sisendtunnust."
 
 msgid "silhouette"
-msgstr ""
+msgstr "silueti"
 
 msgid "The model is optimized with respect to the <i>%s</i> value."
-msgstr ""
+msgstr "Mudel on optimeeritud <i>%s</i> väärtuse järgi."
 
 msgid "The optimum number of clusters is the maximum number of clusters. You might want to adjust the range of optimization."
 msgstr ""
+"Optimaalne klastrite arv on maksimaalne klastrite arv. Võiksite "
+"optimeerimise vahemikku muuta."
 
 msgid "The model contains 0 clusters and only Noisepoints, we advise to change 'Epsilon neighborhood size' and 'Min. core points' parameters under 'Training parameters'."
 msgstr ""
+"Mudelis on 0 klastrit ja ainult mürapunktid; soovitame muuta jaotises "
+"'Treeningu parameetrid' parameetreid 'Epsilon-ümbruse suurus' ja 'Min "
+"tuumpunktide arv'."
 
 msgid "The model contains 1 cluster and no Noisepoints. You may want to change 'Epsilon neighborhood size' and 'Min. core points' parameters under 'Training parameters'."
 msgstr ""
+"Mudelis on 1 klaster ja mürapunktid puuduvad. Võiksite muuta jaotises "
+"'Treeningu parameetrid' parameetreid 'Epsilon-ümbruse suurus' ja 'Min "
+"tuumpunktide arv'."
 
 msgid "spherical with equal volume"
-msgstr ""
+msgstr "sfääriline, võrdse mahuga"
 
 msgid "spherical with unequal volume"
-msgstr ""
+msgstr "sfääriline, erineva mahuga"
 
 msgid "diagonal with equal volume and shape"
-msgstr ""
+msgstr "diagonaalne, võrdse mahu ja kujuga"
 
 msgid "diagonal with varying volume and equal shape"
-msgstr ""
+msgstr "diagonaalne, muutuva mahu ja võrdse kujuga"
 
 msgid "diagonal with equal volume and varying shape"
-msgstr ""
+msgstr "diagonaalne, võrdse mahu ja muutuva kujuga"
 
 msgid "diagonal with varying volume and shape"
-msgstr ""
+msgstr "diagonaalne, muutuva mahu ja kujuga"
 
 msgid "ellipsoidal with equal volume, shape, and orientation"
-msgstr ""
+msgstr "ellipsoidne, võrdse mahu, kuju ja suunaga"
 
 msgid "ellipsoidal with equal shape and orientation"
-msgstr ""
+msgstr "ellipsoidne, võrdse kuju ja suunaga"
 
 msgid "ellipsoidal with equal volume and orientation"
-msgstr ""
+msgstr "ellipsoidne, võrdse mahu ja suunaga"
 
 msgid "ellipsoidal with equal orientation"
-msgstr ""
+msgstr "ellipsoidne, võrdse suunaga"
 
 msgid "ellipsoidal with equal volume and equal shape"
-msgstr ""
+msgstr "ellipsoidne, võrdse mahu ja võrdse kujuga"
 
 msgid "ellipsoidal with equal shape"
-msgstr ""
+msgstr "ellipsoidne, võrdse kujuga"
 
 msgid "ellipsoidal with equal volume"
-msgstr ""
+msgstr "ellipsoidne, võrdse mahuga"
 
 msgid "ellipsoidal with varying volume, shape, and orientation"
-msgstr ""
+msgstr "ellipsoidne, muutuva mahu, kuju ja suunaga"
 
 msgid "The model is %1$s."
-msgstr ""
+msgstr "Mudel on %1$s."
 
 msgid "The features in the model are <b>unstandardized</b>."
-msgstr ""
+msgstr "Mudeli sisendtunnused on <b>standardimata</b>."
 
 msgid "The t-SNE coordinates could not be added to the data: %1$s"
-msgstr ""
+msgstr "t-SNE koordinaate ei õnnestunud andmetesse lisada: %1$s"
 
 msgid "Cluster Information"
-msgstr ""
+msgstr "Teave klastrite kohta"
 
 msgid "Cluster"
-msgstr ""
+msgstr "Klaster"
 
 msgid "Size"
-msgstr ""
+msgstr "Suurus"
 
 msgid "Explained proportion within-cluster heterogeneity"
-msgstr ""
+msgstr "Klastrisisese heterogeensuse seletatud osakaal"
 
 msgid "Within sum of squares"
-msgstr ""
+msgstr "Klastrisisene ruutude summa"
 
 msgid "Silhouette score"
-msgstr ""
+msgstr "Silueti skoor"
 
 msgid "Center %s"
-msgstr ""
+msgstr "Kese %s"
 
 msgid "Noisepoints"
-msgstr ""
+msgstr "Mürapunktid"
 
 msgid "The Between Sum of Squares of the %1$s cluster model is %2$s"
-msgstr ""
+msgstr "Klastrimudeli (%1$s klastrit) klastritevaheline ruutude summa on %2$s"
 
 msgid "The Total Sum of Squares of the %1$s cluster model is %2$s"
-msgstr ""
+msgstr "Klastrimudeli (%1$s klastrit) ruutude kogusumma on %2$s"
 
 msgid "Value"
-msgstr ""
+msgstr "Väärtus"
 
 msgid "Maximum diameter"
-msgstr ""
+msgstr "Maksimaalne läbimõõt"
 
 msgid "Minimum separation"
-msgstr ""
+msgstr "Minimaalne eraldatus"
 
 msgid "Pearson's %s"
-msgstr ""
+msgstr "Pearsoni %s"
 
 msgid "Dunn index"
-msgstr ""
+msgstr "Dunni indeks"
 
 msgid "Entropy"
-msgstr ""
+msgstr "Entroopia"
 
 msgid "Calinski-Harabasz index"
-msgstr ""
+msgstr "Calinski-Harabaszi indeks"
 
 msgid "All metrics are based on the <i>euclidean</i> distance."
-msgstr ""
+msgstr "Kõik näitajad põhinevad <i>Eukleidilisel</i> kaugusel."
 
 msgid "Evaluation metrics cannot be computed when there is only 1 cluster."
-msgstr ""
+msgstr "Hindamisnäitajaid ei saa arvutada, kui klastreid on ainult 1."
 
 msgid "t-SNE Cluster Plot"
-msgstr ""
+msgstr "t-SNE klastrigraafik"
 
 msgid "Noisepoint"
-msgstr ""
+msgstr "Mürapunkt"
 
 msgid "t-SNE requires at least 5 unique rows in the predictor data."
-msgstr ""
+msgstr "t-SNE nõuab, et prediktorite andmetes oleks vähemalt 5 unikaalset rida."
 
 msgid "Elbow Method Plot"
-msgstr ""
+msgstr "Küünarnuki meetodi graafik"
 
 msgid "WSS"
-msgstr ""
+msgstr "WSS"
 
 msgid "Number of Clusters"
-msgstr ""
+msgstr "Klastrite arv"
 
 msgid "Lowest %s"
-msgstr ""
+msgstr "Väikseim %s"
 
 msgid "Cluster Means"
-msgstr ""
+msgstr "Klastrite keskmised"
 
 msgid "Cluster %s"
-msgstr ""
+msgstr "Klaster %s"
 
 msgid "Cluster Density Plots"
-msgstr ""
+msgstr "Klastrite tihedusgraafikud"
 
 msgid "Density"
-msgstr ""
+msgstr "Tihedus"
 
 msgid "Feature"
-msgstr ""
+msgstr "Sisendtunnus"
 
 msgid "All Features"
-msgstr ""
+msgstr "Kõik sisendtunnused"
 
 msgid "Cluster Mean Plots"
-msgstr ""
+msgstr "Klastrite keskmiste graafikud"
 
 msgid "Cluster Mean"
-msgstr ""
+msgstr "Klastri keskmine"
 
 msgid "Insufficient RAM available to compute the distance matrix. The analysis tried to allocate %s Gb"
 msgstr ""
+"Kaugusmaatriksi arvutamiseks ei ole piisavalt muutmälu (RAM). Analüüs püüdis "
+"eraldada %s Gb"
 
 msgid "An error occurred in the analysis: %1$s"
-msgstr ""
+msgstr "Analüüsis tekkis viga: %1$s"
 
 msgid "Cluster Matrix Plot"
-msgstr ""
+msgstr "Klastrite maatriksgraafik"
 
 msgid "The variable '%s' can't be both a feature and a test set indicator."
 msgstr ""
+"Tunnus '%s' ei saa olla korraga nii sisendtunnus kui ka testhulga indikaator."
 
 msgid "Your test set indicator should be binary, containing only 1 (included in test set) and 0 (excluded from test set)."
 msgstr ""
+"Testhulga indikaator peab olema binaarne ja sisaldama ainult väärtusi 1 "
+"(testhulka kaasatud) ja 0 (testhulgast välja jäetud)."
 
 msgid "There is only one observation in each level of the factor %1$s, please remove this factor as a feature."
 msgstr ""
+"Faktori %1$s igal tasemel on ainult üks vaatlus; palun eemaldage see faktor "
+"sisendtunnuste hulgast."
 
 msgid "There is only one observation in each level of the factors %1$s, please remove these factors as a feature."
 msgstr ""
+"Faktorite %1$s igal tasemel on ainult üks vaatlus; palun eemaldage need "
+"faktorid sisendtunnuste hulgast."
 
 msgid "test set"
-msgstr ""
+msgstr "testhulk"
 
 msgid "validation set"
-msgstr ""
+msgstr "valideerimishulk"
 
 msgid "new dataset"
-msgstr ""
+msgstr "uus andmestik"
 
 msgid "or use a different test set (e.g., automatically by setting a different seed or manually by specifying the test set indicator)"
 msgstr ""
+"või kasutage teist testhulka (nt automaatselt, määrates teise seemne, või "
+"käsitsi, määrates testhulga indikaatori)"
 
 msgid "or use a different validation set by setting a different seed"
-msgstr ""
+msgstr "või kasutage teist valideerimishulka, määrates teise seemne"
 
 msgid "Some factors in the %1$s have levels that do not appear in the training set. Please remove the rows with the following levels from the dataset%2$s.\n\n%3$s"
 msgstr ""
+"Mõnel faktoril (%1$s) on tasemeid, mida treeninghulgas ei esine. Palun "
+"eemaldage andmestikust järgmiste tasemetega read%2$s.\n"
+"\n"
+"%3$s"
 
 msgid "You have specified more nearest neighbors than there are observations in the training set. Please choose a number lower than %d."
 msgstr ""
+"Olete määranud rohkem lähimaid naabreid, kui treeninghulgas on vaatlusi. "
+"Palun valige arv, mis on väiksem kui %d."
 
 msgid "You have specified more folds than there are observations in the training and validation set. Please choose a number lower than %d."
 msgstr ""
+"Olete määranud rohkem osi, kui treening- ja valideerimishulgas on vaatlusi. "
+"Palun valige arv, mis on väiksem kui %d."
 
 msgid "K-Nearest Neighbors Regression"
-msgstr ""
+msgstr "K lähima naabri regressioon"
 
 msgid "Regularized Linear Regression"
-msgstr ""
+msgstr "Regulariseeritud lineaarne regressioon"
 
 msgid "Random Forest Regression"
-msgstr ""
+msgstr "Juhusliku metsa regressioon"
 
 msgid "Boosting Regression"
-msgstr ""
+msgstr "Võimendamisega regressioon"
 
 msgid "Neural Network Regression"
-msgstr ""
+msgstr "Närvivõrgu regressioon"
 
 msgid "Decision Tree Regression"
-msgstr ""
+msgstr "Otsustuspuu regressioon"
 
 msgid "Support Vector Machine Regression"
-msgstr ""
+msgstr "Tugivektormasina regressioon"
 
 msgid "Linear Regression"
-msgstr ""
+msgstr "Lineaarne regressioon"
 
 msgid "Penalty"
-msgstr ""
+msgstr "Karistus"
 
 msgid "Loss function"
-msgstr ""
+msgstr "Kaofunktsioon"
 
 msgid "Validation MSE"
-msgstr ""
+msgstr "Valideerimise MSE"
 
 msgid "Test MSE"
-msgstr ""
+msgstr "Testi MSE"
 
 msgid "OOB Error"
-msgstr ""
+msgstr "OOB viga"
 
 msgid "R%1$s"
-msgstr ""
+msgstr "R%1$s"
 
 msgid "Adjusted R%1$s"
-msgstr ""
+msgstr "Korrigeeritud R%1$s"
 
 msgid "Please provide a target variable and at least %d feature variable(s)."
-msgstr ""
+msgstr "Palun andke sihttunnus ja sisendtunnused (vähemalt %d)."
 
 msgid "The model is optimized with respect to the <i>validation set mean squared error</i>."
-msgstr ""
+msgstr "Mudel on optimeeritud <i>valideerimishulga keskmise ruutvea</i> järgi."
 
 msgid "When %s is set to 0 linear regression is performed."
-msgstr ""
+msgstr "Kui %s on 0, tehakse lineaarne regressioon."
 
 msgid "The model is optimized with respect to the <i>out-of-bag mean squared error</i>."
-msgstr ""
+msgstr "Mudel on optimeeritud <i>kotivälise keskmise ruutvea</i> järgi."
 
 msgid "Gaussian"
-msgstr ""
+msgstr "Normaaljaotus"
 
 msgid "Laplace"
-msgstr ""
+msgstr "Laplace'i jaotus"
 
 msgid "MSE(scaled)"
-msgstr ""
+msgstr "MSE (skaleeritud)"
 
 msgid "Values"
-msgstr ""
+msgstr "Väärtused"
 
 msgid "R%s cannot be computed due to lack of variance in the predictions.</i>"
-msgstr ""
+msgstr "R%s ei saa arvutada, sest prognoosidel puudub dispersioon.</i>"
 
 msgid "Predictive Performance Plot"
-msgstr ""
+msgstr "Prognoosi kvaliteedi graafik"
 
 msgid "Observed Test Values"
-msgstr ""
+msgstr "Testhulga vaadeldud väärtused"
 
 msgid "Predicted Test Values"
-msgstr ""
+msgstr "Testhulga prognoositud väärtused"
 
 msgid "Data Split"
-msgstr ""
+msgstr "Andmete jaotus"
 
 msgid "Train: %d"
-msgstr ""
+msgstr "Treening: %d"
 
 msgid "Test: %d"
-msgstr ""
+msgstr "Test: %d"
 
 msgid "Total: %d"
-msgstr ""
+msgstr "Kokku: %d"
 
 msgid "Validation: %d"
-msgstr ""
+msgstr "Valideerimine: %d"
 
 msgid "Train and validation: %d"
-msgstr ""
+msgstr "Treening ja valideerimine: %d"
 
 msgid "Additive Explanations for Predictions of New Cases"
-msgstr ""
+msgstr "Uute vaatluste prognooside aditiivsed selgitused"
 
 msgid "Additive Explanations for Predictions of Test Set Cases"
-msgstr ""
+msgstr "Testhulga vaatluste prognooside aditiivsed selgitused"
 
 msgid "Case"
-msgstr ""
+msgstr "Vaatlus"
 
 msgid "Predicted (Prob.)"
-msgstr ""
+msgstr "Prognoositud (tõen.)"
 
 msgid "Base"
-msgstr ""
+msgstr "Baas"
 
 msgid "An error occurred when computing the results for this table: %1$s"
-msgstr ""
+msgstr "Selle tabeli tulemuste arvutamisel tekkis viga: %1$s"
 
 msgid "Displayed values represent feature contributions to the predicted value without features (column 'Base') for the test set."
 msgstr ""
+"Kuvatud väärtused näitavad sisendtunnuste panust testhulga prognoositud "
+"väärtusesse, võrreldes ilma sisendtunnusteta prognoosiga (veerg 'Baas')."
 
 msgid "Displayed values represent feature contributions to the predicted class probability without features (column 'Base') for the test set."
 msgstr ""
+"Kuvatud väärtused näitavad sisendtunnuste panust testhulga prognoositud "
+"klassi tõenäosusse, võrreldes ilma sisendtunnusteta prognoosiga (veerg "
+"'Baas')."
 
 msgid "Feature Importance Metrics"
-msgstr ""
+msgstr "Sisendtunnuste olulisuse näitajad"
 
 msgid "Mean dropout loss"
-msgstr ""
+msgstr "Keskmine väljajätmise kadu"
 
 msgid "root mean squared error (RMSE)"
-msgstr ""
+msgstr "ruutkeskmine viga (RMSE)"
 
 msgid "1 - area under curve (AUC)"
-msgstr ""
+msgstr "1 - kõveraalune pindala (AUC)"
 
 msgid "cross entropy"
-msgstr ""
+msgstr "ristentroopia"
 
 msgid "Mean dropout loss (defined as %1$s) is based on %2$s permutations."
 msgstr ""
+"Keskmine väljajätmise kadu (määratletud kui %1$s) põhineb %2$s "
+"permutatsioonil."
 
 msgid "The target variable should have at least 2 classes."
-msgstr ""
+msgstr "Sihttunnusel peab olema vähemalt 2 klassi."
 
 msgid "Linear Discriminant Coefficients"
-msgstr ""
+msgstr "Lineaarsete diskriminantide kordajad"
 
 msgid "(Constant)"
-msgstr ""
+msgstr "(Konstant)"
 
 msgid "Prior and Posterior Class Probabilities"
-msgstr ""
+msgstr "Klasside eel- ja järeltõenäosused"
 
 msgid "Prior"
-msgstr ""
+msgstr "Eeljaotus"
 
 msgid "Posterior"
-msgstr ""
+msgstr "Järeljaotus"
 
 msgid "Class Means in Training Data"
-msgstr ""
+msgstr "Klasside keskmised treeningandmetes"
 
 msgid "Linear Discriminant Matrix"
-msgstr ""
+msgstr "Lineaarsete diskriminantide maatriks"
 
 msgid "Tests of Equality of Class Means"
-msgstr ""
+msgstr "Klasside keskmiste võrdsuse testid"
 
 msgid "The null hypothesis specifies equal class means."
-msgstr ""
+msgstr "Nullhüpotees väidab, et klasside keskmised on võrdsed."
 
 msgid "Tests of Equality of Covariance Matrices"
-msgstr ""
+msgstr "Kovariatsioonimaatriksite võrdsuse testid"
 
 msgid "df"
-msgstr ""
+msgstr "df"
 
 msgid "p"
-msgstr ""
+msgstr "p"
 
 msgid "The null hypothesis specifies equal covariance matrices."
-msgstr ""
+msgstr "Nullhüpotees väidab, et kovariatsioonimaatriksid on võrdsed."
 
 msgid "There are one or more levels in the target variable with less than two observations."
-msgstr ""
+msgstr "Sihttunnuses on üks või mitu taset, millel on vähem kui kaks vaatlust."
 
 msgid "Box's M"
-msgstr ""
+msgstr "Boxi M"
 
 msgid "Pooled Within-Class Matrices Correlations"
-msgstr ""
+msgstr "Koondatud klassisiseste maatriksite korrelatsioonid"
 
 msgid "Tests for Multivariate Normality"
-msgstr ""
+msgstr "Mitmemõõtmelise normaalsuse testid"
 
 msgid "Statistic"
-msgstr ""
+msgstr "Statistik"
 
 msgid "Skewness"
-msgstr ""
+msgstr "Asümmeetriakordaja"
 
 msgid "Kurtosis"
-msgstr ""
+msgstr "Järsakuskordaja"
 
 msgid "Both p-values of the skewness and kurtosis statistics should be > 0.05 to conclude multivariate normality."
 msgstr ""
+"Mitmemõõtmelise normaalsuse järeldamiseks peavad nii asümmeetriakordaja kui "
+"ka järsakuskordaja statistiku p-väärtused olema > 0,05."
 
 msgid "An error occurred when creating this table: %s"
-msgstr ""
+msgstr "Selle tabeli loomisel tekkis viga: %s"
 
 msgid "Regression Coefficients"
-msgstr ""
+msgstr "Regressioonikordajad"
 
 msgid "Coefficient (%s)"
-msgstr ""
+msgstr "Kordaja (%s)"
 
 msgid "Standard Error"
-msgstr ""
+msgstr "Standardviga"
 
 msgid "z"
-msgstr ""
+msgstr "z"
 
 msgid "%1$s%% Confidence interval"
-msgstr ""
+msgstr "%1$s%% usaldusvahemik"
 
 msgid "Lower"
-msgstr ""
+msgstr "Alumine"
 
 msgid "Upper"
-msgstr ""
+msgstr "Ülemine"
 
 msgid "The regression coefficients for numeric features are standardized."
-msgstr ""
+msgstr "Arvuliste sisendtunnuste regressioonikordajad on standarditud."
 
 msgid "The regression coefficients are unstandardized."
-msgstr ""
+msgstr "Regressioonikordajad on standardimata."
 
 msgid "<b>Regression equation:</b>\n%1$s"
 msgstr ""
+"<b>Regressioonivõrrand:</b>\n"
+"%1$s"
 
 msgid "Posterior Statistics"
-msgstr ""
+msgstr "Järeljaotuse statistikud"
 
 msgid "Feature: %1$s"
-msgstr ""
+msgstr "Sisendtunnus: %1$s"
 
 msgid "Mean"
-msgstr ""
+msgstr "Keskmine"
 
 msgid "Std. deviation"
-msgstr ""
+msgstr "Standardhälve"
 
 msgid "The table displays the mean and standard deviation of the feature given the target class."
-msgstr ""
+msgstr "Tabel kuvab sisendtunnuse keskmise ja standardhälbe sihtklassi korral."
 
 msgid "The table displays the conditional probabilities given the target class."
-msgstr ""
+msgstr "Tabel kuvab tinglikud tõenäosused sihtklassi korral."
 
 msgid "Analysis not possible: The algorithm did not converge within the maximum number of training repetitions (%1$s)."
 msgstr ""
+"Analüüs pole võimalik: algoritm ei koondunud maksimaalse treeningukorduste "
+"arvu (%1$s) jooksul."
 
 msgid "Optimizing network topology"
-msgstr ""
+msgstr "Võrgu topoloogia optimeerimine"
 
 msgid "K-Distance Plot"
-msgstr ""
+msgstr "K-kauguse graafik"
 
 msgid "Points Sorted by Distance"
-msgstr ""
+msgstr "Kauguse järgi sorditud punktid"
 
 msgid "%s-Nearest Neighbors \nDistance"
 msgstr ""
+"%s lähima naabri \n"
+"kaugus"
 
 msgid "Maximum curvature = %s"
-msgstr ""
+msgstr "Maksimaalne kõverus = %s"
 
 msgid "End of recursion reached without converging"
-msgstr ""
+msgstr "Rekursiooni lõpp saavutati ilma koondumiseta"
 
 msgid "x and y must be numeric and finite. Missing values not allowed."
 msgstr ""
+"x ja y peavad olema arvulised ja lõplikud. Puuduvad väärtused ei ole lubatud."
 
 msgid "x and y must be of equal length."
-msgstr ""
+msgstr "x ja y peavad olema võrdse pikkusega."
 
 msgid "Need more points to find cutoff."
-msgstr ""
+msgstr "Läve leidmiseks on vaja rohkem punkte."
 
 msgid "Need to specify fraction of maximum slope."
-msgstr ""
+msgstr "Määrata tuleb osa maksimaalsest tõusust."
 
 msgid "Fraction of maximum slope must be positive and be less than or equal to 1."
 msgstr ""
+"Osa maksimaalsest tõusust peab olema positiivne ja väiksem kui 1 või sellega "
+"võrdne."
 
 msgid "Method must be either 'first' or 'curvature'."
-msgstr ""
+msgstr "Meetod peab olema kas 'first' või 'curvature'."
 
 msgid "Cutoff point is beyond range. Returning NA."
-msgstr ""
+msgstr "Lävi jääb vahemikust välja. Tagastatakse NA."
 
 msgid "Dendrogram"
-msgstr ""
+msgstr "Dendrogramm"
 
 msgid "The %1$s-component %2$s model could not be fitted, try a different model or a different number of clusters."
 msgstr ""
+"Mudelit (%1$s komponenti, %2$s) ei õnnestunud sobitada; proovige teist "
+"mudelit või teistsugust klastrite arvu."
 
 msgid "Estimated Model Parameters"
-msgstr ""
+msgstr "Mudeli hinnatud parameetrid"
 
 msgid "Mixing Probabilities"
-msgstr ""
+msgstr "Segamistõenäosused"
 
 msgid "Mixing probability"
-msgstr ""
+msgstr "Segamistõenäosus"
 
 msgid "Component %1$s"
-msgstr ""
+msgstr "Komponent %1$s"
 
 msgid "Means"
-msgstr ""
+msgstr "Keskmised"
 
 msgid "Covariance Matrix for Component %1$s"
-msgstr ""
+msgstr "Komponendi %1$s kovariatsioonimaatriks"
 
 msgid "Scale of the Covariance"
-msgstr ""
+msgstr "Kovariatsiooni skaala"
 
 msgid "Scale"
-msgstr ""
+msgstr "Arvuline"
 
 msgid "Shape of the Covariance Matrix"
-msgstr ""
+msgstr "Kovariatsioonimaatriksi kuju"
 
 msgid "Eigenvalues of the Covariance Matrix for Component %1$s"
-msgstr ""
+msgstr "Komponendi %1$s kovariatsioonimaatriksi omaväärtused"
 
 msgid "Feature Importance"
-msgstr ""
+msgstr "Sisendtunnuste olulisus"
 
 msgid "Mean decrease in Gini Index"
-msgstr ""
+msgstr "Gini indeksi keskmine vähenemine"
 
 msgid "K-nearest neighbors"
-msgstr ""
+msgstr "K lähimat naabrit"
 
 msgid "Linear discriminant"
-msgstr ""
+msgstr "Lineaarne diskriminant"
 
 msgid "Linear"
-msgstr ""
+msgstr "Lineaarne"
 
 msgid "Boosting"
-msgstr ""
+msgstr "Võimendamine"
 
 msgid "Random forest"
-msgstr ""
+msgstr "Juhuslik mets"
 
 msgid "Regularized linear regression"
-msgstr ""
+msgstr "Regulariseeritud lineaarne regressioon"
 
 msgid "Neural network"
-msgstr ""
+msgstr "Närvivõrk"
 
 msgid "Decision tree"
-msgstr ""
+msgstr "Otsustuspuu"
 
 msgid "Support vector machine"
-msgstr ""
+msgstr "Tugivektormasin"
 
 msgid "Naive Bayes"
-msgstr ""
+msgstr "Naiivne Bayes"
 
 msgid "Logistic regression"
-msgstr ""
+msgstr "Logistiline regressioon"
 
 msgid "Multinomial regression"
-msgstr ""
+msgstr "Multinomiaalne regressioon"
 
 msgid "Error: The trained model is not created in JASP."
-msgstr ""
+msgstr "Viga: treenitud mudel ei ole loodud JASP-is."
 
 msgid "The trained model (type: %1$s) is currently not supported in JASP."
-msgstr ""
+msgstr "Treenitud mudelit (tüüp: %1$s) JASP praegu ei toeta."
 
 msgid "Error: The trained model is created using a different version of JASP."
-msgstr ""
+msgstr "Viga: treenitud mudel on loodud JASP-i teise versiooniga."
 
 msgid "Loaded Model"
-msgstr ""
+msgstr "Laaditud mudel"
 
 msgid "Classification"
-msgstr ""
+msgstr "Klassifitseerimine"
 
 msgid "Regression"
-msgstr ""
+msgstr "Regressioon"
 
 msgid "Loaded Model: %1$s"
-msgstr ""
+msgstr "Laaditud mudel: %1$s"
 
 msgid "The features in the new data are unscaled, consistent with the training set."
-msgstr ""
+msgstr "Uute andmete sisendtunnused on skaleerimata, nagu ka treeninghulgas."
 
 msgid "The features in the new data are scaled the same as those in the training set."
 msgstr ""
+"Uute andmete sisendtunnused on skaleeritud samamoodi nagu treeninghulgas."
 
 msgid "The trained model is not applied because the the following features are missing: <i>%1$s</i>."
 msgstr ""
+"Treenitud mudelit ei rakendatud, sest järgmised sisendtunnused puuduvad: <i>"
+"%1$s</i>."
 
 msgid "The following features are unused because they are not a feature variable in the trained model: <i>%1$s</i>."
 msgstr ""
+"Järgmisi tunnuseid ei kasutatud, sest need ei ole treenitud mudeli "
+"sisendtunnused: <i>%1$s</i>."
 
 msgid "Nearest Neighbors"
-msgstr ""
+msgstr "Lähimad naabrid"
 
 msgid "n(New)"
-msgstr ""
+msgstr "n(uued)"
 
 msgid "Binomial"
-msgstr ""
+msgstr "Binoomjaotus"
 
 msgid "Multinomial"
-msgstr ""
+msgstr "Multinomiaalne"
 
 msgid "Logit"
-msgstr ""
+msgstr "Logit"
 
 msgid "Predictions for New Data"
-msgstr ""
+msgstr "Uute andmete prognoosid"
 
 msgid "Relative Influence"
-msgstr ""
+msgstr "Suhteline mõju"
 
 msgid "<i>Warning.</i>"
-msgstr ""
+msgstr "<i>Hoiatus.</i>"
 
 msgid "An error occurred when computing the mean dropout loss: %1$s"
-msgstr ""
+msgstr "Keskmise väljajätmise kao arvutamisel tekkis viga: %1$s"
 
 msgid "Out-of-bag Improvement Plot"
-msgstr ""
+msgstr "Kotivälise paranemise graafik"
 
 msgid "Training set"
-msgstr ""
+msgstr "Treeninghulk"
 
 msgid "OOB Change in \n Multinomial Deviance"
 msgstr ""
+"Multinomiaalse hälbimuse \n"
+" OOB muutus"
 
 msgid "OOB Change in \n Binomial Deviance"
 msgstr ""
+"Binomiaalse hälbimuse \n"
+" OOB muutus"
 
 msgid "OOB Change in \n%s Deviance"
 msgstr ""
+"OOB muutus: \n"
+"%s hälbimus"
 
 msgid "Plotting not possible: The model is based on only a single tree."
-msgstr ""
+msgstr "Graafiku joonistamine pole võimalik: mudel põhineb ainult ühel puul."
 
 msgid "Number of Trees"
-msgstr ""
+msgstr "Puude arv"
 
 msgid "Deviance Plot"
-msgstr ""
+msgstr "Hälbimuse graafik"
 
 msgid "Multinomial Deviance"
-msgstr ""
+msgstr "Multinomiaalne hälbimus"
 
 msgid "Binomial Deviance"
-msgstr ""
+msgstr "Binomiaalne hälbimus"
 
 msgid "%s Deviance"
-msgstr ""
+msgstr "%s hälbimus"
 
 msgid "Relative Influence Plot"
-msgstr ""
+msgstr "Suhtelise mõju graafik"
 
 msgid "The minimum number of observations per node is too large. Ensure that `2 * Min. observations in node (%1$i) + 1` < `Training data used per tree (%2$s) * available training data (%3$i)` (in this case the minimum can be %4$i at most)."
 msgstr ""
+"Vähim vaatluste arv sõlme kohta on liiga suur. Veenduge, et `2 * Min "
+"vaatluste arv sõlmes (%1$i) + 1` < `Puu kohta kasutatavad treeningandmed "
+"(%2$s) * saadaolevad treeningandmed (%3$i)` (praegusel juhul võib miinimum "
+"olla kuni %4$i)."
 
 msgid "Relative Importance"
-msgstr ""
+msgstr "Suhteline olulisus"
 
 msgid "No splits were made in the tree."
-msgstr ""
+msgstr "Puus ei tehtud ühtegi jaotust."
 
 msgid "Splits in Tree"
-msgstr ""
+msgstr "Puu jaotused"
 
 msgid "Obs. in Split"
-msgstr ""
+msgstr "Vaatl. jaotuses"
 
 msgid "Split Point"
-msgstr ""
+msgstr "Jaotuspunkt"
 
 msgid "Improvement"
-msgstr ""
+msgstr "Paranemine"
 
 msgid "For each level of the tree, only the split with the highest improvement in deviance is shown."
 msgstr ""
+"Puu iga taseme kohta näidatakse ainult suurima hälbimuse paranemisega "
+"jaotust."
 
 msgid "Decision Tree Plot"
-msgstr ""
+msgstr "Otsustuspuu graafik"
 
 msgid "Plotting not possible: No splits were made in the tree."
-msgstr ""
+msgstr "Graafiku joonistamine pole võimalik: puus ei tehtud ühtegi jaotust."
 
 msgid "Plotting not possible: An error occurred while creating this plot: %s"
 msgstr ""
+"Graafiku joonistamine pole võimalik: selle graafiku loomisel tekkis viga: %s"
 
 msgid "Classification Accuracy Plot"
-msgstr ""
+msgstr "Klassifitseerimise õigsuse graafik"
 
 msgid "Mean Squared Error Plot"
-msgstr ""
+msgstr "Keskmise ruutvea graafik"
 
 msgid "Classification Accuracy"
-msgstr ""
+msgstr "Klassifitseerimise õigsus"
 
 msgid "Mean Squared Error"
-msgstr ""
+msgstr "Keskmine ruutviga"
 
 msgid "Validation set"
-msgstr ""
+msgstr "Valideerimishulk"
 
 msgid "Complexity Penalty"
-msgstr ""
+msgstr "Keerukuskaristus"
 
 msgid "Number of Nearest Neighbors"
-msgstr ""
+msgstr "Lähimate naabrite arv"
 
 msgid "Training and validation set"
-msgstr ""
+msgstr "Treening- ja valideerimishulk"
 
 msgid "Rectangular"
-msgstr ""
+msgstr "Ristkülikukujuline"
 
 msgid "Triangular"
-msgstr ""
+msgstr "Kolmnurkjaotus"
 
 msgid "Epanechnikov"
-msgstr ""
+msgstr "Epanechnikov"
 
 msgid "Biweight"
-msgstr ""
+msgstr "Kahekordne kaal"
 
 msgid "Triweight"
-msgstr ""
+msgstr "Kolmekordne kaal"
 
 msgid "Cosine"
-msgstr ""
+msgstr "Koosinus"
 
 msgid "Inverse"
-msgstr ""
+msgstr "Pöördväärtus"
 
 msgid "Rank"
-msgstr ""
+msgstr "Astak"
 
 msgid "Optimal"
-msgstr ""
+msgstr "Optimaalne"
 
 msgid "%1$s Weight Function"
-msgstr ""
+msgstr "%1$s kaalufunktsioon"
 
 msgid "Plotting not possible: The selected weighting scheme cannot be visualized separately from the data."
 msgstr ""
+"Graafiku joonistamine pole võimalik: valitud kaalumisskeemi ei saa andmetest "
+"eraldi kujutada."
 
 msgid "Proportion of Max. Distance"
-msgstr ""
+msgstr "Osa maksimaalsest kaugusest"
 
 msgid "Relative Weight"
-msgstr ""
+msgstr "Suhteline kaal"
 
 msgid "Network Weights"
-msgstr ""
+msgstr "Võrgu kaalud"
 
 msgid "Node"
-msgstr ""
+msgstr "Sõlm"
 
 msgid "Layer"
-msgstr ""
+msgstr "Kiht"
 
 msgid "Weight"
-msgstr ""
+msgstr "Kaal"
 
 msgid "linear"
-msgstr ""
+msgstr "lineaarne"
 
 msgid "binary step"
-msgstr ""
+msgstr "binaarne astmefunktsioon"
 
 msgid "logistic sigmoid"
-msgstr ""
+msgstr "logistiline sigmoid"
 
 msgid "sine"
-msgstr ""
+msgstr "siinus"
 
 msgid "cosine"
-msgstr ""
+msgstr "koosinus"
 
 msgid "inverse tangent"
-msgstr ""
+msgstr "arkustangens"
 
 msgid "hyperbolic tangent"
-msgstr ""
+msgstr "hüperboolne tangens"
 
 msgid "rectified linear unit (ReLU)"
-msgstr ""
+msgstr "alaldatud lineaarne üksus (ReLU)"
 
 msgid "softplus"
-msgstr ""
+msgstr "softplus"
 
 msgid "softsign"
-msgstr ""
+msgstr "softsign"
 
 msgid "exponential linear unit (ELU)"
-msgstr ""
+msgstr "eksponentsiaalne lineaarne üksus (ELU)"
 
 msgid "leaky rectified linear unit (Leaky ReLU)"
-msgstr ""
+msgstr "lekkiv alaldatud lineaarne üksus (Leaky ReLU)"
 
 msgid "sigmoid linear unit (SiLU)"
-msgstr ""
+msgstr "sigmoidne lineaarne üksus (SiLU)"
 
 msgid "mish"
-msgstr ""
+msgstr "mish"
 
 msgid "gaussian"
-msgstr ""
+msgstr "Gaussi"
 
 msgid "gaussian error linear unit (GeLU)"
-msgstr ""
+msgstr "Gaussi veaga lineaarne üksus (GeLU)"
 
 msgid "The weights are input for the %1$s activation function."
-msgstr ""
+msgstr "Kaalud on järgmise aktivatsioonifunktsiooni sisend: %1$s."
 
 msgid "Network Structure Plot"
-msgstr ""
+msgstr "Võrgu struktuuri graafik"
 
 msgid "Intercept"
-msgstr ""
+msgstr "Vabaliige"
 
 msgid "Input layer"
-msgstr ""
+msgstr "Sisendkiht"
 
 msgid "Output layer"
-msgstr ""
+msgstr "Väljundkiht"
 
 msgid "Hidden layer %1$s"
-msgstr ""
+msgstr "Peidetud kiht %1$s"
 
 msgid "Binary"
-msgstr ""
+msgstr "Binaarne"
 
 msgid "Logistic Sigmoid"
-msgstr ""
+msgstr "Logistiline sigmoid"
 
 msgid "Sine"
-msgstr ""
+msgstr "Siinus"
 
 msgid "Inverse Tangent"
-msgstr ""
+msgstr "Arkustangens"
 
 msgid "Hyperbolic Tangent"
-msgstr ""
+msgstr "Hüperboolne tangens"
 
 msgid "ReLU"
-msgstr ""
+msgstr "ReLU"
 
 msgid "Softplus"
-msgstr ""
+msgstr "Softplus"
 
 msgid "Softsign"
-msgstr ""
+msgstr "Softsign"
 
 msgid "ELU"
-msgstr ""
+msgstr "ELU"
 
 msgid "Leaky ReLU"
-msgstr ""
+msgstr "Leaky ReLU"
 
 msgid "SiLU"
-msgstr ""
+msgstr "SiLU"
 
 msgid "Mish"
-msgstr ""
+msgstr "Mish"
 
 msgid "GeLU"
-msgstr ""
+msgstr "GeLU"
 
 msgid "%1$s Activation Function"
-msgstr ""
+msgstr "%1$s aktivatsioonifunktsioon"
 
 msgid "Input"
-msgstr ""
+msgstr "Sisend"
 
 msgid "Output"
-msgstr ""
+msgstr "Väljund"
 
 msgid "Generation"
-msgstr ""
+msgstr "Põlvkond"
 
 msgid "Mean decrease in accuracy"
-msgstr ""
+msgstr "Õigsuse keskmine vähenemine"
 
 msgid "Total increase in node purity"
-msgstr ""
+msgstr "Sõlmede puhtuse kogukasv"
 
 msgid "Out-of-bag Classification Accuracy Plot"
-msgstr ""
+msgstr "Kotivälise klassifitseerimise õigsuse graafik"
 
 msgid "Out-of-bag Mean Squared Error Plot"
-msgstr ""
+msgstr "Kotivälise keskmise ruutvea graafik"
 
 msgid "Out-of-bag %sClassification Accuracy"
-msgstr ""
+msgstr "Kotiväline %sklassifitseerimise õigsus"
 
 msgid "Out-of-bag %sMean Squared Error"
-msgstr ""
+msgstr "Kotiväline %skeskmine ruutviga"
 
 msgid "Mean Decrease in Accuracy"
-msgstr ""
+msgstr "Õigsuse keskmine vähenemine"
 
 msgid "Total Increase in Node Purity"
-msgstr ""
+msgstr "Sõlmede puhtuse kogukasv"
 
 msgid "L2 (Ridge)"
-msgstr ""
+msgstr "L2 (Ridge)"
 
 msgid "L1 (Lasso)"
-msgstr ""
+msgstr "L1 (Lasso)"
 
 msgid "Elastic Net"
-msgstr ""
+msgstr "Elastic net"
 
 msgid "Variable Trace Plot"
-msgstr ""
+msgstr "Tunnuste jäljegraafik"
 
 msgid "Coefficients"
-msgstr ""
+msgstr "Kordajad"
 
 msgid "Lambda Evaluation Plot"
-msgstr ""
+msgstr "Lambda hindamise graafik"
 
 msgid "Cross-Validated %sMean Squared Error"
-msgstr ""
+msgstr "Ristvalideeritud %skeskmine ruutviga"
 
 msgid "Min. CV MSE"
-msgstr ""
+msgstr "Min CV MSE"
 
 msgid "%s 1 SE"
-msgstr ""
+msgstr "%s 1 SE"
 
 msgid "Row"
-msgstr ""
+msgstr "Rida"
 
 msgid "Cost of Constraints Violation"
-msgstr ""
+msgstr "Piirangute rikkumise kulu"
