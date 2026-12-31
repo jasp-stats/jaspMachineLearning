@@ -154,7 +154,7 @@ Form
 				label:				qsTr("Estimation method")
 				values:
 					[
-					{ label: "Moment",	value: "moment"},
+					{ label: qsTr("Moment"),	value: "moment"},
 					{ label: "MLE",		value: "mle"},
 					{ label: "MVE",		value: "covMve"},
 					{ label: "t",		value: "t"},

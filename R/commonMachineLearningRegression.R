@@ -563,7 +563,7 @@
   table[["mape"]] <- mape
   table[["r_squared"]] <- r_squared
   if (is.na(r_squared)) {
-    table$addFootnote(gettextf("R%s cannot be computed due to lack of variance in the predictions.</i>", "\u00B2"))
+    table$addFootnote(gettextf("R%s cannot be computed due to lack of variance in the predictions.", "\u00B2"))
   }
 }
 
@@ -616,7 +616,7 @@
       ggplot2::scale_y_continuous(name = NULL, limits = c(0, nTrain + nTest + ((nTrain + nTest) / 5))) + # adjust limits to include "Total" text
       ggplot2::coord_flip() +
       ggplot2::labs(x = NULL) +
-      ggplot2::scale_fill_manual(name = NULL, values = c("tomato2", "steelblue2")) +
+      ggplot2::scale_fill_manual(name = NULL, values = c("tomato2", "steelblue2"), labels = c("Test" = gettext("Test Set"), "Train" = gettext("Training Set"))) +
       ggplot2::annotate("text", y = c(0, nTrain, nTrain + nTest), x = 1, label = c(gettextf("Train: %d", nTrain), gettextf("Test: %d", nTest), gettextf("Total: %d", nTrain + nTest)), size = 4, vjust = 0.5, hjust = -0.1) +
       jaspGraphs::geom_rangeframe(sides = "") +
       jaspGraphs::themeJaspRaw() +
@@ -633,7 +633,7 @@
         ggplot2::scale_y_continuous(name = NULL, limits = c(0, nTrain + nValid + nTest + ((nTrain + nValid + nTest) / 5))) + # adjust limits to include "Total" text
         ggplot2::coord_flip() +
         ggplot2::labs(x = NULL) +
-        ggplot2::scale_fill_manual(name = NULL, values = c("tomato2", "darkgoldenrod2", "steelblue2")) +
+        ggplot2::scale_fill_manual(name = NULL, values = c("tomato2", "darkgoldenrod2", "steelblue2"), labels = c("Test" = gettext("Test Set"), "Validation" = gettext("Validation Set"), "Train" = gettext("Training Set"))) +
         ggplot2::annotate("text",
           y = c(0, nTrain, nTrain + nValid, nTrain + nValid + nTest), x = 1,
           label = c(gettextf("Train: %d", nTrain), gettextf("Validation: %d", nValid), gettextf("Test: %d", nTest), gettextf("Total: %d", nTrain + nValid + nTest)),
@@ -655,7 +655,7 @@
         ggplot2::scale_y_continuous(name = NULL, limits = c(0, nTrainAndValid + nTest + ((nTrainAndValid + nTest) / 5))) + # adjust limits to include "Total" text
         ggplot2::coord_flip() +
         ggplot2::xlab(NULL) +
-        ggplot2::scale_fill_manual(name = NULL, values = c("tomato2", "seagreen2")) +
+        ggplot2::scale_fill_manual(name = NULL, values = c("tomato2", "seagreen2"), labels = c("Test" = gettext("Test Set"), "Train and validation" = gettext("Training and Validation Set"))) +
         ggplot2::annotate("text",
           y = c(0, nTrainAndValid, nTrainAndValid + nTest), x = 1,
           label = c(gettextf("Train and validation: %d", nTrainAndValid), gettextf("Test: %d", nTest), gettextf("Total: %d", nTrainAndValid + nTest)),

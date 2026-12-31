@@ -73,9 +73,9 @@ Form
 				label:							qsTr("Center type")
 				values:
 					[
-					{ label: "Means", 			value: "means"},
-					{ label: "Medians", 		value: "medians"},
-					{ label: "Medoids", 		value: "medoids"}
+					{ label: qsTr("Means"), 			value: "means"},
+					{ label: qsTr("Medians"), 		value: "medians"},
+					{ label: qsTr("Medoids"), 		value: "medoids"}
 				]
 			}
 

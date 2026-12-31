@@ -323,7 +323,7 @@ mlRegressionBoostingInternal <- function(jaspResults, dataset, options, ...) {
     geom(show.legend = result[["method"]] != "OOB") +
     ggplot2::scale_x_continuous(name = gettext("Number of Trees"), labels = xLabels, breaks = xBreaks, limits = c(0, max(xBreaks))) +
     ggplot2::scale_y_continuous(name = ylab, labels = yLabels, breaks = yBreaks, limits = range(yBreaks)) +
-    ggplot2::scale_color_manual(name = NULL, values = c("Out-of-bag" = "gray20", "Cross-validated" = "#99c454")) +
+    ggplot2::scale_color_manual(name = NULL, values = c("Out-of-bag" = "gray20", "Cross-validated" = "#99c454"), labels = c("Out-of-bag" = gettext("Training set"), "Cross-validated" = gettext("Cross-validated"))) +
     jaspGraphs::geom_rangeframe() +
     jaspGraphs::themeJaspRaw(legend.position = "top")
   plot$plotObject <- p

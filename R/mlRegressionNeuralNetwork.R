@@ -104,7 +104,7 @@ mlRegressionNeuralNetworkInternal <- function(jaspResults, dataset, options, ...
   } else if (options[["actfct"]] == "mish") {
     .ac <- function(x) x * tanh(log(1 + exp(1)^x))
   } else if (options[["actfct"]] == "gaussian") {
-    .ac <- function(x) exp(1) * (-x^2)
+    .ac <- function(x) exp(-x^2)
   } else if (options[["actfct"]] == "gelu") {
     .ac <- function(x) 0.5 * x * (1 + tanh(sqrt(2 / pi) * (x + 0.044715 * x^3)))
   }
@@ -721,7 +721,7 @@ mlRegressionNeuralNetworkInternal <- function(jaspResults, dataset, options, ...
     ggplot2::scale_x_continuous(name = gettext("Generation"), breaks = xBreaks, limits = c(0, max(xBreaks))) +
     ggplot2::scale_y_continuous(name = ylabel, breaks = yBreaks, limits = range(yBreaks)) +
     ggplot2::labs(linetype = "") +
-    ggplot2::scale_linetype_manual(values = c(2, 1)) +
+    ggplot2::scale_linetype_manual(values = c(2, 1), labels = c("Training set" = gettext("Training set"), "Validation set" = gettext("Validation set"))) +
     ggplot2::scale_fill_manual(values = c("lightgray", "darkgray"), guide = "none") +
     ggplot2::guides(color = ggplot2::guide_legend(override.aes = list(fill = NA))) +
     jaspGraphs::geom_rangeframe() +
