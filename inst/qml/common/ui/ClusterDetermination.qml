@@ -66,7 +66,7 @@ RadioButtonGroup
 				[
 				{ label: "AIC", 		value: "aic"},
 				{ label: "BIC", 		value: "bic"},
-				{ label: "Silhouette",	value: "silhouette"}
+				{ label: qsTr("Silhouette"),	value: "silhouette"}
 			]
 		}
 	}

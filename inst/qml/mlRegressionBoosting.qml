@@ -71,7 +71,7 @@ Form
 				label:				qsTr("Loss function")
 				values:
 					[
-					{ label: "Gaussian",value: "gaussian"},
+					{ label: qsTr("Gaussian"),value: "gaussian"},
 					{ label: "Laplace", value: "laplace"},
 					{ label: "t", 		value: "tdist"}
 				]
