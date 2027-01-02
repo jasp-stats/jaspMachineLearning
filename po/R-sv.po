@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspMachineLearning 0.96.5.2\n"
 "POT-Creation-Date: 2027-01-02 03:20\n"
-"PO-Revision-Date: 2027-01-02 11:27+0000\n"
+"PO-Revision-Date: 2027-01-02 11:33+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
@@ -51,7 +51,7 @@ msgid "Nearest neighbors"
 msgstr ""
 
 msgid "Weights"
-msgstr ""
+msgstr "Vikter"
 
 msgid "Distance"
 msgstr ""
@@ -60,7 +60,7 @@ msgid "Linear Discriminants"
 msgstr ""
 
 msgid "Method"
-msgstr ""
+msgstr "Metod"
 
 msgid "Trees"
 msgstr ""
@@ -141,7 +141,7 @@ msgid "Euclidean"
 msgstr ""
 
 msgid "Moment"
-msgstr ""
+msgstr "Moment"
 
 msgid "MLE"
 msgstr ""
@@ -306,16 +306,16 @@ msgid "Clusters"
 msgstr ""
 
 msgid "N"
-msgstr ""
+msgstr "N"
 
 msgid "R%s"
 msgstr "R%s"
 
 msgid "AIC"
-msgstr ""
+msgstr "AIC"
 
 msgid "BIC"
-msgstr ""
+msgstr "BIC"
 
 msgid "Silhouette"
 msgstr ""
@@ -642,7 +642,7 @@ msgid "Additive Explanations for Predictions of Test Set Cases"
 msgstr ""
 
 msgid "Case"
-msgstr ""
+msgstr "Observation"
 
 msgid "Predicted (Prob.)"
 msgstr ""
@@ -711,10 +711,10 @@ msgid "Tests of Equality of Covariance Matrices"
 msgstr ""
 
 msgid "df"
-msgstr ""
+msgstr "fg"
 
 msgid "p"
-msgstr ""
+msgstr "p"
 
 msgid "The null hypothesis specifies equal covariance matrices."
 msgstr ""
@@ -732,7 +732,7 @@ msgid "Tests for Multivariate Normality"
 msgstr ""
 
 msgid "Statistic"
-msgstr ""
+msgstr "Teststatistika"
 
 msgid "Skewness"
 msgstr ""
@@ -786,7 +786,7 @@ msgid "Mean"
 msgstr "Medelvärde"
 
 msgid "Std. deviation"
-msgstr ""
+msgstr "Standardavvikelse"
 
 msgid "The table displays the mean and standard deviation of the feature given the target class."
 msgstr ""
@@ -969,7 +969,7 @@ msgid "Relative Influence"
 msgstr ""
 
 msgid "<i>Warning.</i>"
-msgstr ""
+msgstr "<i>Varning.</i>"
 
 msgid "An error occurred when computing the mean dropout loss: %1$s"
 msgstr ""
