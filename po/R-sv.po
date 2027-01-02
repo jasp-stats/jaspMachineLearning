@@ -1,0 +1,1385 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: jaspMachineLearning 0.96.5.2\n"
+"POT-Creation-Date: 2027-01-02 03:20\n"
+"PO-Revision-Date: 2027-01-02 11:34+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
+"jaspmachinelearning-r/sv/>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
+
+msgid "An error occurred in the analysis: %s"
+msgstr "Ett fel uppstod i analysen: %s"
+
+msgid "K-Nearest Neighbors Classification"
+msgstr "Klassificering med k närmaste grannar"
+
+msgid "Linear Discriminant Classification"
+msgstr "Klassificering med linjär diskriminantanalys"
+
+msgid "Random Forest Classification"
+msgstr "Klassificering med slumpmässig skog"
+
+msgid "Boosting Classification"
+msgstr "Klassificering med boosting"
+
+msgid "Neural Network Classification"
+msgstr "Klassificering med neuralt nätverk"
+
+msgid "Decision Tree Classification"
+msgstr "Klassificering med beslutsträd"
+
+msgid "Support Vector Machine Classification"
+msgstr "Klassificering med stödvektormaskin"
+
+msgid "Naive Bayes Classification"
+msgstr "Klassificering med naiv Bayes"
+
+msgid "Logistic / Multinomial Regression Classification"
+msgstr "Klassificering med logistisk/multinomial regression"
+
+msgid "Model Summary: %1$s"
+msgstr "Modellsammanfattning: %1$s"
+
+msgid "Nearest neighbors"
+msgstr "Närmaste grannar"
+
+msgid "Weights"
+msgstr "Vikter"
+
+msgid "Distance"
+msgstr "Avstånd"
+
+msgid "Linear Discriminants"
+msgstr "Linjära diskriminantfunktioner"
+
+msgid "Method"
+msgstr "Metod"
+
+msgid "Trees"
+msgstr "Träd"
+
+msgid "Features per split"
+msgstr "Variabler per delning"
+
+msgid "Shrinkage"
+msgstr "Krympning"
+
+msgid "Hidden Layers"
+msgstr "Dolda lager"
+
+msgid "Nodes"
+msgstr "Noder"
+
+msgid "Complexity penalty"
+msgstr "Komplexitetsstraff"
+
+msgid "Splits"
+msgstr "Delningar"
+
+msgid "Violation cost"
+msgstr "Överträdelsekostnad"
+
+msgid "Support Vectors"
+msgstr "Stödvektorer"
+
+msgid "Smoothing"
+msgstr "Utjämning"
+
+msgid "Family"
+msgstr "Fördelningsfamilj"
+
+msgid "Link"
+msgstr "Länkfunktion"
+
+msgid "n(Train)"
+msgstr "n(träning)"
+
+msgid "n(Validation)"
+msgstr "n(validering)"
+
+msgid "n(Test)"
+msgstr "n(test)"
+
+msgid "Validation Accuracy"
+msgstr "Träffsäkerhet i valideringsmängden"
+
+msgid "Test Accuracy"
+msgstr "Träffsäkerhet i testmängden"
+
+msgid "OOB Accuracy"
+msgstr "OOB-träffsäkerhet"
+
+msgid "Please provide a target variable and at least %i feature variable(s)."
+msgstr "Ange en målvariabel. Antalet indatavariabler måste vara minst %i."
+
+msgid "The trained model is saved as <i>%1$s</i>."
+msgstr "Den tränade modellen sparas som <i>%1$s</i>."
+
+msgid "The trained model is <b>not</b> saved because the some of the variable names in the model contain spaces (i.e., ' ') or underscores (i.e., '_'). Please remove all such characters from the variable names and try saving the model again."
+msgstr ""
+"Den tränade modellen sparas <b>inte</b> eftersom några variabelnamn i "
+"modellen innehåller blanksteg (” ”) eller understreck (”_”). Ta bort alla "
+"sådana tecken från variabelnamnen och försök spara modellen igen."
+
+msgid "The trained model is not saved until a file name is specified under 'Save as'."
+msgstr ""
+"Den tränade modellen sparas först när ett filnamn anges under ”Spara som”."
+
+msgid "The model is optimized with respect to the <i>validation set accuracy</i>."
+msgstr ""
+"Modellen optimeras med avseende på <i>träffsäkerhet i valideringsmängden</i>."
+
+msgid "The optimum number of nearest neighbors is the maximum number. You might want to adjust the range of optimization."
+msgstr ""
+"Det optimala antalet närmaste grannar är det högsta tillåtna antalet. "
+"Överväg att ändra optimeringsintervallet."
+
+msgid "Manhattan"
+msgstr "Manhattan"
+
+msgid "Euclidean"
+msgstr "Euklidiskt"
+
+msgid "Moment"
+msgstr "Moment"
+
+msgid "MLE"
+msgstr "MLE"
+
+msgid "MVE"
+msgstr "MVE"
+
+msgid "t"
+msgstr "t"
+
+msgid "The model is optimized with respect to the <i>out-of-bag accuracy</i>."
+msgstr "Modellen optimeras med avseende på <i>OOB-träffsäkerhet</i>."
+
+msgid "The model is optimized with respect to the <i>sum of squares</i>."
+msgstr "Modellen optimeras med avseende på <i>kvadratsumman</i>."
+
+msgid "Model Summary: Logistic Regression Classification"
+msgstr "Modellsammanfattning: klassificering med logistisk regression"
+
+msgid "Model Summary: Multinomial Regression Classification"
+msgstr "Modellsammanfattning: klassificering med multinomial regression"
+
+msgid "Confusion Matrix"
+msgstr "Förväxlingsmatris"
+
+msgid "Observed"
+msgstr "Observerat"
+
+msgid "Predicted"
+msgstr "Predicerat"
+
+msgid "Decision Boundary Matrix"
+msgstr "Matris över beslutsgränser"
+
+msgid "Cannot create plot: You need at least two (numeric) features to create the decision boundary matrix. You have currently included only one feature."
+msgstr ""
+"Diagrammet kan inte skapas: Beslutsgränsmatrisen kräver minst två numeriska "
+"indatavariabler. Du har endast tagit med en indatavariabel."
+
+msgid "Cannot create matrix: not enough numeric variables remain after removing factor variables. You need at least 2 numeric variables."
+msgstr ""
+"Matrisen kan inte skapas: Efter att faktorvariablerna tagits bort återstår "
+"för få numeriska variabler. Minst 2 numeriska variabler krävs."
+
+msgid "ROC Curves Plot"
+msgstr "ROC-kurvor"
+
+msgid "False Positive Rate"
+msgstr "Falskpositiv andel"
+
+msgid "True Positive Rate"
+msgstr "Sant positiv andel"
+
+msgid "Perfect separation"
+msgstr "Perfekt separation"
+
+msgid "Andrews Curves Plot"
+msgstr "Andrews-kurvor"
+
+msgid "Andrews curves require a minimum of 2 feature variables."
+msgstr "Andrews-kurvor kräver minst 2 indatavariabler."
+
+msgid "Box's M-test for Homogeneity of Covariance Matrices"
+msgstr "Box M-test för homogena kovariansmatriser"
+
+msgid "Model Performance Metrics"
+msgstr "Mått på modellprestanda"
+
+msgid "Support"
+msgstr "Antal observationer"
+
+msgid "Accuracy"
+msgstr "Träffsäkerhet"
+
+msgid "Precision (Positive Predictive Value)"
+msgstr "Precision (positivt prediktivt värde)"
+
+msgid "Recall (True Positive Rate)"
+msgstr "Sensitivitet (sant positiv andel)"
+
+msgid "False Discovery Rate"
+msgstr "Andel falskt positiva bland positiva prediktioner"
+
+msgid "F1 Score"
+msgstr "F1-värde"
+
+msgid "Matthews Correlation Coefficient"
+msgstr "Matthews korrelationskoefficient"
+
+msgid "Area Under Curve (AUC)"
+msgstr "Area under kurvan (AUC)"
+
+msgid "Negative Predictive Value"
+msgstr "Negativt prediktivt värde"
+
+msgid "True Negative Rate"
+msgstr "Sant negativ andel"
+
+msgid "False Negative Rate"
+msgstr "Falsknegativ andel"
+
+msgid "False Omission Rate"
+msgstr "Andel falskt negativa bland negativa prediktioner"
+
+msgid "Threat Score"
+msgstr "Jaccardindex (CSI)"
+
+msgid "Statistical Parity"
+msgstr "Andel positiva prediktioner"
+
+msgid "All metrics are calculated for every class against all other classes."
+msgstr ""
+"Alla mått beräknas för varje klass jämförd med samtliga övriga klasser "
+"tillsammans."
+
+msgid "Average / Total"
+msgstr "Genomsnitt/totalt"
+
+msgid "Class Proportions"
+msgstr "Klassandelar"
+
+msgid "Data Set"
+msgstr "Datamängd"
+
+msgid "Training Set"
+msgstr "Träningsmängd"
+
+msgid "Validation Set"
+msgstr "Valideringsmängd"
+
+msgid "Training and Validation Set"
+msgstr "Tränings- och valideringsmängd"
+
+msgid "Test Set"
+msgstr "Testmängd"
+
+msgid "You have specified more clusters than distinct data points. Please choose a number lower than %s."
+msgstr ""
+"Du har angett fler kluster än det finns unika datapunkter. Välj ett antal "
+"som är mindre än %s."
+
+msgid "R package error: The hclust clustering algorithm from the stats R package cannot handle data that has 65536 or more rows. We are working on a solution for this problem. Please try another algorithm in the meantime."
+msgstr ""
+"Fel i R-paket: Klustringsalgoritmen hclust i R-paketet stats kan inte "
+"hantera data med 65536 eller fler rader. Vi arbetar på en lösning. Prova en "
+"annan algoritm under tiden."
+
+msgid "K-Means Clustering"
+msgstr "Klustring med k-means"
+
+msgid "K-Medians Clustering"
+msgstr "Klustring med k-medianer"
+
+msgid "K-Medoids Clustering"
+msgstr "Klustring med k-medoider"
+
+msgid "Fuzzy C-Means Clustering"
+msgstr "Klustring med fuzzy c-means"
+
+msgid "Hierarchical Clustering"
+msgstr "Hierarkisk klustring"
+
+msgid "Density-Based Clustering"
+msgstr "Täthetsbaserad klustring"
+
+msgid "Random Forest Clustering"
+msgstr "Klustring med slumpmässig skog"
+
+msgid "Model-Based Clustering"
+msgstr "Modellbaserad klustring"
+
+msgid "Clusters"
+msgstr "Kluster"
+
+msgid "N"
+msgstr "N"
+
+msgid "R%s"
+msgstr "R%s"
+
+msgid "AIC"
+msgstr "AIC"
+
+msgid "BIC"
+msgstr "BIC"
+
+msgid "Silhouette"
+msgstr "Silhuett"
+
+msgid "Please provide at least 2 features."
+msgstr "Ange minst 2 indatavariabler."
+
+msgid "silhouette"
+msgstr "silhuett"
+
+msgid "The model is optimized with respect to the <i>%s</i> value."
+msgstr "Modellen optimeras med avseende på värdet för <i>%s</i>."
+
+msgid "The optimum number of clusters is the maximum number of clusters. You might want to adjust the range of optimization."
+msgstr ""
+"Det optimala antalet kluster är det högsta tillåtna antalet. Överväg att "
+"ändra optimeringsintervallet."
+
+msgid "The model contains 0 clusters and only Noisepoints, we advise to change 'Epsilon neighborhood size' and 'Min. core points' parameters under 'Training parameters'."
+msgstr ""
+"Modellen har 0 kluster och endast bruspunkter. Ändra ”Epsilon-grannskapets "
+"radie” och ”Minsta antal punkter i grannskapet” under ”Träningsparametrar”."
+
+msgid "The model contains 1 cluster and no Noisepoints. You may want to change 'Epsilon neighborhood size' and 'Min. core points' parameters under 'Training parameters'."
+msgstr ""
+"Modellen har 1 kluster och inga bruspunkter. Överväg att ändra ”Epsilon-"
+"grannskapets radie” och ”Minsta antal punkter i grannskapet” under ”"
+"Träningsparametrar”."
+
+msgid "spherical with equal volume"
+msgstr "sfärisk med lika volym"
+
+msgid "spherical with unequal volume"
+msgstr "sfärisk med olika volym"
+
+msgid "diagonal with equal volume and shape"
+msgstr "diagonal med lika volym och form"
+
+msgid "diagonal with varying volume and equal shape"
+msgstr "diagonal med varierande volym och lika form"
+
+msgid "diagonal with equal volume and varying shape"
+msgstr "diagonal med lika volym och varierande form"
+
+msgid "diagonal with varying volume and shape"
+msgstr "diagonal med varierande volym och form"
+
+msgid "ellipsoidal with equal volume, shape, and orientation"
+msgstr "ellipsoidformad med lika volym, form och orientering"
+
+msgid "ellipsoidal with equal shape and orientation"
+msgstr "ellipsoidformad med lika form och orientering"
+
+msgid "ellipsoidal with equal volume and orientation"
+msgstr "ellipsoidformad med lika volym och orientering"
+
+msgid "ellipsoidal with equal orientation"
+msgstr "ellipsoidformad med lika orientering"
+
+msgid "ellipsoidal with equal volume and equal shape"
+msgstr "ellipsoidformad med lika volym och form"
+
+msgid "ellipsoidal with equal shape"
+msgstr "ellipsoidformad med lika form"
+
+msgid "ellipsoidal with equal volume"
+msgstr "ellipsoidformad med lika volym"
+
+msgid "ellipsoidal with varying volume, shape, and orientation"
+msgstr "ellipsoidformad med varierande volym, form och orientering"
+
+msgid "The model is %1$s."
+msgstr "Modellen är %1$s."
+
+msgid "The features in the model are <b>unstandardized</b>."
+msgstr "Modellens indatavariabler är <b>ostandardiserade</b>."
+
+msgid "The t-SNE coordinates could not be added to the data: %1$s"
+msgstr "t-SNE-koordinaterna kunde inte läggas till i datamängden: %1$s"
+
+msgid "Cluster Information"
+msgstr "Klusterinformation"
+
+msgid "Cluster"
+msgstr "Kluster"
+
+msgid "Size"
+msgstr "Storlek"
+
+msgid "Explained proportion within-cluster heterogeneity"
+msgstr "Andel av heterogeniteten inom kluster"
+
+msgid "Within sum of squares"
+msgstr "Kvadratsumma inom kluster"
+
+msgid "Silhouette score"
+msgstr "Silhuettvärde"
+
+msgid "Center %s"
+msgstr "Centrum för %s"
+
+msgid "Noisepoints"
+msgstr "Bruspunkter"
+
+msgid "The Between Sum of Squares of the %1$s cluster model is %2$s"
+msgstr "Kvadratsumman mellan kluster för modellen med %1$s kluster är %2$s"
+
+msgid "The Total Sum of Squares of the %1$s cluster model is %2$s"
+msgstr "Den totala kvadratsumman för modellen med %1$s kluster är %2$s"
+
+msgid "Value"
+msgstr "Värde"
+
+msgid "Maximum diameter"
+msgstr "Största diameter"
+
+msgid "Minimum separation"
+msgstr "Minsta separation"
+
+msgid "Pearson's %s"
+msgstr "Pearsons %s"
+
+msgid "Dunn index"
+msgstr "Dunn-index"
+
+msgid "Entropy"
+msgstr "Entropi"
+
+msgid "Calinski-Harabasz index"
+msgstr "Calinski–Harabasz-index"
+
+msgid "All metrics are based on the <i>euclidean</i> distance."
+msgstr "Alla mått baseras på <i>euklidiskt</i> avstånd."
+
+msgid "Evaluation metrics cannot be computed when there is only 1 cluster."
+msgstr "Utvärderingsmått kan inte beräknas när det bara finns 1 kluster."
+
+msgid "t-SNE Cluster Plot"
+msgstr "t-SNE-klusterdiagram"
+
+msgid "Noisepoint"
+msgstr "Bruspunkt"
+
+msgid "t-SNE requires at least 5 unique rows in the predictor data."
+msgstr "t-SNE kräver minst 5 unika rader i indatavariablerna."
+
+msgid "Elbow Method Plot"
+msgstr "Armbågsdiagram"
+
+msgid "WSS"
+msgstr "WSS"
+
+msgid "Number of Clusters"
+msgstr "Antal kluster"
+
+msgid "Lowest %s"
+msgstr "Lägsta %s"
+
+msgid "Cluster Means"
+msgstr "Klustermedelvärden"
+
+msgid "Cluster %s"
+msgstr "Kluster %s"
+
+msgid "Cluster Density Plots"
+msgstr "Diagram över klustertätheter"
+
+msgid "Density"
+msgstr "Täthet"
+
+msgid "Feature"
+msgstr "Indatavariabel"
+
+msgid "All Features"
+msgstr "Alla indatavariabler"
+
+msgid "Cluster Mean Plots"
+msgstr "Diagram över klustermedelvärden"
+
+msgid "Cluster Mean"
+msgstr "Klustermedelvärde"
+
+msgid "Insufficient RAM available to compute the distance matrix. The analysis tried to allocate %s Gb"
+msgstr ""
+"Det finns inte tillräckligt med tillgängligt RAM-minne för att beräkna "
+"avståndsmatrisen. Analysen försökte reservera %s GB"
+
+msgid "An error occurred in the analysis: %1$s"
+msgstr "Ett fel uppstod i analysen: %1$s"
+
+msgid "Cluster Matrix Plot"
+msgstr "Klustermatrisdiagram"
+
+msgid "The variable '%s' can't be both a feature and a test set indicator."
+msgstr ""
+"Variabeln ”%s” kan inte vara både indatavariabel och testmängdsindikator."
+
+msgid "Your test set indicator should be binary, containing only 1 (included in test set) and 0 (excluded from test set)."
+msgstr ""
+"Testmängdsindikatorn måste vara binär och endast innehålla 1 (ingår i "
+"testmängden) och 0 (ingår inte i testmängden)."
+
+msgid "There is only one observation in each level of the factor %1$s, please remove this factor as a feature."
+msgstr ""
+"Det finns endast en observation på varje nivå av faktorn %1$s. Ta bort "
+"faktorn som indatavariabel."
+
+msgid "There is only one observation in each level of the factors %1$s, please remove these factors as a feature."
+msgstr ""
+"Det finns endast en observation på varje nivå av faktorerna %1$s. Ta bort "
+"dessa faktorer som indatavariabler."
+
+msgid "test set"
+msgstr "testmängden"
+
+msgid "validation set"
+msgstr "valideringsmängden"
+
+msgid "new dataset"
+msgstr "den nya datamängden"
+
+msgid "or use a different test set (e.g., automatically by setting a different seed or manually by specifying the test set indicator)"
+msgstr ""
+"eller använd en annan testmängd, t.ex. automatiskt med ett annat "
+"slumptalsfrö eller manuellt med en testmängdsindikator"
+
+msgid "or use a different validation set by setting a different seed"
+msgstr ""
+"eller använd en annan valideringsmängd genom att ange ett annat slumptalsfrö"
+
+msgid "Some factors in the %1$s have levels that do not appear in the training set. Please remove the rows with the following levels from the dataset%2$s.\n\n%3$s"
+msgstr ""
+"Vissa faktorer i %1$s har nivåer som saknas i träningsmängden. Ta bort "
+"raderna med följande nivåer från datamängden%2$s.\n"
+"\n"
+"%3$s"
+
+msgid "You have specified more nearest neighbors than there are observations in the training set. Please choose a number lower than %d."
+msgstr ""
+"Du har angett fler närmaste grannar än det finns observationer i "
+"träningsmängden. Välj ett antal som är mindre än %d."
+
+msgid "You have specified more folds than there are observations in the training and validation set. Please choose a number lower than %d."
+msgstr ""
+"Du har angett fler delmängder för korsvalideringen än det finns "
+"observationer i tränings- och valideringsmängden. Välj ett antal som är "
+"mindre än %d."
+
+msgid "K-Nearest Neighbors Regression"
+msgstr "Regression med k närmaste grannar"
+
+msgid "Regularized Linear Regression"
+msgstr "Regulariserad linjär regression"
+
+msgid "Random Forest Regression"
+msgstr "Regression med slumpmässig skog"
+
+msgid "Boosting Regression"
+msgstr "Regression med boosting"
+
+msgid "Neural Network Regression"
+msgstr "Regression med neuralt nätverk"
+
+msgid "Decision Tree Regression"
+msgstr "Regression med beslutsträd"
+
+msgid "Support Vector Machine Regression"
+msgstr "Regression med stödvektormaskin"
+
+msgid "Linear Regression"
+msgstr "Linjär regression"
+
+msgid "Penalty"
+msgstr "Straffterm"
+
+msgid "Loss function"
+msgstr "Förlustfunktion"
+
+msgid "Validation MSE"
+msgstr "MSE i valideringsmängden"
+
+msgid "Test MSE"
+msgstr "MSE i testmängden"
+
+msgid "OOB Error"
+msgstr "OOB-fel"
+
+msgid "R%1$s"
+msgstr "R%1$s"
+
+msgid "Adjusted R%1$s"
+msgstr "Justerat R%1$s"
+
+msgid "Please provide a target variable and at least %d feature variable(s)."
+msgstr "Ange en målvariabel. Antalet indatavariabler måste vara minst %d."
+
+msgid "The model is optimized with respect to the <i>validation set mean squared error</i>."
+msgstr ""
+"Modellen optimeras med avseende på <i>medelkvadratfel i valideringsmängden</"
+"i>."
+
+msgid "When %s is set to 0 linear regression is performed."
+msgstr "När %s är 0 utförs linjär regression."
+
+msgid "The model is optimized with respect to the <i>out-of-bag mean squared error</i>."
+msgstr "Modellen optimeras med avseende på <i>OOB-medelkvadratfel</i>."
+
+msgid "Gaussian"
+msgstr "Gaussisk"
+
+msgid "Laplace"
+msgstr "Laplace"
+
+msgid "MSE(scaled)"
+msgstr "MSE (standardiserat)"
+
+msgid "Values"
+msgstr "Värden"
+
+msgid "R%s cannot be computed due to lack of variance in the predictions.</i>"
+msgstr "R%s kan inte beräknas eftersom prediktionerna saknar variation."
+
+msgid "Predictive Performance Plot"
+msgstr "Diagram över prediktiv förmåga"
+
+msgid "Observed Test Values"
+msgstr "Observerade värden i testmängden"
+
+msgid "Predicted Test Values"
+msgstr "Predicerade värden i testmängden"
+
+msgid "Data Split"
+msgstr "Datauppdelning"
+
+msgid "Train: %d"
+msgstr "Träning: %d"
+
+msgid "Test: %d"
+msgstr "Test: %d"
+
+msgid "Total: %d"
+msgstr "Totalt: %d"
+
+msgid "Validation: %d"
+msgstr "Validering: %d"
+
+msgid "Train and validation: %d"
+msgstr "Träning och validering: %d"
+
+msgid "Additive Explanations for Predictions of New Cases"
+msgstr "Additiva förklaringar till prediktioner för nya observationer"
+
+msgid "Additive Explanations for Predictions of Test Set Cases"
+msgstr "Additiva förklaringar till prediktioner för observationer i testmängden"
+
+msgid "Case"
+msgstr "Observation"
+
+msgid "Predicted (Prob.)"
+msgstr "Predicerat (sannolikhet)"
+
+msgid "Base"
+msgstr "Basvärde"
+
+msgid "An error occurred when computing the results for this table: %1$s"
+msgstr "Ett fel uppstod när resultaten för tabellen beräknades: %1$s"
+
+msgid "Displayed values represent feature contributions to the predicted value without features (column 'Base') for the test set."
+msgstr ""
+"De visade värdena är indatavariablernas bidrag till det predicerade värdet "
+"utöver basvärdet utan indatavariabler (kolumnen ”Basvärde”) för testmängden."
+
+msgid "Displayed values represent feature contributions to the predicted class probability without features (column 'Base') for the test set."
+msgstr ""
+"De visade värdena är indatavariablernas bidrag till den predicerade "
+"klassannolikheten utöver basvärdet utan indatavariabler (kolumnen ”Basvärde"
+"”) för testmängden."
+
+msgid "Feature Importance Metrics"
+msgstr "Mått på variablernas betydelse"
+
+msgid "Mean dropout loss"
+msgstr "Genomsnittlig förlust efter permutation"
+
+msgid "root mean squared error (RMSE)"
+msgstr "roten ur medelkvadratfelet (RMSE)"
+
+msgid "1 - area under curve (AUC)"
+msgstr "1 − arean under kurvan (AUC)"
+
+msgid "cross entropy"
+msgstr "korsentropi"
+
+msgid "Mean dropout loss (defined as %1$s) is based on %2$s permutations."
+msgstr ""
+"Genomsnittlig förlust efter permutation (definierad som %1$s) baseras på "
+"%2$s permutationer."
+
+msgid "The target variable should have at least 2 classes."
+msgstr "Målvariabeln måste ha minst 2 klasser."
+
+msgid "Linear Discriminant Coefficients"
+msgstr "Koefficienter för linjära diskriminantfunktioner"
+
+msgid "(Constant)"
+msgstr "(Konstant)"
+
+msgid "Prior and Posterior Class Probabilities"
+msgstr "Priora och posteriora klassannolikheter"
+
+msgid "Prior"
+msgstr "Prior"
+
+msgid "Posterior"
+msgstr "Posterior"
+
+msgid "Class Means in Training Data"
+msgstr "Klassmedelvärden i träningsdata"
+
+msgid "Linear Discriminant Matrix"
+msgstr "Linjär diskriminantmatris"
+
+msgid "Tests of Equality of Class Means"
+msgstr "Test av likhet mellan klassmedelvärden"
+
+msgid "The null hypothesis specifies equal class means."
+msgstr "Nollhypotesen anger att klassmedelvärdena är lika."
+
+msgid "Tests of Equality of Covariance Matrices"
+msgstr "Test av likhet mellan kovariansmatriser"
+
+msgid "df"
+msgstr "fg"
+
+msgid "p"
+msgstr "p"
+
+msgid "The null hypothesis specifies equal covariance matrices."
+msgstr "Nollhypotesen anger att kovariansmatriserna är lika."
+
+msgid "There are one or more levels in the target variable with less than two observations."
+msgstr "Minst en nivå av målvariabeln har färre än två observationer."
+
+msgid "Box's M"
+msgstr "Box M"
+
+msgid "Pooled Within-Class Matrices Correlations"
+msgstr "Korrelationer för sammanvägda matriser inom klasser"
+
+msgid "Tests for Multivariate Normality"
+msgstr "Test av multivariat normalfördelning"
+
+msgid "Statistic"
+msgstr "Teststatistika"
+
+msgid "Skewness"
+msgstr "Skevhet"
+
+msgid "Kurtosis"
+msgstr "Kurtosis"
+
+msgid "Both p-values of the skewness and kurtosis statistics should be > 0.05 to conclude multivariate normality."
+msgstr ""
+"Om båda p-värdena för skevhet och kurtosis är > 0,05 finns inte tillräcklig "
+"evidens mot multivariat normalfördelning i dessa test."
+
+msgid "An error occurred when creating this table: %s"
+msgstr "Ett fel uppstod när tabellen skapades: %s"
+
+msgid "Regression Coefficients"
+msgstr "Regressionskoefficienter"
+
+msgid "Coefficient (%s)"
+msgstr "Koefficient (%s)"
+
+msgid "Standard Error"
+msgstr "Medelfel"
+
+msgid "z"
+msgstr "z"
+
+msgid "%1$s%% Confidence interval"
+msgstr "%1$s %% konfidensintervall"
+
+msgid "Lower"
+msgstr "Nedre"
+
+msgid "Upper"
+msgstr "Övre"
+
+msgid "The regression coefficients for numeric features are standardized."
+msgstr ""
+"Regressionskoefficienterna för numeriska indatavariabler är standardiserade."
+
+msgid "The regression coefficients are unstandardized."
+msgstr "Regressionskoefficienterna är ostandardiserade."
+
+msgid "<b>Regression equation:</b>\n%1$s"
+msgstr ""
+"<b>Regressionsekvation:</b>\n"
+"%1$s"
+
+msgid "Posterior Statistics"
+msgstr "Klassbetingade sammanfattningsmått"
+
+msgid "Feature: %1$s"
+msgstr "Indatavariabel: %1$s"
+
+msgid "Mean"
+msgstr "Medelvärde"
+
+msgid "Std. deviation"
+msgstr "Standardavvikelse"
+
+msgid "The table displays the mean and standard deviation of the feature given the target class."
+msgstr ""
+"Tabellen visar indatavariabelns medelvärde och standardavvikelse givet "
+"målklassen."
+
+msgid "The table displays the conditional probabilities given the target class."
+msgstr "Tabellen visar betingade sannolikheter givet målklassen."
+
+msgid "Analysis not possible: The algorithm did not converge within the maximum number of training repetitions (%1$s)."
+msgstr ""
+"Analysen kan inte utföras: Algoritmen konvergerade inte inom det högsta "
+"antalet träningsupprepningar (%1$s)."
+
+msgid "Optimizing network topology"
+msgstr "Optimerar nätverkstopologi"
+
+msgid "K-Distance Plot"
+msgstr "k-avståndsdiagram"
+
+msgid "Points Sorted by Distance"
+msgstr "Punkter sorterade efter avstånd"
+
+msgid "%s-Nearest Neighbors \nDistance"
+msgstr ""
+"Avstånd till granne nummer %s \n"
+"i närhetsordning"
+
+msgid "Maximum curvature = %s"
+msgstr "Största krökning = %s"
+
+msgid "End of recursion reached without converging"
+msgstr "Rekursionen avslutades utan konvergens"
+
+msgid "x and y must be numeric and finite. Missing values not allowed."
+msgstr "x och y måste vara numeriska och ändliga. Saknade värden tillåts inte."
+
+msgid "x and y must be of equal length."
+msgstr "x och y måste vara lika långa."
+
+msgid "Need more points to find cutoff."
+msgstr "Fler punkter krävs för att hitta gränsvärdet."
+
+msgid "Need to specify fraction of maximum slope."
+msgstr "Ange andelen av den största lutningen."
+
+msgid "Fraction of maximum slope must be positive and be less than or equal to 1."
+msgstr "Andelen av den största lutningen måste vara positiv och högst 1."
+
+msgid "Method must be either 'first' or 'curvature'."
+msgstr "Metoden måste vara ”first” eller ”curvature”."
+
+msgid "Cutoff point is beyond range. Returning NA."
+msgstr "Gränspunkten ligger utanför intervallet. Returnerar NA."
+
+msgid "Dendrogram"
+msgstr "Dendrogram"
+
+msgid "The %1$s-component %2$s model could not be fitted, try a different model or a different number of clusters."
+msgstr ""
+"Modellen %2$s med %1$s komponenter kunde inte anpassas. Prova en annan "
+"modell eller ett annat antal kluster."
+
+msgid "Estimated Model Parameters"
+msgstr "Skattade modellparametrar"
+
+msgid "Mixing Probabilities"
+msgstr "Blandningssannolikheter"
+
+msgid "Mixing probability"
+msgstr "Blandningssannolikhet"
+
+msgid "Component %1$s"
+msgstr "Komponent %1$s"
+
+msgid "Means"
+msgstr "Medelvärden"
+
+msgid "Covariance Matrix for Component %1$s"
+msgstr "Kovariansmatris för komponent %1$s"
+
+msgid "Scale of the Covariance"
+msgstr "Kovariansens skala"
+
+msgid "Scale"
+msgstr "Skala"
+
+msgid "Shape of the Covariance Matrix"
+msgstr "Kovariansmatrisens form"
+
+msgid "Eigenvalues of the Covariance Matrix for Component %1$s"
+msgstr "Kovariansmatrisens egenvärden för komponent %1$s"
+
+msgid "Feature Importance"
+msgstr "Variablernas betydelse"
+
+msgid "Mean decrease in Gini Index"
+msgstr "Genomsnittlig minskning av Gini-index"
+
+msgid "K-nearest neighbors"
+msgstr "k närmaste grannar"
+
+msgid "Linear discriminant"
+msgstr "linjär diskriminantanalys"
+
+msgid "Linear"
+msgstr "linjär"
+
+msgid "Boosting"
+msgstr "boosting"
+
+msgid "Random forest"
+msgstr "slumpmässig skog"
+
+msgid "Regularized linear regression"
+msgstr "regulariserad linjär regression"
+
+msgid "Neural network"
+msgstr "neuralt nätverk"
+
+msgid "Decision tree"
+msgstr "beslutsträd"
+
+msgid "Support vector machine"
+msgstr "stödvektormaskin"
+
+msgid "Naive Bayes"
+msgstr "naiv Bayes"
+
+msgid "Logistic regression"
+msgstr "logistisk regression"
+
+msgid "Multinomial regression"
+msgstr "multinomial regression"
+
+msgid "Error: The trained model is not created in JASP."
+msgstr "Fel: Den tränade modellen har inte skapats i JASP."
+
+msgid "The trained model (type: %1$s) is currently not supported in JASP."
+msgstr "Den tränade modellen (typ: %1$s) stöds ännu inte i JASP."
+
+msgid "Error: The trained model is created using a different version of JASP."
+msgstr "Fel: Den tränade modellen har skapats med en annan version av JASP."
+
+msgid "Loaded Model"
+msgstr "Inläst modell"
+
+msgid "Classification"
+msgstr "Klassificering"
+
+msgid "Regression"
+msgstr "Regression"
+
+msgid "Loaded Model: %1$s"
+msgstr "Inläst modell: %1$s"
+
+msgid "The features in the new data are unscaled, consistent with the training set."
+msgstr ""
+"Indatavariablerna i nya data är ostandardiserade, precis som i "
+"träningsmängden."
+
+msgid "The features in the new data are scaled the same as those in the training set."
+msgstr ""
+"Indatavariablerna i nya data standardiseras på samma sätt som i "
+"träningsmängden."
+
+msgid "The trained model is not applied because the the following features are missing: <i>%1$s</i>."
+msgstr ""
+"Den tränade modellen tillämpas inte eftersom följande indatavariabler "
+"saknas: <i>%1$s</i>."
+
+msgid "The following features are unused because they are not a feature variable in the trained model: <i>%1$s</i>."
+msgstr ""
+"Följande variabler används inte eftersom de inte är indatavariabler i den "
+"tränade modellen: <i>%1$s</i>."
+
+msgid "Nearest Neighbors"
+msgstr "Närmaste grannar"
+
+msgid "n(New)"
+msgstr "n(nya)"
+
+msgid "Binomial"
+msgstr "Binomial"
+
+msgid "Multinomial"
+msgstr "Multinomial"
+
+msgid "Logit"
+msgstr "Logit"
+
+msgid "Predictions for New Data"
+msgstr "Prediktioner för nya data"
+
+msgid "Relative Influence"
+msgstr "Relativt inflytande"
+
+msgid "<i>Warning.</i>"
+msgstr "<i>Varning.</i>"
+
+msgid "An error occurred when computing the mean dropout loss: %1$s"
+msgstr ""
+"Ett fel uppstod vid beräkning av genomsnittlig förlust efter permutation: "
+"%1$s"
+
+msgid "Out-of-bag Improvement Plot"
+msgstr "Diagram över OOB-förbättring"
+
+msgid "Training set"
+msgstr "Träningsmängd"
+
+msgid "OOB Change in \n Multinomial Deviance"
+msgstr ""
+"OOB-förändring i \n"
+"multinomial devians"
+
+msgid "OOB Change in \n Binomial Deviance"
+msgstr ""
+"OOB-förändring i \n"
+"binomial devians"
+
+msgid "OOB Change in \n%s Deviance"
+msgstr ""
+"Förändring i devians (OOB) \n"
+"Fördelning: %s"
+
+msgid "Plotting not possible: The model is based on only a single tree."
+msgstr "Diagrammet kan inte skapas: Modellen bygger på ett enda träd."
+
+msgid "Number of Trees"
+msgstr "Antal träd"
+
+msgid "Deviance Plot"
+msgstr "Diagram över devians"
+
+msgid "Multinomial Deviance"
+msgstr "Multinomial devians"
+
+msgid "Binomial Deviance"
+msgstr "Binomial devians"
+
+msgid "%s Deviance"
+msgstr "Devians (%s)"
+
+msgid "Relative Influence Plot"
+msgstr "Diagram över relativt inflytande"
+
+msgid "The minimum number of observations per node is too large. Ensure that `2 * Min. observations in node (%1$i) + 1` < `Training data used per tree (%2$s) * available training data (%3$i)` (in this case the minimum can be %4$i at most)."
+msgstr ""
+"Det minsta antalet observationer per nod är för stort. Säkerställ att `2 * "
+"Minsta antal observationer i nod (%1$i) + 1` < `Träningsdata per träd (%2$s) "
+"* tillgängliga träningsdata (%3$i)`. I detta fall får det minsta antalet "
+"vara högst %4$i."
+
+msgid "Relative Importance"
+msgstr "Relativ betydelse"
+
+msgid "No splits were made in the tree."
+msgstr "Inga delningar gjordes i trädet."
+
+msgid "Splits in Tree"
+msgstr "Delningar i trädet"
+
+msgid "Obs. in Split"
+msgstr "Observationer i delningen"
+
+msgid "Split Point"
+msgstr "Delningspunkt"
+
+msgid "Improvement"
+msgstr "Förbättring"
+
+msgid "For each level of the tree, only the split with the highest improvement in deviance is shown."
+msgstr ""
+"För varje nivå i trädet visas endast delningen med störst förbättring i "
+"devians."
+
+msgid "Decision Tree Plot"
+msgstr "Diagram över beslutsträd"
+
+msgid "Plotting not possible: No splits were made in the tree."
+msgstr "Diagrammet kan inte skapas: Inga delningar gjordes i trädet."
+
+msgid "Plotting not possible: An error occurred while creating this plot: %s"
+msgstr "Diagrammet kan inte skapas: Ett fel uppstod när diagrammet skapades: %s"
+
+msgid "Classification Accuracy Plot"
+msgstr "Diagram över klassificeringens träffsäkerhet"
+
+msgid "Mean Squared Error Plot"
+msgstr "Diagram över medelkvadratfel"
+
+msgid "Classification Accuracy"
+msgstr "Klassificeringens träffsäkerhet"
+
+msgid "Mean Squared Error"
+msgstr "Medelkvadratfel"
+
+msgid "Validation set"
+msgstr "Valideringsmängd"
+
+msgid "Complexity Penalty"
+msgstr "Komplexitetsstraff"
+
+msgid "Number of Nearest Neighbors"
+msgstr "Antal närmaste grannar"
+
+msgid "Training and validation set"
+msgstr "Tränings- och valideringsmängd"
+
+msgid "Rectangular"
+msgstr "Rektangulär"
+
+msgid "Triangular"
+msgstr "Triangulär"
+
+msgid "Epanechnikov"
+msgstr "Epanechnikov"
+
+msgid "Biweight"
+msgstr "Biweight"
+
+msgid "Triweight"
+msgstr "Triweight"
+
+msgid "Cosine"
+msgstr "Cosinus"
+
+msgid "Inverse"
+msgstr "Invers"
+
+msgid "Rank"
+msgstr "Rangbaserad"
+
+msgid "Optimal"
+msgstr "Optimal"
+
+msgid "%1$s Weight Function"
+msgstr "Viktfunktion: %1$s"
+
+msgid "Plotting not possible: The selected weighting scheme cannot be visualized separately from the data."
+msgstr ""
+"Diagrammet kan inte skapas: Den valda viktningen kan inte visas fristående "
+"från data."
+
+msgid "Proportion of Max. Distance"
+msgstr "Andel av största avståndet"
+
+msgid "Relative Weight"
+msgstr "Relativ vikt"
+
+msgid "Network Weights"
+msgstr "Nätverksvikter"
+
+msgid "Node"
+msgstr "Nod"
+
+msgid "Layer"
+msgstr "Lager"
+
+msgid "Weight"
+msgstr "Vikt"
+
+msgid "linear"
+msgstr "linjär"
+
+msgid "binary step"
+msgstr "binärt steg"
+
+msgid "logistic sigmoid"
+msgstr "logistisk sigmoid"
+
+msgid "sine"
+msgstr "sinus"
+
+msgid "cosine"
+msgstr "cosinus"
+
+msgid "inverse tangent"
+msgstr "arcustangens"
+
+msgid "hyperbolic tangent"
+msgstr "hyperbolisk tangens"
+
+msgid "rectified linear unit (ReLU)"
+msgstr "likriktad linjär enhet (ReLU)"
+
+msgid "softplus"
+msgstr "softplus"
+
+msgid "softsign"
+msgstr "softsign"
+
+msgid "exponential linear unit (ELU)"
+msgstr "exponentiell linjär enhet (ELU)"
+
+msgid "leaky rectified linear unit (Leaky ReLU)"
+msgstr "läckande likriktad linjär enhet (Leaky ReLU)"
+
+msgid "sigmoid linear unit (SiLU)"
+msgstr "sigmoidviktad linjär enhet (SiLU)"
+
+msgid "mish"
+msgstr "mish"
+
+msgid "gaussian"
+msgstr "gaussisk"
+
+msgid "gaussian error linear unit (GeLU)"
+msgstr "linjär enhet baserad på den gaussiska felfunktionen (GeLU)"
+
+msgid "The weights are input for the %1$s activation function."
+msgstr "Aktiveringsfunktion för de viktade insignalerna: %1$s."
+
+msgid "Network Structure Plot"
+msgstr "Diagram över nätverksstruktur"
+
+msgid "Intercept"
+msgstr "Intercept"
+
+msgid "Input layer"
+msgstr "Indatalager"
+
+msgid "Output layer"
+msgstr "Utdatalager"
+
+msgid "Hidden layer %1$s"
+msgstr "Dolt lager %1$s"
+
+msgid "Binary"
+msgstr "Binär"
+
+msgid "Logistic Sigmoid"
+msgstr "Logistisk sigmoid"
+
+msgid "Sine"
+msgstr "Sinus"
+
+msgid "Inverse Tangent"
+msgstr "Arcustangens"
+
+msgid "Hyperbolic Tangent"
+msgstr "Hyperbolisk tangens"
+
+msgid "ReLU"
+msgstr "ReLU"
+
+msgid "Softplus"
+msgstr "Softplus"
+
+msgid "Softsign"
+msgstr "Softsign"
+
+msgid "ELU"
+msgstr "ELU"
+
+msgid "Leaky ReLU"
+msgstr "Läckande ReLU"
+
+msgid "SiLU"
+msgstr "SiLU"
+
+msgid "Mish"
+msgstr "Mish"
+
+msgid "GeLU"
+msgstr "GeLU"
+
+msgid "%1$s Activation Function"
+msgstr "Aktiveringsfunktion: %1$s"
+
+msgid "Input"
+msgstr "Indata"
+
+msgid "Output"
+msgstr "Utdata"
+
+msgid "Generation"
+msgstr "Generation"
+
+msgid "Mean decrease in accuracy"
+msgstr "Genomsnittlig minskning av träffsäkerhet"
+
+msgid "Total increase in node purity"
+msgstr "Total ökning av nodrenhet"
+
+msgid "Out-of-bag Classification Accuracy Plot"
+msgstr "Diagram över OOB-träffsäkerhet vid klassificering"
+
+msgid "Out-of-bag Mean Squared Error Plot"
+msgstr "Diagram över OOB-medelkvadratfel"
+
+msgid "Out-of-bag %sClassification Accuracy"
+msgstr "Klassificeringens %sOOB-träffsäkerhet"
+
+msgid "Out-of-bag %sMean Squared Error"
+msgstr "Medelkvadratfel %s(OOB)"
+
+msgid "Mean Decrease in Accuracy"
+msgstr "Genomsnittlig minskning av träffsäkerhet"
+
+msgid "Total Increase in Node Purity"
+msgstr "Total ökning av nodrenhet"
+
+msgid "L2 (Ridge)"
+msgstr "L2 (ridge)"
+
+msgid "L1 (Lasso)"
+msgstr "L1 (lasso)"
+
+msgid "Elastic Net"
+msgstr "Elastic net"
+
+msgid "Variable Trace Plot"
+msgstr "Diagram över variabelbanor"
+
+msgid "Coefficients"
+msgstr "Koefficienter"
+
+msgid "Lambda Evaluation Plot"
+msgstr "Diagram över utvärdering av λ"
+
+msgid "Cross-Validated %sMean Squared Error"
+msgstr "Korsvaliderat %smedelkvadratfel"
+
+msgid "Min. CV MSE"
+msgstr "Lägsta korsvaliderade MSE"
+
+msgid "%s 1 SE"
+msgstr "%s: 1 medelfel"
+
+msgid "Row"
+msgstr "Rad"
+
+msgid "Cost of Constraints Violation"
+msgstr "Kostnad för överträdelser av bivillkor"
